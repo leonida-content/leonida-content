@@ -1,5 +1,5 @@
 {
-  "version": 80,
+  "version": 81,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -323,6 +323,21 @@
       ],
       "spoiler": false,
       "body": "Some players are seeing GTA VI close to the home screen, most often on **PS5** with error **CE-108255-1**. It can happen in the opening scenes or a few minutes into play. Plenty of players never see it.\n\n## Where things stand\n- Rockstar **hasn't acknowledged** a crash bug or announced a fix yet\n- Two updates went out **before launch** with no patch notes, so make sure you have the latest version\n- A crash doesn't mean your console is broken\n\n## Try these, in order\n- **Update the game.** PS5: highlight GTA VI, press **Options**, choose **Check for Update**. Xbox: press **Menu** on the game, choose **Manage game and add-ons → Updates**\n- **Update your console** to the newest system software\n- **Fully power off** (not Rest Mode or Sleep), then start it again\n- **Keep the vents clear** and dust-free so the console doesn't overheat\n\n## Still crashing?\n- Write down the **error code** and the **scene** where it happens\n- Contact **Rockstar Support** with those details\n- Rebuilding the database or reinstalling is a last resort, and players say it doesn't always help. **Don't factory-reset** your console because of a forum post\n\nWe'll update this page as soon as Rockstar releases a patch."
+    },
+    {
+      "id": "guide-trophy-list",
+      "section": "general",
+      "category": "Completion",
+      "title": "Trophy & achievement list",
+      "subtitle": "All 55 trophies and how to unlock them",
+      "icon": "trophy.fill",
+      "tags": [
+        "Trophies",
+        "Platinum",
+        "100%"
+      ],
+      "spoiler": false,
+      "body": "## The basics\n- **55 trophies** in total: 1 Platinum, 2 Gold, 6 Silver and 46 Bronze. Xbox has the same list as achievements (1,000 Gamerscore).\n- There are **no online trophies**, so everything is done in single-player.\n- **Platinum (Vice Got a Price!)** needs every other trophy, which includes 100% completion.\n\n## Story\n- Finish each chapter (one trophy per chapter) and the final mission (Gold).\n- Trust (Breakfast Run), Break the Bank (The Cartel Heist), Family Matters (Child's Play), DWNFALL (Headliners), Hi-Jacked (VCIA Takedown) and Snow Storm (Operation Savage Glory).\n\n## Completion and collectibles\n- **A Long Road** (Gold): reach 100% completion.\n- **Cunning Stunts** (Silver): 250 stunts.\n- **The Shootist** (Silver): gold in every Shooting Range challenge.\n- **Don't Touch My Deck** (Silver): finish 3 Collectible Card sets.\n- **You WAiNKer!** (Silver): WAiNK at 100 locations.\n- **Positive Mental Attitude**: meditate at every Meditation Spot. Some guides warn it may tie to the Chapter 1 balcony meditation with Lucia, so do that one when it comes up.\n- **The Goodtime State**: explore the whole map. **Whip It Good**: discover 100 vehicles. **One Last Thing**: finish 50 Challenges.\n\n## Side content\n- **Strangers & Freaks** (Silver): finish 8 stranger strands. Separate trophies for the last mission of Andy, Kenton, Billy, Randy and Tyrone.\n- **Baited My Tackle**: beat Cal at fishing. **Fair Game**: hunt a unique animal for Bret.\n- **Top Fun**: win a drone race at all 14 spots. **Earn Cash, Not Kudos**: win 20 different races.\n- **Master of None**: try each activity type once. **Stick Fiddler**: finish an arcade game.\n\n## Crime\n- **Maximum Withdrawal** (Silver): rob 5 bank vaults and escape.\n- **Sneakthief**: rob a jewelry store without being spotted. **A Classic Blitz Play**: rob an armored truck and get away.\n- **Pest Control**: hit an Illegal Operation for each of the nine gangs.\n- **Hot Together**: lose a 4-star Wanted Level with your partner. **Retail Therapy**: rob 3 shops in a row with your partner without losing your Wanted Level.\n- **Dime on the Dollar**: launder $250,000 in Marked Bills.\n\n## Odds and ends\n- **Treat Yo Self**: spend $100,000 in shops. **Little Boxes**: buy every garage. **On the Spot**: register 10 vehicles in Scooter Bros.\n- **Catch Me If You Can**: steal a passenger plane as it leaves the airport. **Challenging Tank**: steal a Rhino tank.\n- **The Truth Is Out There**: see the UFO near the Starlet Motel in Kelly County after 2 AM.\n- A few hidden trophies, like Bad Luck, I Guess, still don't have a confirmed unlock method.\n"
     }
   ],
   "checklists": [
@@ -4752,6 +4767,10 @@
         {
           "label": "For 100%",
           "value": "300"
+        },
+        {
+          "label": "Trophy",
+          "value": "Cunning Stunts (250 stunts)"
         }
       ],
       "tags": [],
@@ -25176,6 +25195,261 @@
       ],
       "spoiler": false,
       "region": "Hamlet"
+    },
+    {
+      "id": "db-vehicles-maibatsu-penumbra",
+      "section": "vehicles",
+      "category": "Coupe",
+      "name": "Maibatsu Penumbra",
+      "subtitle": "2000s tuner coupe, separate from the '97 FF",
+      "body": "The newer, standard Penumbra coupe you can find on the road. It counts as its own entry in Progress, apart from the '97 Penumbra FF.",
+      "facts": [
+        {
+          "label": "Class",
+          "value": "Coupe"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Maibatsu"
+        },
+        {
+          "label": "Where to find",
+          "value": "Random street spawn"
+        }
+      ],
+      "tags": [
+        "Base model"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-lapwing-300-h",
+      "section": "vehicles",
+      "category": "Planes",
+      "name": "Lapwing 300-H",
+      "subtitle": "1990s single-prop crop duster",
+      "body": "A small one-seat propeller plane built for crop dusting that can also handle stunt flying. The Stolen Valor 300-H is a custom version of it.",
+      "facts": [
+        {
+          "label": "Class",
+          "value": "Plane"
+        },
+        {
+          "label": "Seats",
+          "value": "1"
+        },
+        {
+          "label": "Custom version",
+          "value": "Stolen Valor 300-H"
+        }
+      ],
+      "tags": [
+        "Base model"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-ufo-encounter",
+      "section": "activities",
+      "category": "Mysteries",
+      "name": "UFO Encounter",
+      "subtitle": "Late-night sighting in Kelly County",
+      "body": "Go to the back roads near the Starlet Motel in Kelly County after 2 AM. Look for an abandoned car with its doors open and clothes scattered nearby, then follow the light into the trees. Help the stranger you find, and head back to the car to finish the event.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Rural road near the Starlet Motel, Kelly County"
+        },
+        {
+          "label": "Time",
+          "value": "2 AM or later"
+        },
+        {
+          "label": "Trophy",
+          "value": "The Truth Is Out There"
+        }
+      ],
+      "tags": [
+        "Easter egg",
+        "Trophy"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-activities-stunt-jumps",
+      "section": "activities",
+      "category": "Activity",
+      "name": "Stunt Jumps",
+      "subtitle": "130 ramps and gaps across Leonida",
+      "body": "Hit a marked ramp at speed and land cleanly to log the jump. Jumps count toward the 397 total stunts (along with Under the Bridges, Knife Flights and Base Jumps).",
+      "facts": [
+        {
+          "label": "Total",
+          "value": "130"
+        },
+        {
+          "label": "Vice-Dale County",
+          "value": "55"
+        },
+        {
+          "label": "Kelly County",
+          "value": "29"
+        },
+        {
+          "label": "Mariana County",
+          "value": "17"
+        },
+        {
+          "label": "Lummox County",
+          "value": "16"
+        },
+        {
+          "label": "Leonard County",
+          "value": "13"
+        }
+      ],
+      "tags": [
+        "100%"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-armored-truck-robberies",
+      "section": "activities",
+      "category": "Robberies",
+      "name": "Armored Truck Robberies",
+      "subtitle": "Hit a cash truck and get away",
+      "body": "Armored cash trucks drive around Leonida. Rob one and escape the law to earn a trophy.",
+      "facts": [
+        {
+          "label": "Trophy",
+          "value": "A Classic Blitz Play"
+        }
+      ],
+      "tags": [
+        "Trophy"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-marked-bills-laundering",
+      "section": "activities",
+      "category": "Robberies",
+      "name": "Laundering Marked Bills",
+      "subtitle": "Clean dirty cash from robberies",
+      "body": "Some robbery loot comes as Marked Bills, which you can launder into clean cash. Launder $250,000 in total for a trophy.",
+      "facts": [
+        {
+          "label": "Trophy",
+          "value": "Dime on the Dollar"
+        },
+        {
+          "label": "Trophy goal",
+          "value": "$250,000 laundered in total"
+        }
+      ],
+      "tags": [
+        "Trophy",
+        "Money"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-vehicle-registration",
+      "section": "activities",
+      "category": "Vehicles",
+      "name": "Vehicle Registration",
+      "subtitle": "Make stolen rides legally yours",
+      "body": "Vehicles are registered through the Scooter Bros app on your phone. Register 10 different vehicles for a trophy.",
+      "facts": [
+        {
+          "label": "App",
+          "value": "Scooter Bros"
+        },
+        {
+          "label": "Trophy",
+          "value": "On the Spot (register 10 vehicles)"
+        }
+      ],
+      "tags": [
+        "Trophy"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-paradise-taxi",
+      "section": "activities",
+      "category": "Travel",
+      "name": "Paradise Taxi",
+      "subtitle": "Phone a cab for fast travel",
+      "body": "Open the phone, go to Contacts, then All Contacts, and call Paradise Taxi. Stand near a road, get in when it arrives, and pick a destination. Pay extra to skip the ride, or ride along for just the fare. Taxis can't reach remote keys or deep swamp.",
+      "facts": [
+        {
+          "label": "Unlock",
+          "value": "After the first mission, Gone Fishing"
+        },
+        {
+          "label": "Payment",
+          "value": "Cash you're carrying"
+        },
+        {
+          "label": "Skip the ride",
+          "value": "$100 extra"
+        }
+      ],
+      "tags": [
+        "Fast travel"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-rydeme",
+      "section": "activities",
+      "category": "Travel",
+      "name": "RydeMe",
+      "subtitle": "Rideshare app for fast travel",
+      "body": "Order a ride from the phone to your safehouse, your map marker or a new destination. Longer rides cost more. If no car can reach you, the ride is cancelled.",
+      "facts": [
+        {
+          "label": "Unlock",
+          "value": "Mission Buck Me (needs a bank account)"
+        },
+        {
+          "label": "Payment",
+          "value": "Bank account"
+        },
+        {
+          "label": "Skip the ride",
+          "value": "$100 extra"
+        }
+      ],
+      "tags": [
+        "Fast travel"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-buses-and-trains",
+      "section": "activities",
+      "category": "Travel",
+      "name": "Buses & Trains",
+      "subtitle": "Public transport on fixed routes",
+      "body": "Find bus stops and train stations on the map, board, and ride a fixed route. Get off at a stop near your target; you may need to walk the last stretch.",
+      "facts": [
+        {
+          "label": "How to use",
+          "value": "Wait at a stop or station and board"
+        },
+        {
+          "label": "Routes",
+          "value": "Fixed"
+        }
+      ],
+      "tags": [
+        "Fast travel"
+      ],
+      "spoiler": false
     }
   ]
 }
