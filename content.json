@@ -1,5 +1,5 @@
 {
-  "version": 81,
+  "version": 82,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -25448,6 +25448,654 @@
       ],
       "tags": [
         "Fast travel"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-grx-556",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "GRX 556",
+      "subtitle": "Unique 556 assault rifle",
+      "body": "A one-off 556 assault rifle stashed inside a gang warehouse in Balsero. Clear the Illegal Operation there and loot it.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Duke 556"
+        },
+        {
+          "label": "Type",
+          "value": "Assault rifle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Leonida Carrier Warehouse Illegal Operation, central Balsero"
+        }
+      ],
+      "region": "Balsero",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-chronic-vatra",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Chronic Vatra",
+      "subtitle": "Unique Vatra SMG",
+      "body": "A unique Vatra you loot after clearing a large weed-growing operation in the north of Mariana County.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "BZI Vatra"
+        },
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Where to find",
+          "value": "Industrial Weed Grow Illegal Operation, North Mariana County (north of Tola Bay and Big Pine)"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-chromium-w-10",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Chromium W-10",
+      "subtitle": "Unique W-10 SMG",
+      "body": "A chrome-finished W-10 sitting in a case in the back room of a trap house in northern Vice City. Clear the Illegal Operation to grab it.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "W-10"
+        },
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Where to find",
+          "value": "La Perle Trap House Illegal Operation, northern Vice City"
+        }
+      ],
+      "region": "La Perle",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-hostile-super400",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Hostile Super400",
+      "subtitle": "Unique Super400 shotgun",
+      "body": "A unique Super400 found inside a radar base compound in Grassrivers once you clear the Illegal Operation there.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Girardi Super400"
+        },
+        {
+          "label": "Type",
+          "value": "Shotgun"
+        },
+        {
+          "label": "Where to find",
+          "value": "Mill Station Radar Base Illegal Operation, Grassrivers"
+        }
+      ],
+      "region": "Grassrivers",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-donnie-s-knife",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Donnie's Knife",
+      "subtitle": "Unique knife",
+      "body": "A one-off knife lying out in the Grassrivers wetlands, a short way southwest of the Big Pine hunting spot.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Melee"
+        },
+        {
+          "label": "Where to find",
+          "value": "Grassrivers, southwest of the Big Pine hunting spot"
+        }
+      ],
+      "region": "Grassrivers",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-little-friend-w-10",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Little Friend W-10",
+      "subtitle": "Unique W-10 SMG",
+      "body": "A unique W-10 left in an upstairs room of the Sunlite Motel in Ocean Beach. No fight needed.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "W-10"
+        },
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Where to find",
+          "value": "Second floor of the Sunlite Motel, Ocean Beach"
+        }
+      ],
+      "region": "Ocean Beach",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-quarter-mile-es9",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Quarter Mile ES9",
+      "subtitle": "Unique ES9 pistol",
+      "body": "A unique ES9 you loot from a storage and logistics warehouse on Waxman Island, east of Downtown Vice City, after clearing its Illegal Operation.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Girardi ES9"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to find",
+          "value": "Storage and logistics warehouse Illegal Operation, Waxman Island"
+        }
+      ],
+      "region": "Waxman Island",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-zodiac-nipper-38",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Zodiac Nipper .38",
+      "subtitle": "Unique Nipper .38 pistol",
+      "body": "A unique compact pistol found at a drug lab in Vice Beach. Clear the Illegal Operation to loot it.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Scorpio Nipper .38"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to find",
+          "value": "Ocean Beach Lab Illegal Operation, Vice Beach"
+        }
+      ],
+      "region": "Vice Beach",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-ptt-youngins-k17",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "PTT Youngin$ K17",
+      "subtitle": "Unique K17 pistol",
+      "body": "A PTT Youngin$ version of the K17, taken from a community center the gang runs in Southside. Clear the Illegal Operation first.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Klose K17"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to find",
+          "value": "Kamar Devon Community Center Illegal Operation, Southside (southeast of the airport)"
+        }
+      ],
+      "region": "Southside, Vice City",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-eris-fresh-dsg",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Eris Fresh DSG",
+      "subtitle": "Unique DSG SMG",
+      "body": "A unique DSG looted from an illegal goods store southeast of Vice City International Airport after you clear the Illegal Operation.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Deever Tech DSG"
+        },
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Where to find",
+          "value": "Illegal Goods Store Illegal Operation, southeast of the airport"
+        }
+      ],
+      "region": "Southside, Vice City",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-san4san-kz-59",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "San4San KZ-59",
+      "subtitle": "Unique KZ-59 rifle",
+      "body": "A San4San crew KZ-59 kept at Janjak's Garage in La Perle. Clear the Illegal Operation there to take it.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Kozlov KZ-59"
+        },
+        {
+          "label": "Type",
+          "value": "Assault rifle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Janjak's Garage Illegal Operation, La Perle"
+        }
+      ],
+      "region": "La Perle",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-san4san-gorse-425",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "San4San Gorse 425",
+      "subtitle": "Unique Gorse 425 shotgun",
+      "body": "A San4San crew Gorse 425 found in an apartment block southwest of Rockridge after clearing its Illegal Operation.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Fortune & Son Gorse 425"
+        },
+        {
+          "label": "Type",
+          "value": "Shotgun"
+        },
+        {
+          "label": "Where to find",
+          "value": "Safe Parlor Apartments Illegal Operation, southwest of Rockridge"
+        }
+      ],
+      "region": "Rockridge",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-guardia-brothers-fra",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Guardia Brothers FRA",
+      "subtitle": "Unique FRA assault rifle",
+      "body": "A unique FRA held by the Guardia Brothers at their house northeast of Little Cuba. Clear the Illegal Operation to loot it.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "ADB FRA"
+        },
+        {
+          "label": "Type",
+          "value": "Assault rifle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Casa Guardia Illegal Operation, northeast of Little Cuba"
+        }
+      ],
+      "region": "Little Cuba",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-spangled-vatra",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Spangled Vatra",
+      "subtitle": "Unique Vatra SMG for sale",
+      "body": "A flag-themed Vatra you can buy outright at Jackson Firearms in Balsero.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "BZI Vatra"
+        },
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Price",
+          "value": "$2,520"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Jackson Firearms, southeast Balsero"
+        }
+      ],
+      "region": "Balsero",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-basher-gorse-425",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Basher Gorse 425",
+      "subtitle": "Unique Gorse 425 shotgun for sale",
+      "body": "A unique Gorse 425 sold at the Pawn & Gun store in Port Gellhorn, just east of the Cocaine Flamingo area.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Fortune & Son Gorse 425"
+        },
+        {
+          "label": "Type",
+          "value": "Shotgun"
+        },
+        {
+          "label": "Where to find",
+          "value": "Buy at Pawn & Gun, Port Gellhorn"
+        }
+      ],
+      "region": "Port Gellhorn",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-convict-kalinga-50",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Convict Kalinga .50",
+      "subtitle": "Unique Kalinga .50 pistol",
+      "body": "A unique heavy pistol lying around in Kelly County, north of Hoop 48 and across from a boiled peanuts stand.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Fairview Kalinga .50"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to find",
+          "value": "North of Hoop 48, opposite the boiled peanuts stand, Kelly County"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-hellspawn-comshot-12",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Hellspawn Comshot 12",
+      "subtitle": "Unique Comshot 12 shotgun",
+      "body": "A unique Comshot 12 near a campsite northwest of the Thrillbilly Mud Club. Sources say it shows up once you've done the mud club challenge.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Goodwin Comshot 12"
+        },
+        {
+          "label": "Type",
+          "value": "Shotgun"
+        },
+        {
+          "label": "Where to find",
+          "value": "Campsite northwest of the Thrillbilly Mud Club, Kelly County"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-final-chapter-shortstraw",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Final Chapter Shortstraw",
+      "subtitle": "Unique Shortstraw shotgun",
+      "body": "A unique Shortstraw on the roof at the Hog Stars Garage hideout in Ambrosia. Climb the ladder and open the roof hatch.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Mason & Keen Shortstraw"
+        },
+        {
+          "label": "Type",
+          "value": "Shotgun"
+        },
+        {
+          "label": "Where to find",
+          "value": "Hog Stars Garage Illegal Operation, Ambrosia (roof hatch)"
+        }
+      ],
+      "region": "Ambrosia",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-stoner-k17-mcd",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Stoner K17 MCD",
+      "subtitle": "Unique K17 MCD pistol",
+      "body": "A unique K17 MCD on the nightstand of Room 115 at the Big Day Motel, beside the highway near Lake Leonida.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Klose K17 MCD"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to find",
+          "value": "Room 115, Big Day Motel, Ambrosia"
+        }
+      ],
+      "region": "Ambrosia",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-kolt-and-associates-vatra",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Kolt & Associates Vatra",
+      "subtitle": "Unique Vatra SMG",
+      "body": "A Kolt & Associates Vatra found at the same Port Gellhorn stash house as the Kolt & Associates 556.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "BZI Vatra"
+        },
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Where to find",
+          "value": "Stash House Illegal Operation, Port Gellhorn"
+        }
+      ],
+      "region": "Port Gellhorn",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-throttler-verro",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Throttler Verro",
+      "subtitle": "Unique Verro shotgun",
+      "body": "A unique Verro inside the Farm Fix meth lab in Leonard County. Climb up to the roof and drop in through the skylight or hatch.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Girardi Verro"
+        },
+        {
+          "label": "Type",
+          "value": "Shotgun"
+        },
+        {
+          "label": "Where to find",
+          "value": "Farm Fix Meth Lab Illegal Operation, Leonard County (via the roof)"
+        }
+      ],
+      "region": "Leonard County",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-the-patriarch-drx",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "The Patriarch DRX",
+      "subtitle": "Unique DRX pistol",
+      "body": "A unique DRX hidden inside a sunken car in Kalaga Reservoir. Dive down at the southwest end, near a meteorite fragment.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Schlamm DRX"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to find",
+          "value": "Inside a submerged car, southwest Kalaga Reservoir"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-deadringer-1922",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Deadringer 1922",
+      "subtitle": "Unique 1922 pistol",
+      "body": "A unique 1922 inside a mobile home on the south bank of the Moreau River in Lummox County.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Duke 1922"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to find",
+          "value": "Mobile home, south bank of the Moreau River"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-martha-s-1922",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Martha's 1922",
+      "subtitle": "Unique 1922 pistol",
+      "body": "A unique 1922 tucked inside the fireplace of an abandoned cabin in Moreau, Lummox County.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Duke 1922"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to find",
+          "value": "Fireplace of an abandoned cabin, Moreau"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Unique"
       ],
       "spoiler": false
     }
