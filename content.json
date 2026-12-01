@@ -1,11 +1,18 @@
 {
-  "version": 82,
+  "version": 83,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "news-update-930-087-001",
+      "title": "Second patch fixes story blockers and Xbox frame rate",
+      "summary": "Rockstar released Title Update 930.087.001 on Nov 30 for PS5 and Xbox Series X|S. It fixes missions that couldn't be started or finished across every chapter, weather getting stuck again, black-screen softlocks and crashes, the wrong autosave warning, Xbox frame rate after Quick Resume, GPS problems, BuckMe interest payments and missing Ultimate Edition items.",
+      "date": "2026-11-30",
+      "status": "official"
+    },
     {
       "id": "news-update-01-002-002",
       "title": "First post-launch patch: 01.002.002",
@@ -26097,6 +26104,294 @@
       "tags": [
         "Unique"
       ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-snapmatic-panther",
+      "section": "wildlife",
+      "category": "Legendary animal",
+      "name": "Snapmatic Panther",
+      "subtitle": "Rare hunt target from Bret's clues",
+      "body": "A rare panther that turns up on Belpoint Island once Bret has sent you its clue. It only spawns after Bret sends you its clue.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Belpoint Island"
+        },
+        {
+          "label": "Reward",
+          "value": "$8,600–$15,000"
+        },
+        {
+          "label": "Unlock",
+          "value": "Bret's clue (Jason's hunting storyline)"
+        }
+      ],
+      "tags": [
+        "Bret's hunts",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-snapmatic-golf-course-alligator",
+      "section": "wildlife",
+      "category": "Legendary animal",
+      "name": "Snapmatic Golf Course Alligator",
+      "subtitle": "Rare hunt target from Bret's clues",
+      "body": "An oversized gator lurking by the water on the Leaf Links course. One of the best-paying hunts. It only spawns after Bret sends you its clue.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Near the 4th green at Leaf Links golf course"
+        },
+        {
+          "label": "Reward",
+          "value": "$14,250–$25,000"
+        },
+        {
+          "label": "Unlock",
+          "value": "Bret's clue (Jason's hunting storyline)"
+        }
+      ],
+      "tags": [
+        "Bret's hunts",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-snapmatic-swamp-alligator",
+      "section": "wildlife",
+      "category": "Legendary animal",
+      "name": "Snapmatic Swamp Alligator",
+      "subtitle": "Rare hunt target from Bret's clues",
+      "body": "A huge alligator hiding in the heart of Buckskin Swamp. It only spawns after Bret sends you its clue.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Deep in Buckskin Swamp"
+        },
+        {
+          "label": "Reward",
+          "value": "$7,900–$13,750"
+        },
+        {
+          "label": "Unlock",
+          "value": "Bret's clue (Jason's hunting storyline)"
+        }
+      ],
+      "tags": [
+        "Bret's hunts",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-snapmatic-white-fox",
+      "section": "wildlife",
+      "category": "Legendary animal",
+      "name": "Snapmatic White Fox",
+      "subtitle": "Rare hunt target from Bret's clues",
+      "body": "A pale fox that roams the farmland around Howe Dairy. It only spawns after Bret sends you its clue.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Near Howe Dairy, northern Emerald Springs"
+        },
+        {
+          "label": "Reward",
+          "value": "$10,500–$18,250"
+        },
+        {
+          "label": "Unlock",
+          "value": "Bret's clue (Jason's hunting storyline)"
+        }
+      ],
+      "tags": [
+        "Bret's hunts",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-snapmatic-wild-boar",
+      "section": "wildlife",
+      "category": "Legendary animal",
+      "name": "Snapmatic Wild Boar",
+      "subtitle": "Rare hunt target from Bret's clues",
+      "body": "A big boar that hangs around the abandoned radar station at Wild Hog Point. It only spawns after Bret sends you its clue.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Old radar station at Wild Hog Point"
+        },
+        {
+          "label": "Reward",
+          "value": "$10,500–$18,250"
+        },
+        {
+          "label": "Unlock",
+          "value": "Bret's clue (Jason's hunting storyline)"
+        }
+      ],
+      "tags": [
+        "Bret's hunts",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-snapmatic-coyote",
+      "section": "wildlife",
+      "category": "Legendary animal",
+      "name": "Snapmatic Coyote",
+      "subtitle": "Rare hunt target from Bret's clues",
+      "body": "A rare coyote prowling the farms just north of Belville. A scoped rifle like the Hawk & Little Mediator makes it easier. It only spawns after Bret sends you its clue.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Farmland north of Belville"
+        },
+        {
+          "label": "Reward",
+          "value": "$9,500–$16,750"
+        },
+        {
+          "label": "Unlock",
+          "value": "Bret's clue (Jason's hunting storyline)"
+        }
+      ],
+      "tags": [
+        "Bret's hunts",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-snapmatic-black-bear",
+      "section": "wildlife",
+      "category": "Legendary animal",
+      "name": "Snapmatic Black Bear",
+      "subtitle": "Rare hunt target from Bret's clues",
+      "body": "A large black bear found in the woods south of Hamlet. It only spawns after Bret sends you its clue.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "South of Hamlet"
+        },
+        {
+          "label": "Reward",
+          "value": "$6,800–$12,000"
+        },
+        {
+          "label": "Unlock",
+          "value": "Bret's clue (Jason's hunting storyline)"
+        }
+      ],
+      "tags": [
+        "Bret's hunts",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-snapmatic-buck",
+      "section": "wildlife",
+      "category": "Legendary animal",
+      "name": "Snapmatic Buck",
+      "subtitle": "Rare hunt target from Bret's clues",
+      "body": "A trophy buck that wanders the coast north-east of Grayson. It only spawns after Bret sends you its clue.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Coastline north-east of Grayson"
+        },
+        {
+          "label": "Reward",
+          "value": "$6,400–$11,250"
+        },
+        {
+          "label": "Unlock",
+          "value": "Bret's clue (Jason's hunting storyline)"
+        }
+      ],
+      "tags": [
+        "Bret's hunts",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-karkinos",
+      "section": "wildlife",
+      "category": "Legendary animal",
+      "name": "Karkinos",
+      "subtitle": "Secret giant crab",
+      "body": "A secret, giant crab with no clue from Bret. Look for it on a small island in Wetman Bay.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Island north of Key Lento, west of Cottonmouth Lake (Wetman Bay)"
+        }
+      ],
+      "tags": [
+        "Bret's hunts",
+        "Secret",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-gang-panther",
+      "section": "wildlife",
+      "category": "Legendary animal",
+      "name": "Gang Panther",
+      "subtitle": "Secret panther in the far north-east",
+      "body": "A secret panther with no clue from Bret, hiding on the Frampton Islands.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "South-east side of the Frampton Islands, far north-east of the map"
+        }
+      ],
+      "tags": [
+        "Bret's hunts",
+        "Secret",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-bottcher-020",
+      "section": "vehicles",
+      "category": "Planes",
+      "name": "Bottcher 020",
+      "subtitle": "Jumbo passenger airliner",
+      "body": "A huge four-engine airliner, the biggest plane in Leonida.",
+      "facts": [
+        {
+          "label": "How to get",
+          "value": "Found around the map; it can't be bought"
+        }
+      ],
+      "tags": [],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-decker-crake",
+      "section": "vehicles",
+      "category": "Planes",
+      "name": "Decker Crake",
+      "subtitle": "Decker aircraft with a police version",
+      "body": "A Decker aircraft. A police-liveried Decker Crake also shows up among the helicopters.",
+      "facts": [
+        {
+          "label": "How to get",
+          "value": "Found around the map; it can't be bought"
+        }
+      ],
+      "tags": [],
       "spoiler": false
     }
   ]
