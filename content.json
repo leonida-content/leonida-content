@@ -1,5 +1,5 @@
 {
-  "version": 83,
+  "version": 84,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -26392,6 +26392,363 @@
         }
       ],
       "tags": [],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-principe-burnished-alvino",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Principe Burnished Alvino",
+      "subtitle": "Top-rated race bike in a Starfish Island garage",
+      "body": "A custom-finished Alvino and one of the quickest bikes in the game. It sits in a covered garage at a guarded mansion, so expect private security when you go in.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Principe Alvino V1"
+        },
+        {
+          "label": "Standout type",
+          "value": "Race Bike"
+        },
+        {
+          "label": "Where to find",
+          "value": "Private garage at a mansion on Starfish Island"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Starfish Island, Vice City"
+    },
+    {
+      "id": "db-vehicles-principe-emilios-lectro",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Principe Emilio's Lectro",
+      "subtitle": "Tuned Lectro locked in a Rockridge garage",
+      "body": "Break into the garages at Emilio's Auto Center to take this one. Breaking in can earn you a wanted level for trespassing, so pick your moment.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Principe Lectro"
+        },
+        {
+          "label": "Standout type",
+          "value": "Race Bike"
+        },
+        {
+          "label": "Where to find",
+          "value": "Garages at Emilio's Auto Center, Rockridge"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Rockridge"
+    },
+    {
+      "id": "db-vehicles-nagasaki-kds-sfb-1000",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Nagasaki KD's SFB 1000",
+      "subtitle": "Dre'Quan's thank-you gift",
+      "body": "After you finish Photo/Shoot, wait a little in-game time until Dre'Quan messages you about a gift, then head to the marker in La Perle to collect the bike.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Nagasaki SFB 1000"
+        },
+        {
+          "label": "Standout type",
+          "value": "Race Bike"
+        },
+        {
+          "label": "Unlock",
+          "value": "Reward after the mission Photo/Shoot"
+        },
+        {
+          "label": "Where to find",
+          "value": "Gift marker in La Perle"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Reward"
+      ],
+      "spoiler": false,
+      "region": "La Perle, Vice City"
+    },
+    {
+      "id": "db-vehicles-nagasaki-smokescreen-carbon-rs",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Nagasaki Smokescreen Carbon RS",
+      "subtitle": "Carbon RS hidden in a shipping container",
+      "body": "This one isn't parked on the street. It's locked inside a shipping container at a construction site, so bring a way to open the container.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Nagasaki Carbon RS"
+        },
+        {
+          "label": "Standout type",
+          "value": "Race Bike"
+        },
+        {
+          "label": "Where to find",
+          "value": "Inside a shipping container at a construction site"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-nagasaki-hung-carbon-rs",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Nagasaki Hung Carbon RS",
+      "subtitle": "Sport bike hanging from a tree",
+      "body": "Look up in the trees by the railroad tracks near Belville. Shoot the ropes holding the bike and it drops to the ground, ready to ride.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Nagasaki Carbon RS"
+        },
+        {
+          "label": "Where to find",
+          "value": "Hanging in a tree by the railroad tracks near Belville"
+        },
+        {
+          "label": "How to get",
+          "value": "Shoot the ropes to drop it"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Belville"
+    },
+    {
+      "id": "db-vehicles-principe-thicc-esskey",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Principe Thicc Esskey",
+      "subtitle": "Chunky-tired Esskey scrambler",
+      "body": "A wide-tired take on Principe's Esskey scrambler that handles dirt far better than the road bikes.",
+      "facts": [
+        {
+          "label": "Manufacturer",
+          "value": "Principe"
+        },
+        {
+          "label": "Base model",
+          "value": "Principe Esskey"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-buckingham-news-maverick",
+      "section": "vehicles",
+      "category": "Helicopters",
+      "name": "Buckingham News Maverick",
+      "subtitle": "TV news chopper",
+      "body": "A news-liveried version of the Maverick light helicopter.",
+      "facts": [
+        {
+          "label": "Manufacturer",
+          "value": "Buckingham"
+        },
+        {
+          "label": "Base model",
+          "value": "Buckingham Maverick"
+        },
+        {
+          "label": "Class",
+          "value": "Helicopter"
+        }
+      ],
+      "tags": [],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-buckingham-air-ambulance-maverick",
+      "section": "vehicles",
+      "category": "Helicopters",
+      "name": "Buckingham Air Ambulance Maverick",
+      "subtitle": "Medical rescue helicopter",
+      "body": "An emergency-services Maverick in air ambulance colors.",
+      "facts": [
+        {
+          "label": "Manufacturer",
+          "value": "Buckingham"
+        },
+        {
+          "label": "Base model",
+          "value": "Buckingham Maverick"
+        },
+        {
+          "label": "Class",
+          "value": "Helicopter (emergency)"
+        }
+      ],
+      "tags": [],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-buckingham-black-dragon-maverick",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Buckingham Black Dragon Maverick",
+      "subtitle": "One-off black Maverick",
+      "body": "A standout Maverick with a dark dragon-themed look.",
+      "facts": [
+        {
+          "label": "Manufacturer",
+          "value": "Buckingham"
+        },
+        {
+          "label": "Base model",
+          "value": "Buckingham Maverick"
+        },
+        {
+          "label": "Class",
+          "value": "Helicopter"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-buckingham-lacewing-maverick",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Buckingham Lacewing Maverick",
+      "subtitle": "One-off Maverick livery",
+      "body": "A standout version of the Maverick light helicopter.",
+      "facts": [
+        {
+          "label": "Manufacturer",
+          "value": "Buckingham"
+        },
+        {
+          "label": "Base model",
+          "value": "Buckingham Maverick"
+        },
+        {
+          "label": "Class",
+          "value": "Helicopter"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-nagasaki-bogskimmer-sea-sparrow",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Nagasaki Bogskimmer Sea Sparrow",
+      "subtitle": "Swamp-themed Sea Sparrow",
+      "body": "A swamp-styled version of the Sea Sparrow, the small bubble-cockpit helicopter that can land on water.",
+      "facts": [
+        {
+          "label": "Manufacturer",
+          "value": "Nagasaki"
+        },
+        {
+          "label": "Base model",
+          "value": "Nagasaki Sea Sparrow"
+        },
+        {
+          "label": "Class",
+          "value": "Helicopter"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-under-the-bridges",
+      "section": "activities",
+      "category": "Activity",
+      "name": "Under the Bridges",
+      "subtitle": "Fly under 202 bridges",
+      "body": "Fly any aircraft under a marked bridge to log it. Each one only needs to be done once, and they are the quickest way to rack up stunts for 100% completion. Track them under Map > Exploration > Stunt Spots.",
+      "facts": [
+        {
+          "label": "Total",
+          "value": "202"
+        },
+        {
+          "label": "Counts toward",
+          "value": "Stunts (300 of 397 for 100%)"
+        }
+      ],
+      "tags": [
+        "100%"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-knife-flights",
+      "section": "activities",
+      "category": "Activity",
+      "name": "Knife Flights",
+      "subtitle": "Thread a plane through tight gaps",
+      "body": "Fly through narrow gaps, usually between buildings, with the plane tilted on its side. Each one counts toward the stunt total.",
+      "facts": [
+        {
+          "label": "Total",
+          "value": "40"
+        },
+        {
+          "label": "Counts toward",
+          "value": "Stunts (300 of 397 for 100%)"
+        }
+      ],
+      "tags": [
+        "100%"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-unique-races",
+      "section": "activities",
+      "category": "Racing",
+      "name": "Unique Races",
+      "subtitle": "40 blue-icon races around Leonida",
+      "body": "One-off races marked with blue icons that show up on the map when you get close. Filter for them under Map > Activities > Racing. You only need to win 30 for 100% completion.",
+      "facts": [
+        {
+          "label": "Total",
+          "value": "40"
+        },
+        {
+          "label": "Needed for 100%",
+          "value": "30 wins"
+        }
+      ],
+      "tags": [
+        "100%"
+      ],
       "spoiler": false
     }
   ]
