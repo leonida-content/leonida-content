@@ -1,5 +1,5 @@
 {
-  "version": 84,
+  "version": 85,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -26750,6 +26750,408 @@
         "100%"
       ],
       "spoiler": false
+    },
+    {
+      "id": "db-vehicles-pfister-vanessas-growler",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Pfister Vanessa's Growler",
+      "subtitle": "Free pink Growler hidden in a La Perle garage",
+      "body": "A pink one-off Growler locked in a roll-up garage in La Perle. In Chapter 3, crack the laptop at Vanessa's apartment (the password clues are around the flat) and read the message from an unknown sender to get the keypad code. The garage is the grey unit with a pink bow painted by the door, across from Twa Ponya Tattoo. Opening it registers the car to you for free.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Pfister Growler"
+        },
+        {
+          "label": "Standout type",
+          "value": "Girlypop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Garage opposite Twa Ponya Tattoo, La Perle"
+        },
+        {
+          "label": "Laptop password",
+          "value": "Muffins, Queen, 15"
+        },
+        {
+          "label": "Garage code",
+          "value": "92665"
+        },
+        {
+          "label": "Unlock",
+          "value": "Chapter 3"
+        },
+        {
+          "label": "Price",
+          "value": "Free"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Free",
+        "Puzzle"
+      ],
+      "spoiler": false,
+      "region": "La Perle, Vice City"
+    },
+    {
+      "id": "db-vehicles-pegassi-valiant-tempesta",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Pegassi Valiant Tempesta",
+      "subtitle": "Police-liveried Tempesta at the art museum",
+      "body": "A one-of-a-kind police version of the Tempesta supercar, in black with Vice Beach Police doors and a roof light bar. It's parked on the plaza in front of the Vice Museum of Art.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Pegassi Tempesta"
+        },
+        {
+          "label": "Standout type",
+          "value": "Law & Order"
+        },
+        {
+          "label": "Where to find",
+          "value": "Plaza by the Vice Museum of Art steps, Vice Beach"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Vice-Dale County"
+    },
+    {
+      "id": "db-vehicles-imponte-turbo-ruiner",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Imponte Turbo Ruiner",
+      "subtitle": "Supercharged Ruiner in Key Lento",
+      "body": "An '80s Ruiner built as a hot rod, with a supercharger poking out of the hood. Look for it outside a house in Key Lento.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Imponte Ruiner"
+        },
+        {
+          "label": "Standout type",
+          "value": "Hot Rods"
+        },
+        {
+          "label": "Where to find",
+          "value": "Front of a house in eastern Key Lento"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Key Lento"
+    },
+    {
+      "id": "db-vehicles-schyster-flower-child-woodland",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Schyster Flower Child Woodland",
+      "subtitle": "Hippie-painted Woodland in Key Lento",
+      "body": "An '85 Woodland wagon covered in flower-power paint and stickers. It's parked in Key Lento.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Schyster Woodland"
+        },
+        {
+          "label": "Standout type",
+          "value": "Fine Art"
+        },
+        {
+          "label": "Where to find",
+          "value": "Key Lento"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Key Lento"
+    },
+    {
+      "id": "db-vehicles-karin-cheshire-rebel",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Karin Cheshire Rebel",
+      "subtitle": "Derby-style Rebel near Manifest Canyon",
+      "body": "A beaten-up one-off Rebel pickup from the Demolition Derby set, found out around Manifest Canyon.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Karin Rebel"
+        },
+        {
+          "label": "Standout type",
+          "value": "Demolition Derby"
+        },
+        {
+          "label": "Where to find",
+          "value": "Manifest Canyon area"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-mer-can-love-buggy-outlaw",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Mer-Can Love Buggy Outlaw",
+      "subtitle": "One-off Outlaw buggy near Port Gellhorn",
+      "body": "A custom Outlaw off-road buggy from the Mudder set, hidden around Port Gellhorn.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Mer-Can Outlaw"
+        },
+        {
+          "label": "Standout type",
+          "value": "Mudder"
+        },
+        {
+          "label": "Where to find",
+          "value": "Port Gellhorn area"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-bravado-circles-of-hell-youga",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado Circles of Hell Youga",
+      "subtitle": "Spooky Youga van in northern Port Gellhorn",
+      "body": "A one-off Youga van parked outside a house in the north of Port Gellhorn.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Youga"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a house in northern Port Gellhorn"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-bravado-elven-queen-youga",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado Elven Queen Youga",
+      "subtitle": "Fantasy-art Youga in south Kelly County",
+      "body": "A Youga van with fantasy artwork from the Fine Art set, parked on a side road in southern Kelly County.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Youga"
+        },
+        {
+          "label": "Standout type",
+          "value": "Fine Art"
+        },
+        {
+          "label": "Where to find",
+          "value": "South Kelly County"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-maibatsu-pharaoh-sanchez",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Pharaoh Sanchez",
+      "subtitle": "One-off race Sanchez dirt bike",
+      "body": "A custom Sanchez dirt bike from the Race Bikes set, found out in Kelly County.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Sanchez"
+        },
+        {
+          "label": "Standout type",
+          "value": "Race Bikes"
+        },
+        {
+          "label": "Where to find",
+          "value": "Kelly County"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-maibatsu-speedy-boomazoom",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Speedy Boomazoom",
+      "subtitle": "One-off Boomazoom in Little Cuba",
+      "body": "A custom Boomazoom from the Leonida Man set, tucked away in Little Cuba in Vice City.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Boomazoom"
+        },
+        {
+          "label": "Standout type",
+          "value": "Leonida Man"
+        },
+        {
+          "label": "Where to find",
+          "value": "Little Cuba, Vice City"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Vice-Dale County"
+    },
+    {
+      "id": "db-vehicles-maibatsu-yesteryear-boomazoom",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Yesteryear Boomazoom",
+      "subtitle": "Retro Boomazoom out by Gellhorn",
+      "body": "A retro-styled one-off Boomazoom found in Kelly County, around the Gellhorn area.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Boomazoom"
+        },
+        {
+          "label": "Where to find",
+          "value": "Kelly County, near Gellhorn"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-airgator-dr-sheehans-airboat",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Airgator Dr Sheehan's Airboat",
+      "subtitle": "Research airboat in the Pelican Valley swamp",
+      "body": "A one-off airboat from the Swamp Style set, found in the Pelican Valley wetlands of Mariana County. Pelican Valley is reached by boat through the mangrove channels northwest of Key Lento.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Airgator Airboat"
+        },
+        {
+          "label": "Standout type",
+          "value": "Swamp Style"
+        },
+        {
+          "label": "Where to find",
+          "value": "Pelican Valley swamp"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Mariana County"
+    },
+    {
+      "id": "db-vehicles-seashark-westbound-azure",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Seashark Westbound Azure",
+      "subtitle": "Custom jet ski in west Pelican Valley",
+      "body": "A custom Seashark Azure with a loud paint job, part of the Leonida Man set. It's docked on the west side of the Pelican Valley swamp.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Seashark Azure"
+        },
+        {
+          "label": "Standout type",
+          "value": "Leonida Man"
+        },
+        {
+          "label": "Where to find",
+          "value": "West side of Pelican Valley swamp"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Pelican Valley"
+    },
+    {
+      "id": "db-vehicles-hauners-ridgway",
+      "section": "vehicles",
+      "category": "Military",
+      "name": "Hauners Ridgway",
+      "subtitle": "1940s armored vehicle in a secret bunker",
+      "body": "A WWII-era armored vehicle with a turret, locked in a hidden hangar at Big Pine. Unlocking it is a puzzle chain: talk to José Bermúdez at the Friends of Freedom memorial in Downtown Vice City, search the Little Cuba apartment he sends you to, then crack the bunker on Sharktooth Island for the final code. Enter that code at the keypad on a tree by the grass hatch at Big Pine, restore power and open the hangar door. The Cold War 556 is in the same hangar.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Hidden hangar at Big Pine, North Mariana County"
+        },
+        {
+          "label": "Sharktooth Island keypad",
+          "value": "010317"
+        },
+        {
+          "label": "Safe code",
+          "value": "2975"
+        },
+        {
+          "label": "Big Pine hatch code",
+          "value": "085355"
+        },
+        {
+          "label": "Unlock",
+          "value": "Chapter 1 free roam"
+        },
+        {
+          "label": "Price",
+          "value": "Free"
+        }
+      ],
+      "tags": [
+        "Free",
+        "Puzzle",
+        "Secret"
+      ],
+      "spoiler": false,
+      "region": "Mariana County"
     }
   ]
 }
