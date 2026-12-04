@@ -1,5 +1,5 @@
 {
-  "version": 85,
+  "version": 86,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -27152,6 +27152,452 @@
       ],
       "spoiler": false,
       "region": "Mariana County"
+    },
+    {
+      "id": "db-vehicles-benefactor-gilded-dubsta",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Benefactor Gilded Dubsta",
+      "subtitle": "Gold Dubsta hidden in a Starfish Island garage",
+      "body": "A heavily customized gold Dubsta and one of the cars for the Blinged Up set. It's locked in a garage beside the lake at a mansion on Starfish Island. Hop the fence, force one of the double garage doors and use the Key Cloner on it. It has no Advanced Tracker, so you can drive off without rushing. Before you're past Chapter 3, guards watch the island, so arriving by boat behind the mansion is the easy way in.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Benefactor Dubsta"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Where to find",
+          "value": "Lakeside garage at a Starfish Island mansion"
+        },
+        {
+          "label": "Needs",
+          "value": "Key Cloner"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Gold"
+      ],
+      "spoiler": false,
+      "region": "Starfish Island, Vice City"
+    },
+    {
+      "id": "db-vehicles-benefactor-red-queen-dubsta",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Benefactor Red Queen Dubsta",
+      "subtitle": "Gold Dubsta in a Leaf Links mansion garage",
+      "body": "Another gold Dubsta from the Blinged Up set. It's in the garage of a large cream-colored mansion in Leaf Links, down a small ramp along the right side of the house. Clone the key and leave quietly, because people on the grounds will call the police. It has no Advanced Tracker.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Benefactor Dubsta"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Where to find",
+          "value": "Garage at a large mansion in Leaf Links"
+        },
+        {
+          "label": "Needs",
+          "value": "Key Cloner"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Gold"
+      ],
+      "spoiler": false,
+      "region": "Leaf Links"
+    },
+    {
+      "id": "db-vehicles-benefactor-freddies-dubsta",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Benefactor Freddie's Dubsta",
+      "subtitle": "Custom Dubsta from Freddie's doomsday bunker",
+      "body": "A custom Dubsta you earn by breaking into Freddie's fenced-off doomsday compound on the north shore of Lake Leonida twice. The first time, climb the water tower outside the fence and drop onto a shed roof, then dodge the mines and drones to reach the bunker door. Freddie texts you for a rematch. The second time, build a ramp at the northwest corner with the tractor, trailer and bulldozer to get over the fence. When Freddie invites you in, choose to stay and the Dubsta is yours to register.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Benefactor Dubsta"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Where to find",
+          "value": "Freddie's compound, north shore of Lake Leonida"
+        },
+        {
+          "label": "Unlock",
+          "value": "Break into the compound twice, then choose to stay"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Reward"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-benefactor-fatstaks-dubsta",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Benefactor Fatstaks Dubsta",
+      "subtitle": "High-end Dubsta at a Starfish Island home",
+      "body": "An imposing luxury Dubsta from the Ultra-Luxe set, parked at a luxury home on Starfish Island.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Benefactor Dubsta"
+        },
+        {
+          "label": "Standout type",
+          "value": "Ultra-Luxe"
+        },
+        {
+          "label": "Where to find",
+          "value": "Luxury residence on Starfish Island"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Starfish Island, Vice City"
+    },
+    {
+      "id": "db-vehicles-buckingham-diamond-jubilee",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Buckingham Diamond Jubilee",
+      "subtitle": "Dressed-up Jubilee by a Leaf Links megamansion",
+      "body": "An Ultra-Luxe take on the Buckingham Jubilee SUV, found near a megamansion in Leaf Links.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Buckingham Jubilee"
+        },
+        {
+          "label": "Standout type",
+          "value": "Ultra-Luxe"
+        },
+        {
+          "label": "Where to find",
+          "value": "Near a megamansion in Leaf Links"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Leaf Links"
+    },
+    {
+      "id": "db-vehicles-ascot-queen-bee-paragon",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Ascot Queen Bee Paragon",
+      "subtitle": "Rose gold Paragon outside a Waning Sands estate",
+      "body": "An Ascot Paragon coupe in a rose gold finish, part of the Blinged Up set. It's parked outside a huge property in Waning Sands.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Ascot Paragon"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a huge property in Waning Sands"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Gold"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-gallivanter-pink-sunset-baller",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Gallivanter Pink Sunset Baller",
+      "subtitle": "Rose gold Baller in a Belville garage",
+      "body": "A Gallivanter Baller SUV with a custom rose gold finish, from the Blinged Up set. It's in a suburban garage in Belville.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Gallivanter Baller"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Where to find",
+          "value": "Suburban garage in Belville"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Gold"
+      ],
+      "spoiler": false,
+      "region": "Belville"
+    },
+    {
+      "id": "db-vehicles-maibatsu-pink-champagne-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Pink Champagne Caddy",
+      "subtitle": "Pink golf cart at a Waning Sands home",
+      "body": "A pink Caddy golf cart from the Girlypop set, parked at a suburban home in Waning Sands.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Standout type",
+          "value": "Girlypop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Suburban home in Waning Sands"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-ubermacht-glitterbomb-apoc",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Übermacht Glitterbomb APOC",
+      "subtitle": "Sparkly APOC at a Belville home",
+      "body": "A Girlypop version of the Übermacht APOC, found at a suburban home in Belville.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Übermacht APOC"
+        },
+        {
+          "label": "Standout type",
+          "value": "Girlypop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Suburban residence in Belville"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Belville"
+    },
+    {
+      "id": "db-vehicles-albany-cotton-candy-devanity",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Albany Cotton Candy Devanity",
+      "subtitle": "Candy-colored '59 Devanity in a Waning Sands garage",
+      "body": "A Girlypop take on the '59 Albany Devanity, parked in a garage at a large property in Waning Sands.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Albany Devanity '59"
+        },
+        {
+          "label": "Standout type",
+          "value": "Girlypop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Garage at a large property in Waning Sands"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-dinka-shes-all-that-blista",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Dinka She's All That Blista",
+      "subtitle": "Girlypop '85 Blista in Port Gellhorn",
+      "body": "A Girlypop version of the '85 Dinka Blista coupe, parked outside a beauty supply store in Port Gellhorn. You can register it.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Dinka Blista '85"
+        },
+        {
+          "label": "Standout type",
+          "value": "Girlypop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a beauty supply store in Port Gellhorn"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Port Gellhorn"
+    },
+    {
+      "id": "db-vehicles-classique-rampant-stallion",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Classique Rampant Stallion",
+      "subtitle": "Hot rod '68 Stallion in a Waning Sands garage",
+      "body": "A converted '68 Classique Stallion muscle car from the Hot Rods set, kept in a garage in Waning Sands.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Classique Stallion"
+        },
+        {
+          "label": "Standout type",
+          "value": "Hot Rods"
+        },
+        {
+          "label": "Where to find",
+          "value": "Garage in Waning Sands"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-declasse-broken-oak-bobcat",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Declasse Broken Oak Bobcat",
+      "subtitle": "One-off '55 Bobcat at a North Leonard ranch",
+      "body": "A one-off hot rod build of the '55 Declasse Bobcat 500 pickup, from the Hot Rods set. It's outside a ranch in North Leonard County.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Declasse Bobcat 500 '55"
+        },
+        {
+          "label": "Standout type",
+          "value": "Hot Rods"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a ranch in North Leonard County"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-weapons-cut-off-tool",
+      "section": "weapons",
+      "category": "Tool",
+      "name": "Cut-Off Tool",
+      "subtitle": "Cuts the locks on SCOOP shipping containers",
+      "body": "A hand-held cutter you get during *Meet the Heders* in Chapter 3. Use it on the yellow SCOOP containers around Leonida: walk up to the doors, then hold R2 (RT on Xbox) and keep the marker inside the highlighted part of the gauge to cut faster. Containers can hold cash, weapons, explosives and even vehicles, and they stay open once cut. Jason and Lucia both keep it.",
+      "facts": [
+        {
+          "label": "Mission",
+          "value": "Meet the Heders (Chapter 3)"
+        },
+        {
+          "label": "Price",
+          "value": "Free (mission reward)"
+        },
+        {
+          "label": "Used for",
+          "value": "SCOOP shipping containers"
+        }
+      ],
+      "tags": [
+        "Free"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-dye-pack-jammer",
+      "section": "weapons",
+      "category": "Tool",
+      "name": "Dye Pack Jammer",
+      "subtitle": "Stops dye packs exploding in stolen cash",
+      "body": "Raul's crew hands it over during *Credit Check* in Chapter 3. It works on its own: dye packs in bank and payday loan cash won't go off, so you come away with Marked Bills you can launder through your fences. It doesn't stop the police chasing you. Banks pay out in Marked Bills, so get this before you start robbing them. It also opens up the *Dime on the Dollar* trophy ($250,000 laundered).",
+      "facts": [
+        {
+          "label": "Mission",
+          "value": "Credit Check (Chapter 3)"
+        },
+        {
+          "label": "Given by",
+          "value": "Raul's crew"
+        },
+        {
+          "label": "Price",
+          "value": "Free"
+        },
+        {
+          "label": "Used for",
+          "value": "Bank and payday loan robberies"
+        }
+      ],
+      "tags": [
+        "Free"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-headphones",
+      "section": "weapons",
+      "category": "Tool",
+      "name": "Headphones",
+      "subtitle": "Listen to the radio on foot",
+      "body": "Buy earbuds from an electronics store (look for the headphone icon on the map, for example Game Horde) and pick a color from the display case. Equip them from the item wheel, then switch stations with Left on the D-pad. Double-tap Left to turn the music on or off. They play radio, your playlists and podcasts.",
+      "facts": [
+        {
+          "label": "Where to buy",
+          "value": "Electronics stores"
+        },
+        {
+          "label": "Equip",
+          "value": "Item wheel"
+        }
+      ],
+      "tags": [
+        "Shop"
+      ],
+      "spoiler": false
     }
   ]
 }
