@@ -1,5 +1,5 @@
 {
-  "version": 86,
+  "version": 87,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -27596,6 +27596,448 @@
       ],
       "tags": [
         "Shop"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-nitepower-az1200",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Nitepower AZ1200",
+      "subtitle": "Store-exclusive shotgun at Black Eagle",
+      "body": "A one-off take on the Girardi AZ1200 that you can only buy at Black Eagle in Balsero. Like other unique variants, it can't be modified.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Shotgun"
+        },
+        {
+          "label": "Price",
+          "value": "$4,830"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Black Eagle, Balsero"
+        }
+      ],
+      "tags": [
+        "Shop"
+      ],
+      "spoiler": false,
+      "region": "Balsero"
+    },
+    {
+      "id": "db-weapons-nite-raptor-k17",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Nite Raptor K17",
+      "subtitle": "Store-exclusive pistol at Black Eagle",
+      "body": "A custom Klose K17 sold only at Black Eagle in Balsero, the same shop that stocks the Nitepower AZ1200.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Price",
+          "value": "$2,050"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Black Eagle, Balsero"
+        }
+      ],
+      "tags": [
+        "Shop"
+      ],
+      "spoiler": false,
+      "region": "Balsero"
+    },
+    {
+      "id": "db-weapons-rogue-alpha-drx",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Rogue Alpha DRX",
+      "subtitle": "Store-exclusive pistol at Quickscope",
+      "body": "A unique version of the Schlamm DRX that only Quickscope in Downtown Vice City sells. One of the pricier handguns in the game.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Price",
+          "value": "$4,410"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Quickscope, Downtown Vice City"
+        }
+      ],
+      "tags": [
+        "Shop"
+      ],
+      "spoiler": false,
+      "region": "Downtown"
+    },
+    {
+      "id": "db-weapons-watcher-pro-moreland-850",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Watcher Pro Moreland 850",
+      "subtitle": "Store-exclusive shotgun at Tactical Outlet Guns",
+      "body": "A unique pump-action Moreland 850 you can only buy at Tactical Outlet Guns in Belville. It can't be customized.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Shotgun"
+        },
+        {
+          "label": "Price",
+          "value": "$1,470"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Tactical Outlet Guns, Belville"
+        }
+      ],
+      "tags": [
+        "Shop"
+      ],
+      "spoiler": false,
+      "region": "Belville"
+    },
+    {
+      "id": "db-weapons-neon-sunset-type-9",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Neon Sunset Type 9",
+      "subtitle": "Store-exclusive SMG at Vice City Firearms",
+      "body": "A one-off Zhang Wu Type 9 sold only at Vice City Firearms in Salton. Unique variants can't be modified.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Price",
+          "value": "$2,310"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Vice City Firearms, Salton"
+        }
+      ],
+      "tags": [
+        "Shop"
+      ],
+      "spoiler": false,
+      "region": "Salton"
+    },
+    {
+      "id": "db-weapons-mossy-mediator",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Mossy Mediator",
+      "subtitle": "Store-exclusive rifle at Barrage Gun Supply",
+      "body": "A unique version of the Mediator, sold only at Barrage Gun Supply in Southwind.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Scoped rifle"
+        },
+        {
+          "label": "Price",
+          "value": "$1,890"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Barrage Gun Supply, Southwind"
+        }
+      ],
+      "tags": [
+        "Shop"
+      ],
+      "spoiler": false,
+      "region": "Southwind"
+    },
+    {
+      "id": "db-weapons-iron-oak-wcr-1",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Iron & Oak WCR-1",
+      "subtitle": "Store-exclusive revolver at Iron & Oak",
+      "body": "A unique take on the Wortham WCR1 revolver that only Iron & Oak in Stockyard sells. It costs about double the standard version.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Revolver"
+        },
+        {
+          "label": "Price",
+          "value": "$1,260"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Iron & Oak, Stockyard"
+        }
+      ],
+      "tags": [
+        "Shop"
+      ],
+      "spoiler": false,
+      "region": "Stockyard"
+    },
+    {
+      "id": "db-places-janjaks-garage",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Janjak's Garage",
+      "subtitle": "Guarded garage in La Perle",
+      "body": "An illegal operation run out of a garage in La Perle. Clear it out for the free San4San KZ-59, and check inside the north entrance for the Pink Gin Tulip standout car.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "San4San KZ-59, Declasse Pink Gin Tulip"
+        }
+      ],
+      "region": "La Perle",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-casa-guardia",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Casa Guardia",
+      "subtitle": "Guardia family compound near Little Cuba",
+      "body": "A walled compound by Little Cuba that counts as an illegal operation. The Guardia Brothers FRA is inside, and the Nightlight Schafter standout is parked in a back corner of the yard.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "Guardia Brothers FRA, Benefactor Nightlight Schafter"
+        }
+      ],
+      "region": "Little Cuba",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-brooks-boatworks",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Brooks Boatworks",
+      "subtitle": "Fishery and boatyard in north Port Gellhorn",
+      "body": "A boatyard illegal operation in Port Gellhorn. Raid it for the free Clunker 556, then grab the Smuggler Caracara standout parked on the east side.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "Clunker 556, Vapid Smuggler Caracara"
+        }
+      ],
+      "region": "Port Gellhorn",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-june-warehouse",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "June Warehouse",
+      "subtitle": "Stash warehouse in Port Gellhorn",
+      "body": "A warehouse off US-9 in Port Gellhorn used as a stash house. The Kolt & Associates Vatra is inside, and the Truth & Justice Caracara standout sits outside on the east side.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "Kolt & Associates Vatra, Vapid Truth & Justice Caracara"
+        }
+      ],
+      "region": "Port Gellhorn",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-hog-stars-garage",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Hog Stars Garage",
+      "subtitle": "Biker garage in Ambrosia",
+      "body": "A garage on Acacia Street in Ambrosia that doubles as an illegal operation. Get in through the roof hatch for the Final Chapter Shortstraw, and take the Devil's Rope Gauntlet standout parked inside.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "Final Chapter Shortstraw, Bravado Devil's Rope Gauntlet"
+        }
+      ],
+      "region": "Ambrosia",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-chatfield-storage-logistics",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Chatfield Storage & Logistics",
+      "subtitle": "Container yard on Waxman Island",
+      "body": "A shipping yard illegal operation on Waxman Island. The Quarter Mile ES9 is hidden here, and the Purple Drank Emerus standout is by the containers.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "Quarter Mile ES9, Progen Purple Drank Emerus"
+        }
+      ],
+      "region": "Waxman Island",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-sound4sound-studio",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Sound4Sound Studio",
+      "subtitle": "Recording studio in Stockyard",
+      "body": "A music studio in Stockyard that's also an illegal operation. Look for the San4San K17 inside and the Bourbon Windsor standout in the studio garage.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "San4San K17, Buckingham Bourbon Windsor"
+        }
+      ],
+      "region": "Stockyard",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-farm-fix",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Farm Fix",
+      "subtitle": "Rural hideout north of Belville",
+      "body": "A farm supply building off Chastity Avenue near Belville that hides an illegal operation. Drop in through the skylight for the Throttler Verro; the Searing Zombie Bobber standout is on the ground floor.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "Throttler Verro, Western Searing Zombie Bobber"
+        }
+      ],
+      "region": "Belville",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-vespucci-mansion",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Vespucci Mansion",
+      "subtitle": "Gated mansion on Vespucci Island",
+      "body": "A mansion off Neptune Circle on Vespucci Island that counts as an illegal operation. The Kingpin Heathen is inside, and the Royal Ruby Emerus standout waits in the small garage at the entrance.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "Kingpin Heathen, Progen Royal Ruby Emerus"
+        }
+      ],
+      "region": "Vespucci Island",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-leonida-carrier-warehouse",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Leonida Carrier Warehouse",
+      "subtitle": "Freight warehouse in Balsero",
+      "body": "A freight warehouse in central Balsero run as an illegal operation. The GRX 556 is inside, and the Gunrunner Kamacho standout is in the south-east garage.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "GRX 556, Canis Gunrunner Kamacho"
+        }
+      ],
+      "region": "Balsero",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-la-perle-trap-house",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "La Perle Trap House",
+      "subtitle": "Gang house in La Perle",
+      "body": "An illegal operation in a house off NW 10th Avenue in La Perle. The Chromium W-10 is in a case in the back room, and the Charred Toros standout is in the front yard.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "Chromium W-10, Pegassi Charred Toros"
+        }
+      ],
+      "region": "La Perle",
+      "tags": [
+        "Illegal operation"
       ],
       "spoiler": false
     }
