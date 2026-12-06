@@ -1,5 +1,5 @@
 {
-  "version": 87,
+  "version": 88,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -28040,6 +28040,674 @@
         "Illegal operation"
       ],
       "spoiler": false
+    },
+    {
+      "id": "db-vehicles-bravado-alpha-bison",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado Alpha Bison",
+      "subtitle": "Pursuit-spec Bison 1800 at a Moreau patrol station",
+      "body": "A one-off Bison 1800 built up for chasing suspects across rough country, from the Law & Order set. Look for it at the highway patrol station in Moreau.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Bison 1800"
+        },
+        {
+          "label": "Standout type",
+          "value": "Law & Order"
+        },
+        {
+          "label": "Class",
+          "value": "Pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "At a highway patrol station in Moreau"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Law & Order"
+      ],
+      "spoiler": false,
+      "region": "Moreau, Lummox County"
+    },
+    {
+      "id": "db-vehicles-vapid-anarchist-dominator",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Vapid Anarchist Dominator",
+      "subtitle": "Matte-finish '65 Dominator in a Balsero garage",
+      "body": "A restomod take on the '65 Dominator with modern parts and a flat matte paint job. It's part of the Ripped & Shredded set and sits in a parking garage in Balsero.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Vapid Dominator '65"
+        },
+        {
+          "label": "Standout type",
+          "value": "Ripped & Shredded"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Inside a parking garage in Balsero"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Ripped & Shredded"
+      ],
+      "spoiler": false,
+      "region": "Balsero"
+    },
+    {
+      "id": "db-vehicles-nagasaki-azalea-street-blazer",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Nagasaki Azalea Street Blazer",
+      "subtitle": "One-off Street Blazer outside a Watson Bay home",
+      "body": "A Street Blazer with its own unique paint, from the Girlypop set. You'll find it parked outside a house in Watson Bay.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Nagasaki Street Blazer"
+        },
+        {
+          "label": "Standout type",
+          "value": "Girlypop"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Parked outside a house in Watson Bay"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Girlypop"
+      ],
+      "spoiler": false,
+      "region": "Watson Bay"
+    },
+    {
+      "id": "db-vehicles-bf-beer-buggy-bandito",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "BF Beer Buggy Bandito",
+      "subtitle": "Patriot-sponsored '77 Bandito at Wild Hog Point",
+      "body": "A '77 Bandito dune buggy wearing Patriot sponsor livery, from the Patriot set. It's at a house on Wild Hog Point.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "BF Bandito '77"
+        },
+        {
+          "label": "Standout type",
+          "value": "Patriot"
+        },
+        {
+          "label": "Class",
+          "value": "Off-road"
+        },
+        {
+          "label": "Where to find",
+          "value": "At a home on Wild Hog Point"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Patriot"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-airgator-big-game-airboat",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Airgator Big Game Airboat",
+      "subtitle": "Stars-and-stripes airboat outside Swampy Sal's",
+      "body": "A patriotic-painted Airboat 09 piled with a hunting haul, from the Swamp Style set. It floats in the water just outside Swampy Sal's.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Airgator Airboat 09"
+        },
+        {
+          "label": "Standout type",
+          "value": "Swamp Style"
+        },
+        {
+          "label": "Class",
+          "value": "Boat"
+        },
+        {
+          "label": "Where to find",
+          "value": "On the water outside Swampy Sal's"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Swamp Style"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-declasse-blue-silk-walton",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Declasse Blue Silk Walton",
+      "subtitle": "Pearl-and-gold '81 Walton donk in Rockridge",
+      "body": "An '81 Walton turned into a donk, with a pearlescent paint job and gold trim. It's part of the Donks set and parks in a Rockridge lot.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Declasse Walton '81"
+        },
+        {
+          "label": "Standout type",
+          "value": "Donks"
+        },
+        {
+          "label": "Class",
+          "value": "Pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "In a parking lot in Rockridge"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Donks"
+      ],
+      "spoiler": false,
+      "region": "Rockridge"
+    },
+    {
+      "id": "db-vehicles-ubermacht-booty-fcr-1000",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Übermacht Booty FCR 1000",
+      "subtitle": "Gold-framed FCR 1000 in a VCIA lockup",
+      "body": "An FCR 1000 with a gold frame and extra-fat tires, from the Blinged Up set. It's stored in a lockup at the airport.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Übermacht FCR 1000"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "In a lockup at Vice City International Airport (VCIA)"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Blinged Up"
+      ],
+      "spoiler": false,
+      "region": "Vice City International Airport area"
+    },
+    {
+      "id": "db-vehicles-del-perro-candyman-scorcher",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Del Perro Candyman Scorcher",
+      "subtitle": "Purple Scorcher bike outside a Port Gellhorn store",
+      "body": "A Scorcher mountain bike in a bold purple finish, from the Pedal Power set. It's left outside a convenience store in Port Gellhorn.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Del Perro Scorcher"
+        },
+        {
+          "label": "Standout type",
+          "value": "Pedal Power"
+        },
+        {
+          "label": "Class",
+          "value": "Bicycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a convenience store in Port Gellhorn"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Pedal Power"
+      ],
+      "spoiler": false,
+      "region": "Port Gellhorn"
+    },
+    {
+      "id": "db-vehicles-calder-dot-matrix-dibnah",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Calder Dot Matrix Dibnah",
+      "subtitle": "Pop-art Dibnah boat docked at Rialto Islands",
+      "body": "A Dibnah boat covered in a bright pop-art design, from the Fine Art set. It's tied up at Rialto Islands.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Calder Dibnah"
+        },
+        {
+          "label": "Standout type",
+          "value": "Fine Art"
+        },
+        {
+          "label": "Class",
+          "value": "Boat"
+        },
+        {
+          "label": "Where to find",
+          "value": "Docked at Rialto Islands"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Fine Art"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-osprey-driveshaft-journey",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Osprey Driveshaft Journey",
+      "subtitle": "High-mileage '78 Journey RV in Watson Bay",
+      "body": "A well-traveled '78 Journey motorhome from the DriveShaft Famous set. It's at the home of Antigone Robertson in Watson Bay.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Osprey Journey '78"
+        },
+        {
+          "label": "Standout type",
+          "value": "DriveShaft Famous"
+        },
+        {
+          "label": "Class",
+          "value": "Van"
+        },
+        {
+          "label": "Where to find",
+          "value": "At Antigone Robertson's home in Watson Bay"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "DriveShaft Famous"
+      ],
+      "spoiler": false,
+      "region": "Watson Bay"
+    },
+    {
+      "id": "db-vehicles-vapid-murica-dominator",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Vapid Murica Dominator",
+      "subtitle": "Race-tuned Dominator ASP at Ambrosia Raceway",
+      "body": "A Dominator ASP set up for the track with a red, white and blue paint job, from the Stock Car set. Find it at Ambrosia Raceway Park.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Vapid Dominator ASP"
+        },
+        {
+          "label": "Standout type",
+          "value": "Stock Car"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "At Ambrosia Raceway Park"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Stock Car"
+      ],
+      "spoiler": false,
+      "region": "Ambrosia"
+    },
+    {
+      "id": "db-vehicles-declasse-seafoam-picador",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Declasse Seafoam Picador",
+      "subtitle": "'72 Picador lowrider in an Ocean Beach garage",
+      "body": "A custom lowrider built from the '72 Picador, from the Lowriders set. It's in a parking garage in Ocean Beach.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Declasse Picador '72"
+        },
+        {
+          "label": "Standout type",
+          "value": "Lowriders"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Inside a parking garage in Ocean Beach"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Lowriders"
+      ],
+      "spoiler": false,
+      "region": "Ocean Beach"
+    },
+    {
+      "id": "db-vehicles-declasse-battler-picador",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Declasse Battler Picador",
+      "subtitle": "Reinforced race '72 Picador in a Kelly County barn",
+      "body": "A '72 Picador strengthened and adapted for racing, from the Stock Car set. It's hidden in a barn in South Kelly County.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Declasse Picador '72"
+        },
+        {
+          "label": "Standout type",
+          "value": "Stock Car"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "In a barn in South Kelly County"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Stock Car"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-western-blood-fever-sovereign",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Western Blood Fever Sovereign",
+      "subtitle": "Hot-rodded Sovereign 107 in a La Perle garage",
+      "body": "A Sovereign 107 cruiser with hot rod parts and a custom livery, from the Hot Rods set. It's kept in a garage in La Perle.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Western Sovereign 107"
+        },
+        {
+          "label": "Standout type",
+          "value": "Hot Rods"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "In a garage in La Perle"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Hot Rods"
+      ],
+      "spoiler": false,
+      "region": "La Perle, Vice City"
+    },
+    {
+      "id": "db-vehicles-lure-predator-cold-case-l35p",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Lure Predator Cold Case L35P",
+      "subtitle": "Lost police L35P boat in the Watson Bay swamps",
+      "body": "A police-spec Predator L35P powerboat that's been left in the swamps around Watson Bay. It's part of the Law & Order set.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Lure Predator L35P"
+        },
+        {
+          "label": "Standout type",
+          "value": "Law & Order"
+        },
+        {
+          "label": "Class",
+          "value": "Boat"
+        },
+        {
+          "label": "Where to find",
+          "value": "Abandoned in the swamps of Watson Bay"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Law & Order"
+      ],
+      "spoiler": false,
+      "region": "Watson Bay"
+    },
+    {
+      "id": "db-vehicles-western-cultist-nightblade",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Western Cultist Nightblade",
+      "subtitle": "Green custom Nightblade in a Salton warehouse",
+      "body": "A custom Nightblade in a striking green finish, from the Chopper set. It's in a warehouse in Salton.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Western Nightblade"
+        },
+        {
+          "label": "Standout type",
+          "value": "Chopper"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Inside a warehouse in Salton"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Chopper"
+      ],
+      "spoiler": false,
+      "region": "Salton, Vice City"
+    },
+    {
+      "id": "db-vehicles-willard-getaway-grouse",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Willard Getaway Grouse",
+      "subtitle": "Derby-built '92 Grouse in an Ambrosia garage",
+      "body": "A '92 Grouse fitted with bash bars for demolition racing, so it takes hits better than the stock car. It's part of the Demolition Derby set and sits in a garage in Ambrosia.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Willard Grouse '92"
+        },
+        {
+          "label": "Standout type",
+          "value": "Demolition Derby"
+        },
+        {
+          "label": "Class",
+          "value": "Sedan"
+        },
+        {
+          "label": "Where to find",
+          "value": "In a garage in Ambrosia"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Demolition Derby"
+      ],
+      "spoiler": false,
+      "region": "Ambrosia"
+    },
+    {
+      "id": "db-vehicles-declasse-mud-crasher-rancher",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Declasse Mud Crasher Rancher",
+      "subtitle": "Patriotic mud-spec '86 Rancher in Port Gellhorn",
+      "body": "A modified '86 Rancher with a patriotic design, from the Mudder set. It's in a lockup in Port Gellhorn.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Declasse Rancher '86"
+        },
+        {
+          "label": "Standout type",
+          "value": "Mudder"
+        },
+        {
+          "label": "Class",
+          "value": "Pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "In a lockup in Port Gellhorn"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Mudder"
+      ],
+      "spoiler": false,
+      "region": "Port Gellhorn"
+    },
+    {
+      "id": "db-vehicles-albany-sunrise-emperor",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Albany Sunrise Emperor",
+      "subtitle": "'85 Emperor lowrider in a Stockyard alley",
+      "body": "A one-of-a-kind lowrider made from the '85 Emperor, from the Lowriders set. It's parked down an alley in Stockyard.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Albany Emperor '85"
+        },
+        {
+          "label": "Standout type",
+          "value": "Lowriders"
+        },
+        {
+          "label": "Class",
+          "value": "Sedan"
+        },
+        {
+          "label": "Where to find",
+          "value": "Down an alleyway in Stockyard"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Lowriders"
+      ],
+      "spoiler": false,
+      "region": "Stockyard, Vice City"
+    },
+    {
+      "id": "db-vehicles-bravado-acid-youga",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado Acid Youga",
+      "subtitle": "Hand-painted '79 Youga XL near Gellhorn Raceway",
+      "body": "A '79 Youga XL van covered in colorful hand-painted art, from the Fine Art set. It belongs to a party house near Gellhorn Raceway.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Youga XL '79"
+        },
+        {
+          "label": "Standout type",
+          "value": "Fine Art"
+        },
+        {
+          "label": "Class",
+          "value": "Van"
+        },
+        {
+          "label": "Where to find",
+          "value": "At a party house near Gellhorn Raceway"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Fine Art"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-maibatsu-blue-drake-penumbra",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Blue Drake Penumbra",
+      "subtitle": "Track-ready Penumbra at Ambrosia Raceway",
+      "body": "A Penumbra prepped for the track with a custom finish, from the Stock Car set. It's at Ambrosia Raceway, the same track as the Murica Dominator.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Penumbra"
+        },
+        {
+          "label": "Standout type",
+          "value": "Stock Car"
+        },
+        {
+          "label": "Class",
+          "value": "Coupe"
+        },
+        {
+          "label": "Where to find",
+          "value": "At Ambrosia Raceway"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Stock Car"
+      ],
+      "spoiler": false,
+      "region": "Ambrosia"
     }
   ]
 }
