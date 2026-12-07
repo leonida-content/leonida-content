@@ -1,5 +1,5 @@
 {
-  "version": 88,
+  "version": 89,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -28708,6 +28708,394 @@
       ],
       "spoiler": false,
       "region": "Ambrosia"
+    },
+    {
+      "id": "db-vehicles-declasse-gravekeeper-walton",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Declasse Gravekeeper Walton",
+      "subtitle": "Derby '81 Walton parked behind a Grayson house",
+      "body": "A spooky-themed '81 Walton pickup built for the Demolition Derby set. Look for it tucked behind a house in Grayson.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Declasse Walton '81"
+        },
+        {
+          "label": "Standout type",
+          "value": "Demolition Derby"
+        },
+        {
+          "label": "Class",
+          "value": "Pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "Behind a house in Grayson"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Demolition Derby"
+      ],
+      "spoiler": false,
+      "region": "Grayson"
+    },
+    {
+      "id": "db-vehicles-maibatsu-camo-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Camo Caddy",
+      "subtitle": "Camouflage golf cart by a swamp hut",
+      "body": "A Caddy utility cart wrapped in camo, part of the Swamp Style set. It sits next to a hut out in Buckskin Swamp.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Standout type",
+          "value": "Swamp Style"
+        },
+        {
+          "label": "Class",
+          "value": "Utility"
+        },
+        {
+          "label": "Where to find",
+          "value": "Next to a hut in Buckskin Swamp"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Swamp Style"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-del-perro-glacier-erode",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Del Perro Glacier Erode",
+      "subtitle": "Sparkly blue bike behind a Port Gellhorn store",
+      "body": "An Erode bicycle with a glittering icy-blue paint job, from the Pedal Power set. It's left out behind a store in Port Gellhorn.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Del Perro Erode"
+        },
+        {
+          "label": "Standout type",
+          "value": "Pedal Power"
+        },
+        {
+          "label": "Class",
+          "value": "Bicycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Behind a store in Port Gellhorn"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Pedal Power"
+      ],
+      "spoiler": false,
+      "region": "Port Gellhorn"
+    },
+    {
+      "id": "db-vehicles-maibatsu-pacific-manchez",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Pacific Manchez",
+      "subtitle": "Race-prepped Manchez at a South Kelly gas station",
+      "body": "A Manchez dirt bike set up for racing and painted in Leonida-style colors. It belongs to the Race Bikes set and waits at a gas station in South Kelly County.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Manchez"
+        },
+        {
+          "label": "Standout type",
+          "value": "Race Bikes"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "At a gas station in South Kelly County"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Race Bikes"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-bravado-driveshaft-banshee",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado DriveShaft Banshee",
+      "subtitle": "Dirt-track Banshee in a Hamlet junkyard",
+      "body": "A Banshee raised and beefed up for dirt-track racing, from the DriveShaft Famous set. You'll find it sitting in a junkyard in Hamlet.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Banshee"
+        },
+        {
+          "label": "Standout type",
+          "value": "DriveShaft Famous"
+        },
+        {
+          "label": "Class",
+          "value": "Sports"
+        },
+        {
+          "label": "Where to find",
+          "value": "In a junkyard in Hamlet"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "DriveShaft Famous"
+      ],
+      "spoiler": false,
+      "region": "Hamlet"
+    },
+    {
+      "id": "db-vehicles-lapwing-kyles-mallard",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Lapwing Kyle's Mallard",
+      "subtitle": "Crop-dusting plane on a Frogswater farm",
+      "body": "A Mallard that a local farmer uses to dust his crops, from the Retro set. It's parked on Kyle's farm in Frogswater.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Lapwing Mallard"
+        },
+        {
+          "label": "Standout type",
+          "value": "Retro"
+        },
+        {
+          "label": "Class",
+          "value": "Plane"
+        },
+        {
+          "label": "Where to find",
+          "value": "On Kyle's farm in Frogswater"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Retro"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-lapwing-silver-bullet-mallard",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Lapwing Silver Bullet Mallard",
+      "subtitle": "Shiny silver Mallard in a Wild Hog Point hangar",
+      "body": "A custom Mallard with a polished silver finish, from the Retro set. It's stored inside a hangar at Wild Hog Point.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Lapwing Mallard"
+        },
+        {
+          "label": "Standout type",
+          "value": "Retro"
+        },
+        {
+          "label": "Class",
+          "value": "Plane"
+        },
+        {
+          "label": "Where to find",
+          "value": "Inside a hangar at Wild Hog Point"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Retro"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-vapid-citrus-ganado",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Vapid Citrus Ganado",
+      "subtitle": "Bold '70 Ganado at a home near Capri",
+      "body": "A '70 Ganado with a loud citrus paint scheme and air filters poking out of the hood, from the Ripped & Shredded set. It's parked at a house near Capri.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Vapid Ganado '70"
+        },
+        {
+          "label": "Standout type",
+          "value": "Ripped & Shredded"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "At a residence near Capri"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Ripped & Shredded"
+      ],
+      "spoiler": false,
+      "region": "Mariana County"
+    },
+    {
+      "id": "db-vehicles-pfister-bubblegum-growler",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Pfister Bubblegum Growler",
+      "subtitle": "Hot-pink Growler in a rich Vice City home's garage",
+      "body": "A Growler with a bright bubblegum-pink makeover, from the Girlypop set. It's kept in the garage of a wealthy home in Vice City.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Pfister Growler"
+        },
+        {
+          "label": "Standout type",
+          "value": "Girlypop"
+        },
+        {
+          "label": "Class",
+          "value": "Sports"
+        },
+        {
+          "label": "Where to find",
+          "value": "In the garage of a wealthy home in Vice City"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Girlypop"
+      ],
+      "spoiler": false,
+      "region": "Vice City"
+    },
+    {
+      "id": "db-vehicles-buckingham-princess-jubilee",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Buckingham Princess Jubilee",
+      "subtitle": "Lifted luxury Jubilee at a wealthy Vice City home",
+      "body": "A Jubilee luxury SUV raised up and fitted with chunky tires, from the Girlypop set. It's parked at a wealthy home in Vice City.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Buckingham Jubilee"
+        },
+        {
+          "label": "Standout type",
+          "value": "Girlypop"
+        },
+        {
+          "label": "Class",
+          "value": "SUV"
+        },
+        {
+          "label": "Where to find",
+          "value": "At a wealthy home in Vice City"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Girlypop"
+      ],
+      "spoiler": false,
+      "region": "Vice City"
+    },
+    {
+      "id": "db-vehicles-maibatsu-royal-sanchez",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Royal Sanchez",
+      "subtitle": "Custom Sanchez locked in a North Mariana container",
+      "body": "A Sanchez with a custom livery from the Race Bikes set. It's sealed inside a shipping container in North Mariana County, so bring the Cut-Off Tool to open it.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Sanchez"
+        },
+        {
+          "label": "Standout type",
+          "value": "Race Bikes"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Inside a shipping container in North Mariana County, northeast of Grassrivers"
+        },
+        {
+          "label": "Unlock",
+          "value": "Needs the Cut-Off Tool (story unlock) to open the container"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Race Bikes"
+      ],
+      "spoiler": false,
+      "region": "Mariana County"
+    },
+    {
+      "id": "db-vehicles-invetero-spiderweb-coquette",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Invetero Spiderweb Coquette",
+      "subtitle": "Red web-patterned Coquette behind a keypad garage",
+      "body": "A red Coquette covered in a spiderweb pattern, from the Retro set. It's locked in the garage of a party house in Key Lento. Head upstairs and check the framed photo of the car: its date is the keypad code for the garage's back door.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Invetero Coquette"
+        },
+        {
+          "label": "Standout type",
+          "value": "Retro"
+        },
+        {
+          "label": "Where to find",
+          "value": "Garage of a party house in Key Lento"
+        },
+        {
+          "label": "Garage code",
+          "value": "092319 (the date on the framed photo upstairs)"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Retro"
+      ],
+      "spoiler": false,
+      "region": "Leonida Keys"
     }
   ]
 }
