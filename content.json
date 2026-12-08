@@ -1,5 +1,5 @@
 {
-  "version": 89,
+  "version": 90,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -29096,6 +29096,482 @@
       ],
       "spoiler": false,
       "region": "Leonida Keys"
+    },
+    {
+      "id": "db-vehicles-bravado-love-fist-youga",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado Love Fist Youga",
+      "subtitle": "Band tour van parked in an airport hangar",
+      "body": "A '74 Youga van painted up for the fictional rock band Love Fist, part of the Throwback set. It's stored in a hangar on the north side of Vice City International Airport, right beside the matching Love Fist Shamal jet. Airport security patrols the area, so sneak in or expect a wanted level.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado '74 Youga"
+        },
+        {
+          "label": "Standout type",
+          "value": "Throwback"
+        },
+        {
+          "label": "Class",
+          "value": "Van"
+        },
+        {
+          "label": "Where to find",
+          "value": "North hangar at Vice City International Airport (VCIA)"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Throwback"
+      ],
+      "spoiler": false,
+      "region": "Vice City"
+    },
+    {
+      "id": "db-vehicles-buckingham-love-fist-shamal",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Buckingham Love Fist Shamal",
+      "subtitle": "Band-liveried private jet at VCIA",
+      "body": "A Shamal business jet in Love Fist band colors, from the Throwback set. You'll find it in a hangar at Vice City International Airport, next to the Love Fist Youga. Grab both on the same trip, but watch for airport security.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Buckingham Shamal"
+        },
+        {
+          "label": "Standout type",
+          "value": "Throwback"
+        },
+        {
+          "label": "Class",
+          "value": "Plane"
+        },
+        {
+          "label": "Where to find",
+          "value": "Hangar at Vice City International Airport (VCIA), beside the Love Fist Youga"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Throwback",
+        "Aircraft"
+      ],
+      "spoiler": false,
+      "region": "Vice City"
+    },
+    {
+      "id": "db-vehicles-bravado-gator-shack-bison",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado Gator Shack Bison",
+      "subtitle": "Restaurant delivery pickup in Big Pine",
+      "body": "An old Bison 900 pickup wrapped in ads for a gator meat restaurant, part of the Swamp Style set. The restaurant uses it for deliveries, and it sits near the business in Big Pine out in the Grassrivers.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Bison 900 '95"
+        },
+        {
+          "label": "Standout type",
+          "value": "Swamp Style"
+        },
+        {
+          "label": "Class",
+          "value": "Pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "By a gator meat restaurant in Big Pine, Grassrivers"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Swamp Style"
+      ],
+      "spoiler": false,
+      "region": "Grassrivers, Mariana County"
+    },
+    {
+      "id": "db-vehicles-vapid-jackals-caracara",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Vapid Jackals Caracara",
+      "subtitle": "Team-branded 4x4 at the Capri stadium",
+      "body": "A Caracara 4x4 in the livery of the Capri City Jackals sports team, from the Clout Chaser set. It's parked at the team's home stadium in Capri.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Vapid Caracara 4x4"
+        },
+        {
+          "label": "Standout type",
+          "value": "Clout Chaser"
+        },
+        {
+          "label": "Class",
+          "value": "Pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "Capri City Jackals home stadium, Capri"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Clout Chaser"
+      ],
+      "spoiler": false,
+      "region": "Capri"
+    },
+    {
+      "id": "db-vehicles-vapid-old-glory-caracara",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Vapid Old Glory Caracara",
+      "subtitle": "Stars-and-stripes 4x4 in Ambrosia",
+      "body": "A Caracara 4x4 covered in a bold stars-and-stripes paint job, one of the Patriot set. Look for it in a parking lot in Ambrosia.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Vapid Caracara 4x4"
+        },
+        {
+          "label": "Standout type",
+          "value": "Patriot"
+        },
+        {
+          "label": "Class",
+          "value": "Pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "Parking lot in Ambrosia"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Patriot"
+      ],
+      "spoiler": false,
+      "region": "Ambrosia"
+    },
+    {
+      "id": "db-vehicles-albany-narcos-cavalcade",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Albany Narcos Cavalcade",
+      "subtitle": "Promo SUV for the Vice City Narcos",
+      "body": "A Cavalcade XL used to promote the Vice City Narcos team, part of the Clout Chaser set. It's kept in an underground parking garage in Downtown Vice City, beneath the arena.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Albany Cavalcade XL"
+        },
+        {
+          "label": "Standout type",
+          "value": "Clout Chaser"
+        },
+        {
+          "label": "Class",
+          "value": "SUV"
+        },
+        {
+          "label": "Where to find",
+          "value": "Underground parking garage in Downtown Vice City"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Clout Chaser"
+      ],
+      "spoiler": false,
+      "region": "Vice City"
+    },
+    {
+      "id": "db-vehicles-karin-trash-rebel",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Karin Trash Rebel",
+      "subtitle": "Reinforced derby pickup by a trailer",
+      "body": "A beat-up '84 Rebel pickup beefed up to survive heavy hits, from the Demolition Derby set. It's parked beside a trailer in Ambrosia.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Karin '84 Rebel"
+        },
+        {
+          "label": "Standout type",
+          "value": "Demolition Derby"
+        },
+        {
+          "label": "Class",
+          "value": "Pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "Next to a trailer in Ambrosia"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Demolition Derby"
+      ],
+      "spoiler": false,
+      "region": "Ambrosia"
+    },
+    {
+      "id": "db-vehicles-vapid-darkling-dominator",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Vapid Darkling Dominator",
+      "subtitle": "Iridescent track car at the raceway",
+      "body": "A Dominator set up for track racing with a color-shifting finish, part of the Stock Car set. It's at Gellhorn International Raceway, so it pairs nicely with a few laps while you're there.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Vapid Dominator"
+        },
+        {
+          "label": "Standout type",
+          "value": "Stock Car"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Gellhorn International Raceway"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Stock Car"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-pfister-pink-licorice-astron",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Pfister Pink Licorice Astron",
+      "subtitle": "Hot-pink SUV in a Belville garage",
+      "body": "An Astron crossover with hot pink accents, from the Girlypop set. It's locked in the garage of a house in Belville. Its modern security may mean you need the Key Cloner.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Pfister Astron"
+        },
+        {
+          "label": "Standout type",
+          "value": "Girlypop"
+        },
+        {
+          "label": "Class",
+          "value": "SUV"
+        },
+        {
+          "label": "Where to find",
+          "value": "Garage of a house in Belville"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Girlypop"
+      ],
+      "spoiler": false,
+      "region": "Belville"
+    },
+    {
+      "id": "db-vehicles-lcc-final-chapter-avarus",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "LCC Final Chapter Avarus",
+      "subtitle": "Biker club chopper in an Ambrosia driveway",
+      "body": "An Avarus chopper customized in the style of the Final Chapter motorcycle club, part of the Chopper set. It's parked outside a suburban home in Ambrosia. Take it to Ledford Motorcycle Workshop for chopper upgrades.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "LCC Avarus"
+        },
+        {
+          "label": "Standout type",
+          "value": "Chopper"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a suburban home in Ambrosia"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Chopper"
+      ],
+      "spoiler": false,
+      "region": "Ambrosia"
+    },
+    {
+      "id": "db-vehicles-lcc-hellraiser-avarus",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "LCC Hellraiser Avarus",
+      "subtitle": "Chopper parked outside a Millport bar",
+      "body": "A wild custom Avarus chopper from the Chopper set. You'll find it parked against the side of a bar in Millport, up in Lummox County.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "LCC Avarus"
+        },
+        {
+          "label": "Standout type",
+          "value": "Chopper"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Beside a bar in Millport"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Chopper"
+      ],
+      "spoiler": false,
+      "region": "Lummox County"
+    },
+    {
+      "id": "db-vehicles-western-oxygen-zombie-bobber",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Western Oxygen Zombie Bobber",
+      "subtitle": "Twin-exhaust retro bike in Washington Beach",
+      "body": "A retro-styled Zombie Bobber with twin exhausts, from the Hot Rods set. It's sitting in a parking lot in Washington Beach.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Western Zombie Bobber"
+        },
+        {
+          "label": "Standout type",
+          "value": "Hot Rods"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Parking lot in Washington Beach"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Hot Rods"
+      ],
+      "spoiler": false,
+      "region": "Washington Beach, Vice City"
+    },
+    {
+      "id": "db-vehicles-western-emerald-zombie-bobber",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Western Emerald Zombie Bobber",
+      "subtitle": "Green bobber behind a house in Grayson",
+      "body": "A green-finished Zombie Bobber parked out in the open behind a house in Grayson. No special tools are needed to reach it.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Western Zombie Bobber"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Behind a house in Grayson"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Grayson"
+    },
+    {
+      "id": "db-vehicles-maibatsu-party-girl-penumbra",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Party Girl Penumbra",
+      "subtitle": "Pink-trimmed coupe at a Capri hotel",
+      "body": "A Penumbra coupe with hot pink accents and underglow, part of the Girlypop set. It's in a hotel parking lot in Capri.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Penumbra"
+        },
+        {
+          "label": "Standout type",
+          "value": "Girlypop"
+        },
+        {
+          "label": "Class",
+          "value": "Coupe"
+        },
+        {
+          "label": "Where to find",
+          "value": "Hotel parking lot in Capri"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Girlypop"
+      ],
+      "spoiler": false,
+      "region": "Capri"
+    },
+    {
+      "id": "db-vehicles-vapid-peppermint-stanier",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Vapid Peppermint Stanier",
+      "subtitle": "Candy-striped donk outside a La Perle store",
+      "body": "A lifted Stanier sedan on big wheels with a peppermint-candy look, from the Donks set. It's parked outside a store in La Perle. Capri Classic handles its muscle-style upgrades.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Vapid Stanier G2"
+        },
+        {
+          "label": "Standout type",
+          "value": "Donks"
+        },
+        {
+          "label": "Class",
+          "value": "Sedan"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a store in La Perle"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Donks"
+      ],
+      "spoiler": false,
+      "region": "La Perle, Vice City"
     }
   ]
 }
