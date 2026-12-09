@@ -1,5 +1,5 @@
 {
-  "version": 90,
+  "version": 91,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -29572,6 +29572,294 @@
       ],
       "spoiler": false,
       "region": "La Perle, Vice City"
+    },
+    {
+      "id": "db-vehicles-declasse-applesauce-bobcat",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Declasse Applesauce Bobcat",
+      "subtitle": "Locked away in an apple orchard garage",
+      "body": "A one-off Bobcat shut inside the farmhouse garage at the Red Apple Orchard in Manifest Canyon. The door has a keypad: the code is printed in an old 1982 magazine up in the loft of the orchard's red barn (climb the tractor to reach it).",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Declasse Bobcat"
+        },
+        {
+          "label": "Where to find",
+          "value": "Farmhouse garage at the Red Apple Orchard, Manifest Canyon"
+        },
+        {
+          "label": "Garage code",
+          "value": "360782"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-vehicles-declasse-trippin-picador",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Declasse Trippin' Picador",
+      "subtitle": "Psychedelic Picador hidden at a Frogswater farm",
+      "body": "A Picador with a wild, colorful paint job from the Fine Art set. It's kept on a farm in Frogswater, east of Port Gellhorn. The farm is private property, so hanging around makes the workers hostile and they'll call the police. Grab it and go.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Declasse Picador"
+        },
+        {
+          "label": "Standout type",
+          "value": "Fine Art"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Farm in Frogswater, east of Port Gellhorn"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Fine Art"
+      ],
+      "spoiler": false,
+      "region": "Frogswater"
+    },
+    {
+      "id": "db-vehicles-western-obsidian-sovereign",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Western Obsidian Sovereign",
+      "subtitle": "Dark chopper sealed in a Draper Island container",
+      "body": "A blacked-out Sovereign chopper from the Retro set. It's locked in a SCOOP shipping container sitting on top of a stack of containers on Draper Island. Use a tall vehicle to climb up, and bring the Cut-Off Tool to break the padlock.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Western Sovereign"
+        },
+        {
+          "label": "Standout type",
+          "value": "Retro"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "SCOOP container on top of a container stack, Draper Island"
+        },
+        {
+          "label": "Requires",
+          "value": "Cut-Off Tool"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Retro"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-nagasaki-chrome-street-blazer",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Nagasaki Chrome Street Blazer",
+      "subtitle": "Chrome quad in a Port Gellhorn container",
+      "body": "A shiny chrome Street Blazer quad bike. It's locked in a SCOOP container at a roadside building site near the Starlet Motel, north of Mitchell Auto Center. You'll need the Cut-Off Tool, which you get during Chapter 3.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Nagasaki Street Blazer"
+        },
+        {
+          "label": "Class",
+          "value": "Quad"
+        },
+        {
+          "label": "Where to find",
+          "value": "SCOOP container at a building site near the Starlet Motel, Port Gellhorn"
+        },
+        {
+          "label": "Requires",
+          "value": "Cut-Off Tool (Chapter 3)"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Port Gellhorn"
+    },
+    {
+      "id": "db-vehicles-maibatsu-partytime-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Partytime Caddy",
+      "subtitle": "Golf cart trailing a bunch of balloons",
+      "body": "A Caddy golf cart decked out with colorful balloons, part of the Leonida Man set. It's parked right outside a bargain store in central Port Gellhorn.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Standout type",
+          "value": "Leonida Man"
+        },
+        {
+          "label": "Class",
+          "value": "Utility"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a bargain store in central Port Gellhorn"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Leonida Man"
+      ],
+      "spoiler": false,
+      "region": "Port Gellhorn"
+    },
+    {
+      "id": "db-vehicles-maibatsu-punk-putter-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Punk Putter Caddy",
+      "subtitle": "Loud custom golf cart on the Mount Hailes course",
+      "body": "A Caddy with a flashy custom finish and oversized wheels. It sits out on the golf course grass at Mount Hailes Country Club. Security guards patrol the course and will chase you off, so be quick.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Class",
+          "value": "Utility"
+        },
+        {
+          "label": "Where to find",
+          "value": "On the golf course at Mount Hailes Country Club, Waning Sands"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-maibatsu-celebration-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Celebration Caddy",
+      "subtitle": "Balloon-covered cart in a country club garage",
+      "body": "A party-themed Caddy covered in big balloons. It's stored in a garage at Mount Hailes Country Club in Waning Sands.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Class",
+          "value": "Utility"
+        },
+        {
+          "label": "Where to find",
+          "value": "Garage at Mount Hailes Country Club, Waning Sands"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-maibatsu-lowrider-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Lowrider Caddy",
+      "subtitle": "Golf cart with lowrider style and big wire wheels",
+      "body": "A Caddy done up like a lowrider, with a custom finish and large wire wheels. It's parked outside a home in the Dwindle Wood community on Vinewood Beach.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Class",
+          "value": "Utility"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a home in Dwindle Wood, Vinewood Beach"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-maibatsu-donk-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Donk Caddy",
+      "subtitle": "Lifted golf cart at a retirement community",
+      "body": "A tricked-out Caddy with a donk-style lift. You'll find it at the Dwindle Wood Retirement Community on Vinewood Beach.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Class",
+          "value": "Utility"
+        },
+        {
+          "label": "Where to find",
+          "value": "Dwindle Wood Retirement Community, Vinewood Beach"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-maibatsu-lowrider-boomazoom",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Lowrider Boomazoom",
+      "subtitle": "Mobility scooter with lowrider flair",
+      "body": "A Boomazoom mobility scooter customized to look a bit like a lowrider. It sits in the Dwindle Wood community on Vinewood Beach. Don't expect any speed.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Boomazoom"
+        },
+        {
+          "label": "Where to find",
+          "value": "Dwindle Wood community, Vinewood Beach"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
     }
   ]
 }
