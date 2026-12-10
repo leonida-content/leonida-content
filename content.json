@@ -1,5 +1,5 @@
 {
-  "version": 91,
+  "version": 92,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -29860,6 +29860,440 @@
       ],
       "spoiler": false,
       "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-buckingham-gold-scarab-windsor",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Buckingham Gold Scarab Windsor",
+      "subtitle": "Gold-trimmed Windsor in a beach mansion garage",
+      "body": "A gold-themed Windsor from the Blinged Up set. Walk up the long driveway of the beachfront mansion between Waning Sands and Vice Beach and check the garage on the right. You can scan it without taking it, but driving it away needs the Key Cloner, and it has a tracker fitted.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Buckingham Windsor"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Where to find",
+          "value": "Right-hand garage of a beachfront mansion between Waning Sands and Vice Beach"
+        },
+        {
+          "label": "Needs",
+          "value": "Key Cloner"
+        },
+        {
+          "label": "Cost to register",
+          "value": "$31,650"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Blinged Up"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-calder-ambergris-torlan",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Calder Ambergris Torlan",
+      "subtitle": "Gold yacht stored in a dockside hangar",
+      "body": "A golden Torlan from the Blinged Up set, kept inside the Forbes Marine hangar at the docks on the southern edge of Leonard County. Slip in through the small side door to scan it. To actually sail it, open the big rear doors, hitch it to the tow pickup inside and back it into the water. Workers may get hostile and call the cops.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Calder Torlan"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Type",
+          "value": "Yacht"
+        },
+        {
+          "label": "Where to find",
+          "value": "Forbes Marine hangar, docks in southern Leonard County"
+        },
+        {
+          "label": "Tip",
+          "value": "Use the tow pickup in the hangar to launch it"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Blinged Up"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-gallivanter-big-shot-baller-st-d",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Gallivanter Big Shot Baller ST-D",
+      "subtitle": "Gold-wheeled Baller in Washington Beach",
+      "body": "A flashy Baller ST-D on oversized gold wheels, part of the Blinged Up set. It's parked by a luxury apartment building in Washington Beach.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Gallivanter Baller ST-D"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Where to find",
+          "value": "By a luxury apartment building, Washington Beach"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Blinged Up"
+      ],
+      "spoiler": false,
+      "region": "Washington Beach, Vice City"
+    },
+    {
+      "id": "db-vehicles-maibatsu-glamor-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Glamor Caddy",
+      "subtitle": "Golden golf cart near Mount Hailes",
+      "body": "A gold-finished Caddy from the Blinged Up set. Look for it around the Mount Hailes country club and golf course, north of Waning Sands.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Class",
+          "value": "Utility"
+        },
+        {
+          "label": "Where to find",
+          "value": "Near the Mount Hailes country club golf course"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Blinged Up"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-maibatsu-nugget-boomazoom",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Nugget Boomazoom",
+      "subtitle": "Gold mobility scooter at a Catalan Island mansion",
+      "body": "A solid-gold-look mobility scooter from the Blinged Up set. It sits in the grounds of a mansion on Catalan Island, between Vice City and Vice Beach. It only shows up in daytime, so sleep or wait if the yard is empty. It's very slow, but you can hop on and ride off.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Boomazoom"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Where to find",
+          "value": "Mansion grounds on Catalan Island"
+        },
+        {
+          "label": "When",
+          "value": "Daytime only"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Blinged Up"
+      ],
+      "spoiler": false,
+      "region": "Catalan Island"
+    },
+    {
+      "id": "db-vehicles-pfister-buttermilk-comet-retro",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Pfister Buttermilk Comet Retro",
+      "subtitle": "Blinged Up Comet Retro in a Capri garage",
+      "body": "A one-off Comet Retro from the Blinged Up set. It's locked in the garage of a waterfront mansion on Coconut Cove Court in Capri, so expect to deal with the garage door before you can get to it.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Pfister Comet Retro"
+        },
+        {
+          "label": "Standout type",
+          "value": "Blinged Up"
+        },
+        {
+          "label": "Where to find",
+          "value": "Waterfront mansion garage, Coconut Cove Court, Capri"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Blinged Up"
+      ],
+      "spoiler": false,
+      "region": "Capri"
+    },
+    {
+      "id": "db-vehicles-annis-pixel-elegy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Annis Pixel Elegy",
+      "subtitle": "Street Racer Elegy locked in a Capri container",
+      "body": "A one-off Elegy from the Street Racer set. It's inside a yellow SCOOP shipping container at a building site in southern Capri. Clear the junk in front of the doors (the excavator on site works well), then open the container with the Cut-Off Tool.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Annis Elegy"
+        },
+        {
+          "label": "Standout type",
+          "value": "Street Racer"
+        },
+        {
+          "label": "Where to find",
+          "value": "Yellow container at a building site, southern Capri"
+        },
+        {
+          "label": "Needs",
+          "value": "Cut-Off Tool (Chapter 3)"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Street Racer"
+      ],
+      "spoiler": false,
+      "region": "Capri"
+    },
+    {
+      "id": "db-vehicles-benefactor-lagoon-schafter",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Benefactor Lagoon Schafter",
+      "subtitle": "Race-prepped Schafter in an Ocean Beach container",
+      "body": "A Street Racer take on the Schafter sedan. It's shut inside a yellow shipping container by the ball field lawn in central Ocean Beach. You'll need the Cut-Off Tool to get in.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Benefactor Schafter"
+        },
+        {
+          "label": "Standout type",
+          "value": "Street Racer"
+        },
+        {
+          "label": "Class",
+          "value": "Sedan"
+        },
+        {
+          "label": "Where to find",
+          "value": "Yellow container by the ball field, central Ocean Beach"
+        },
+        {
+          "label": "Needs",
+          "value": "Cut-Off Tool"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Street Racer"
+      ],
+      "spoiler": false,
+      "region": "Ocean Beach"
+    },
+    {
+      "id": "db-vehicles-pfister-hornet-growler",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Pfister Hornet Growler",
+      "subtitle": "Street Racer Growler in an Ocean Beach garage",
+      "body": "A custom Growler from the Street Racer set. Find it inside a multi-story parking garage in Ocean Beach.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Pfister Growler"
+        },
+        {
+          "label": "Standout type",
+          "value": "Street Racer"
+        },
+        {
+          "label": "Where to find",
+          "value": "Parking garage, Ocean Beach"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Street Racer"
+      ],
+      "spoiler": false,
+      "region": "Ocean Beach"
+    },
+    {
+      "id": "db-vehicles-vapid-kinetic-dominator",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Vapid Kinetic Dominator",
+      "subtitle": "Race-spec Dominator in Rockridge",
+      "body": "A Dominator with a custom paint job and racing upgrades, part of the Street Racer set. It's parked in a parking garage in Rockridge.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Vapid Dominator"
+        },
+        {
+          "label": "Standout type",
+          "value": "Street Racer"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Parking garage, Rockridge"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Street Racer"
+      ],
+      "spoiler": false,
+      "region": "Rockridge"
+    },
+    {
+      "id": "db-vehicles-seashark-revolutionary-azure",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Seashark Revolutionary Azure",
+      "subtitle": "Patriotic jet ski on a Key Lento driveway",
+      "body": "A one-off Azure jet ski from the Patriot set. It sits on a trailer in the driveway of a home on Sunset Drive in Key Lento.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Seashark Azure"
+        },
+        {
+          "label": "Standout type",
+          "value": "Patriot"
+        },
+        {
+          "label": "Type",
+          "value": "Jet ski"
+        },
+        {
+          "label": "Where to find",
+          "value": "Trailer in a driveway on Sunset Drive, Key Lento"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Patriot"
+      ],
+      "spoiler": false,
+      "region": "Key Lento"
+    },
+    {
+      "id": "db-vehicles-maibatsu-seashell-boomazoom",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Seashell Boomazoom",
+      "subtitle": "Beachy mobility scooter on Waxman Island",
+      "body": "A seashell-themed Boomazoom from the Girlypop set. Look for it on Waxman Island, east of Vice City.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Boomazoom"
+        },
+        {
+          "label": "Standout type",
+          "value": "Girlypop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Waxman Island"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Girlypop"
+      ],
+      "spoiler": false,
+      "region": "Waxman Island"
+    },
+    {
+      "id": "db-vehicles-lapwing-black-dragon-mallard",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Lapwing Black Dragon Mallard",
+      "subtitle": "Stunt-plane reward for Knife Flights",
+      "body": "A dragon-themed Mallard stunt plane. You earn it by completing all of the Knife Flight stunts.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Lapwing Mallard"
+        },
+        {
+          "label": "Class",
+          "value": "Plane"
+        },
+        {
+          "label": "How to get",
+          "value": "Complete the Knife Flight stunts"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Reward"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-karin-brets-rebel",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Karin Bret's Rebel",
+      "subtitle": "Hunting truck gifted by Bret Vogel",
+      "body": "Bret Vogel's hunting-spec Rebel pickup. He hands it over as a thank-you once you finish his hunting contracts, and it waits for you at his shop, Killtelligence Provisions.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Karin '84 Rebel"
+        },
+        {
+          "label": "How to get",
+          "value": "Finish Bret Vogel's hunting contracts"
+        },
+        {
+          "label": "Where to find",
+          "value": "Killtelligence Provisions, after unlocking"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Reward"
+      ],
+      "spoiler": false
     }
   ]
 }
