@@ -1,11 +1,19 @@
 {
-  "version": 92,
+  "version": 93,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
     "Xbox Series X|S"
   ],
   "news": [
+    {
+      "id": "news-update-dec-8",
+      "title": "Dec 8 patch fixes three story missions",
+      "summary": "Rockstar's third post-launch update (about 612 MB on PS5, 1.77 GB on Xbox Series X|S) fixes Fully Catered showing twice and crashing, Power Play's photo and whiteboard objectives, and missing explosive bags in The Cartel Heist. It also improves autosaves and fixes invisible player models, getting stuck in Joey's Mod Shop, falling through the map while on the phone, and wrong Wanted Levels.",
+      "date": "2026-12-08",
+      "status": "official",
+      "sourceURL": "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+    },
     {
       "id": "news-update-930-087-001",
       "title": "Second patch fixes story blockers and Xbox frame rate",
@@ -30294,6 +30302,335 @@
         "Reward"
       ],
       "spoiler": false
+    },
+    {
+      "id": "db-vehicles-airgator-kowaachobee-airboat",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Airgator Kowaachobee Airboat",
+      "subtitle": "Swamp Style airboat at a Buckskin Swamp lookout",
+      "body": "A themed airboat from the Swamp Style set. It's moored by a viewing platform in Buckskin Swamp.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Airgator Airboat"
+        },
+        {
+          "label": "Standout type",
+          "value": "Swamp Style"
+        },
+        {
+          "label": "Class",
+          "value": "Boat"
+        },
+        {
+          "label": "Where to find",
+          "value": "Viewing platform dock, Buckskin Swamp"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Swamp Style"
+      ],
+      "spoiler": false,
+      "region": "Buckskin Swamp, Kelly County"
+    },
+    {
+      "id": "db-vehicles-western-peacock-sovereign",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Western Peacock Sovereign",
+      "subtitle": "Iridescent cruiser hidden behind a Grassrivers store",
+      "body": "A Sovereign motorcycle with a shimmering iridescent paint job and oversized exhausts, from the Retro set. Look in the back room behind a gas station convenience store in Grassrivers.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Western Sovereign 107"
+        },
+        {
+          "label": "Standout type",
+          "value": "Retro"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Back room of a gas station store, Grassrivers"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Retro"
+      ],
+      "spoiler": false,
+      "region": "Grassrivers, Mariana County"
+    },
+    {
+      "id": "db-vehicles-vapid-rocket-slamvan",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Vapid Rocket Slamvan",
+      "subtitle": "Supercharged Slamvan at a Watson Bay marina",
+      "body": "A '56 Slamvan with a big supercharger sticking out of the hood. It's locked inside a building at a marina in Watson Bay.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Vapid '56 Slamvan"
+        },
+        {
+          "label": "Where to find",
+          "value": "Inside a building at a Watson Bay marina"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Watson Bay"
+    },
+    {
+      "id": "db-vehicles-bravado-driveshaft-gauntlet",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado DriveShaft Gauntlet",
+      "subtitle": "Rusty dirt-track Gauntlet in a Grayson shed",
+      "body": "Sid Thompson's DriveShaft Famous Gauntlet, rusty with its supercharger poking through the hood. It sits in an open wooden shed behind his house in Grayson. The shed lock doesn't need the Key Cloner.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Gauntlet"
+        },
+        {
+          "label": "Standout type",
+          "value": "DriveShaft Famous"
+        },
+        {
+          "label": "Where to find",
+          "value": "Shed behind Sid Thompson's house, Grayson"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "DriveShaft Famous"
+      ],
+      "spoiler": false,
+      "region": "Grayson"
+    },
+    {
+      "id": "db-vehicles-bravado-driveshaft-youga",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado DriveShaft Youga",
+      "subtitle": "Jillian Jones's van in Millport",
+      "body": "Jillian Jones's DriveShaft Famous Youga van. It's kept at her home in Millport.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Youga"
+        },
+        {
+          "label": "Standout type",
+          "value": "DriveShaft Famous"
+        },
+        {
+          "label": "Class",
+          "value": "Van"
+        },
+        {
+          "label": "Where to find",
+          "value": "Jillian Jones's house, Millport"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "DriveShaft Famous"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-western-driveshaft-sovereign",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Western DriveShaft Sovereign",
+      "subtitle": "Hunter Bradley's custom bike near Gellhorn",
+      "body": "Hunter Bradley's DriveShaft Famous Sovereign motorcycle. Look for it at his place in the Gellhorn area.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Western Sovereign 107"
+        },
+        {
+          "label": "Standout type",
+          "value": "DriveShaft Famous"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Hunter Bradley's home, Gellhorn area"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "DriveShaft Famous"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-maibatsu-cellerica-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Cellerica Caddy",
+      "subtitle": "Tech campus cart in Belville",
+      "body": "A custom Caddy that Cellerica staff use to get around their company campus in Belville. It's part of the Leonida Man set.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Standout type",
+          "value": "Leonida Man"
+        },
+        {
+          "label": "Class",
+          "value": "Utility"
+        },
+        {
+          "label": "Where to find",
+          "value": "Cellerica campus, Belville"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Leonida Man"
+      ],
+      "spoiler": false,
+      "region": "Belville"
+    },
+    {
+      "id": "db-vehicles-maibatsu-donk-boomazoom",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Donk Boomazoom",
+      "subtitle": "Lifted Boomazoom on the Vice Beach coast",
+      "body": "A Boomazoom given a tall donk-style lift and big wheels, from the Leonida Man set. Look for it by the coast in Vice Beach.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Boomazoom"
+        },
+        {
+          "label": "Standout type",
+          "value": "Leonida Man"
+        },
+        {
+          "label": "Where to find",
+          "value": "By the coast, Vice Beach"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Leonida Man"
+      ],
+      "spoiler": false,
+      "region": "Vice Beach"
+    },
+    {
+      "id": "db-vehicles-dinka-diy-chavos",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Dinka DIY Chavos",
+      "subtitle": "Home-painted Chavos in La Perle",
+      "body": "A one-off Chavos XS with a homemade paint job, from the Leonida Man set. It's parked outside an apartment building in La Perle.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Dinka Chavos XS"
+        },
+        {
+          "label": "Standout type",
+          "value": "Leonida Man"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside an apartment building, La Perle"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Leonida Man"
+      ],
+      "spoiler": false,
+      "region": "La Perle, Vice City"
+    },
+    {
+      "id": "db-vehicles-bravado-king-of-swing-youga",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado King of Swing Youga",
+      "subtitle": "Flower-painted van at a Watson Bay RV park",
+      "body": "A '74 Youga with a floral paint job from the Fine Art set. It's parked at an RV park in Watson Bay.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Youga"
+        },
+        {
+          "label": "Standout type",
+          "value": "Fine Art"
+        },
+        {
+          "label": "Class",
+          "value": "Van"
+        },
+        {
+          "label": "Where to find",
+          "value": "RV park, Watson Bay"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Fine Art"
+      ],
+      "spoiler": false,
+      "region": "Watson Bay"
+    },
+    {
+      "id": "db-vehicles-classique-apocalypse-stallion",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Classique Apocalypse Stallion",
+      "subtitle": "Derby-ready Stallion in a Mount Kalaga garage",
+      "body": "A '68 Stallion beefed up for demolition derby, from the Demolition Derby set. It's inside a house garage near Mount Kalaga in Lummox County.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Classique Stallion"
+        },
+        {
+          "label": "Standout type",
+          "value": "Demolition Derby"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Garage near Mount Kalaga"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Demolition Derby"
+      ],
+      "spoiler": false,
+      "region": "Lummox County"
     }
   ]
 }
