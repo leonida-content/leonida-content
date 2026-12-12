@@ -1,5 +1,5 @@
 {
-  "version": 93,
+  "version": 94,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -30631,6 +30631,286 @@
       ],
       "spoiler": false,
       "region": "Lummox County"
+    },
+    {
+      "id": "db-vehicles-imponte-soaring-phoenix",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Imponte Soaring Phoenix",
+      "subtitle": "Supercharged Phoenix behind pallets in Watson Bay",
+      "body": "A custom '77 Phoenix with a big supercharger poking out of the hood and a one-off paint job. It sits in a garage in Watson Bay whose door is blocked by wooden pallets, so clear them first (there's a forklift outside) and then get the door open. Quicker and faster than the regular Phoenix.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Imponte Phoenix '77"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Pallet-blocked garage in Watson Bay"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Watson Bay"
+    },
+    {
+      "id": "db-vehicles-annis-chameleon-elegy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Annis Chameleon Elegy",
+      "subtitle": "Color-shifting Elegy behind Ocean Beach condos",
+      "body": "An Elegy '90 wearing color-shifting paint that changes shade as you move around it. Look in the open lot behind a row of condos at the north end of Ocean Beach. It's noticeably faster and punchier off the line than the stock Elegy.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Annis Elegy '90"
+        },
+        {
+          "label": "Standout type",
+          "value": "Street Racer"
+        },
+        {
+          "label": "Where to find",
+          "value": "Lot behind condos, north Ocean Beach"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Street Racer"
+      ],
+      "spoiler": false,
+      "region": "Ocean Beach"
+    },
+    {
+      "id": "db-vehicles-maibatsu-sweet-land-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Sweet Land Caddy",
+      "subtitle": "Stars-and-stripes golf cart in Ambrosia",
+      "body": "A Caddy utility cart painted in loud red, white and blue. Find it parked outside a market in Ambrosia. It's slow, but handles dirt tracks better than you'd expect.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Standout type",
+          "value": "Patriot"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a market in Ambrosia"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Patriot"
+      ],
+      "spoiler": false,
+      "region": "Ambrosia"
+    },
+    {
+      "id": "db-vehicles-maibatsu-jackals-sanchez",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Jackals Sanchez",
+      "subtitle": "Team-livery dirt bike in Waning Sands",
+      "body": "A Sanchez dirt bike wearing a Jackals team livery. It turns up in Waning Sands and is one of the best off-road rides in the game, slightly faster and quicker to accelerate than the standard Sanchez.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Sanchez"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Waning Sands"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Leonard County"
+    },
+    {
+      "id": "db-vehicles-maibatsu-tactical-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Tactical Caddy",
+      "subtitle": "Rugged off-road cart outside a Moreau motel",
+      "body": "A Caddy cart built up for rough ground, with a custom finish. It's parked right outside a motel in Moreau.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a motel in Moreau"
+        }
+      ],
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false,
+      "region": "Moreau, Lummox County"
+    },
+    {
+      "id": "db-vehicles-declasse-tap-tap-walton",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Declasse Tap-Tap Walton",
+      "subtitle": "Hand-painted pickup at a La Perle gas station",
+      "body": "An old Walton pickup covered in bright painted artwork. It's parked out in the open at a gas station in La Perle.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Declasse Walton '81"
+        },
+        {
+          "label": "Standout type",
+          "value": "Fine Art"
+        },
+        {
+          "label": "Where to find",
+          "value": "Gas station in La Perle"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Fine Art"
+      ],
+      "spoiler": false,
+      "region": "La Perle, Vice City"
+    },
+    {
+      "id": "db-vehicles-tuff-millionaire-bmx",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Tuff Millionaire BMX",
+      "subtitle": "Gold BMX behind a Little Cuba loan store",
+      "body": "A BMX with a flashy gold finish. Check behind the payday loans store in Little Cuba.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Tuff BMX"
+        },
+        {
+          "label": "Class",
+          "value": "Bicycle"
+        },
+        {
+          "label": "Standout type",
+          "value": "Pedal Power"
+        },
+        {
+          "label": "Where to find",
+          "value": "Behind the payday loans store, Little Cuba"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Pedal Power"
+      ],
+      "spoiler": false,
+      "region": "Little Cuba, Vice City"
+    },
+    {
+      "id": "db-vehicles-sirius-springtime-sungrazer",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Sirius Springtime Sungrazer",
+      "subtitle": "Restored '61 Sungrazer outside a Capri antique store",
+      "body": "A lovingly restored '61 Sungrazer with a custom finish, parked in front of the antique store in Capri.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Sirius '61 Sungrazer"
+        },
+        {
+          "label": "Standout type",
+          "value": "Retro"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside the antique store in Capri"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Retro"
+      ],
+      "spoiler": false,
+      "region": "Capri"
+    },
+    {
+      "id": "db-vehicles-wymans-67-dominator-buggy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Wyman's '67 Dominator Buggy",
+      "subtitle": "Mud-club buggy for Ultimate Edition owners",
+      "body": "Wyman's lifted and modified '67 Dominator Buggy, built for mud club racing. It's a bonus for owners of the Ultimate Edition.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Vapid '67 Dominator Buggy"
+        },
+        {
+          "label": "Standout type",
+          "value": "Mudder"
+        },
+        {
+          "label": "Unlock",
+          "value": "Ultimate Edition bonus"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Mudder"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-yagos-elegy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Yago's Elegy",
+      "subtitle": "Yago's tuned Elegy, won from his street races",
+      "body": "Yago's heavily tuned Elegy '90. You earn it as Jason by finishing Yago's street racing missions: Join a Street Race, Bumper to Bumper, Race Against Yago and finally Brother to Brother. Store or register it straight away so you don't lose it.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Annis Elegy '90"
+        },
+        {
+          "label": "Standout type",
+          "value": "Street Racer"
+        },
+        {
+          "label": "Unlock",
+          "value": "Finish Yago's street racing missions (Chapter 3), ending with Brother to Brother"
+        },
+        {
+          "label": "Character",
+          "value": "Jason"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Street Racer",
+        "Mission reward"
+      ],
+      "spoiler": false
     }
   ]
 }
