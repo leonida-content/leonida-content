@@ -1,5 +1,5 @@
 {
-  "version": 94,
+  "version": 95,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -30909,6 +30909,419 @@
         "Standout",
         "Street Racer",
         "Mission reward"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-shack-attack-w-14",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Shack Attack W-14",
+      "subtitle": "Unique W-14 rifle sold at one hunting store",
+      "body": "A unique version of the Wortham W-14 that you can't loot anywhere. The only place that stocks it is Richardson Hunting Supplies near Big Pine.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Wortham W-14"
+        },
+        {
+          "label": "Type",
+          "value": "Tactical rifle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Buy at Richardson Hunting Supplies, near Big Pine"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Unique",
+        "Shop exclusive"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-pocketblast-dsg",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Pocketblast DSG",
+      "subtitle": "Unique DSG SMG sold only at Griffin Shooting Range",
+      "body": "A one-off Deever Tech DSG submachine gun. Griffin Shooting Range is the only shop that sells it, so stop by the counter after a range session.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Deever Tech DSG"
+        },
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Where to find",
+          "value": "Buy at Griffin Shooting Range"
+        }
+      ],
+      "region": "Balsero",
+      "tags": [
+        "Unique",
+        "Shop exclusive"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-la-polilla-negra-vf-g1",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "La Polilla Negra VF-G1",
+      "subtitle": "Gold-finished VF-G1 from the Watson Bay Safehouse",
+      "body": "La Polilla Negra's golden VF-G1 rifle. It sits in an open weapon case upstairs in the gang's lone mansion on the east edge of Watson Bay. Clear the Illegal Operation and grab it for free.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Vom Feuer VF-G1"
+        },
+        {
+          "label": "Type",
+          "value": "Assault rifle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Weapon case on the upper floor of the Watson Bay Safehouse (La Polilla Negra Illegal Operation)"
+        }
+      ],
+      "region": "Watson Bay",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-gun-nut-sms-01",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Gun Nut SMS-01",
+      "subtitle": "Free unique sniper rifle you can grab in Chapter 1",
+      "body": "A fixed-part SMS-01 bolt-action rifle kept by an armed gun collector in a house on Key Lento. Head upstairs, deal with the owner and take it from the case. It's available as soon as free roam opens.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Shrewsbury SMS-01"
+        },
+        {
+          "label": "Type",
+          "value": "Sniper rifle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Gun case upstairs in a house on the southeast side of Key Lento"
+        },
+        {
+          "label": "Available",
+          "value": "Chapter 1"
+        }
+      ],
+      "region": "Key Lento",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-guardia-brothers-vf5",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Guardia Brothers VF5",
+      "subtitle": "Unique VF5 SMG from the Saber Shipping Facility",
+      "body": "The Guardia Brothers' own VF5. It's in a black weapon case in the waiting room at the foot of the stairs inside the Saber Shipping Facility, which you raid as an Illegal Operation.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Vom Feuer VF5"
+        },
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Where to find",
+          "value": "Saber Shipping Facility Illegal Operation, east Balsero by the river"
+        }
+      ],
+      "region": "Balsero",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-marabunta-grande-kz-59",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Marabunta Grande KZ-59",
+      "subtitle": "Unique KZ-59 hidden at a Hamlet junkyard",
+      "body": "A modded KZ-59 kept by the M7 crew at the Nova Auto junkyard in central Hamlet. Fight past the guards and look for the shipping container tagged inside; the rifle is in an open case on a workbench.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Kozlov KZ-59"
+        },
+        {
+          "label": "Type",
+          "value": "Assault rifle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Inside a container at the Nova Auto junkyard (Illegal Operation)"
+        }
+      ],
+      "region": "Hamlet",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-black-eagle-import-m306-tmr",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Black Eagle Import M306 TMR",
+      "subtitle": "Free silenced tactical rifle in a Balsero warehouse",
+      "body": "A suppressed M306 TMR that the gun store doesn't sell. Walk into the Black Eagle warehouse next to the Black Eagle store through the garage opening; the rifle is in a case at the back behind stacked crates.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Hillinger M306 TMR"
+        },
+        {
+          "label": "Type",
+          "value": "Tactical rifle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Black Eagle warehouse beside the Black Eagle gun store"
+        },
+        {
+          "label": "Price",
+          "value": "Free (pickup)"
+        }
+      ],
+      "region": "Balsero",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-marabunta-grande-type-9",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Marabunta Grande Type 9",
+      "subtitle": "Unique Type 9 SMG at a lakeside weed grow",
+      "body": "A unique Zhang Wu Type 9 found during the weed-grow Illegal Operation on the northeast shore of Lake Tallaloko.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Zhang Wu Type 9"
+        },
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Where to find",
+          "value": "Weed Grow Illegal Operation, northeast shore of Lake Tallaloko"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-san4san-k17",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "San4San K17",
+      "subtitle": "Unique K17 pistol at Sound4Sound Studio",
+      "body": "San4San's own K17. Raid Sound4Sound Studio in Stockyard and check the weapon case in the equipment storage room next to the recording area. Make sure the pickup says San4San K17 and not a regular K17.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Klose K17"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to find",
+          "value": "Sound4Sound Studio Illegal Operation"
+        }
+      ],
+      "region": "Stockyard, Vice City",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-russos-1922",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Russo's 1922",
+      "subtitle": "A former president's pistol, locked in an island bunker",
+      "body": "The reward for the secret President Russo bunker trail. Talk to José Bermúdez at the Friends of Freedom memorial in Downtown Vice City, follow the clues in a Little Cuba apartment, then get into the bunker on Sharktooth Island and crack the safe. Jason or Lucia can do it.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Duke 1922"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to find",
+          "value": "Safe inside the bunker on Sharktooth Island"
+        },
+        {
+          "label": "Unlock",
+          "value": "Finish the President Russo bunker clue trail"
+        }
+      ],
+      "region": "Leonard County",
+      "tags": [
+        "Unique",
+        "Secret"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-money-bag-1922",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Money Bag 1922",
+      "subtitle": "Unique 1922 pistol left on a riverside sofa",
+      "body": "A unique Duke 1922 sitting on the sofa of a lonely trailer on the south bank of the Moreau River. No story progress needed.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Duke 1922"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to find",
+          "value": "Sofa inside an isolated trailer on the south bank of the Moreau River"
+        }
+      ],
+      "region": "Moreau, Lummox County",
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-nova-auto-junkyard",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Nova Auto Junkyard",
+      "subtitle": "M7 crew scrapyard in central Hamlet",
+      "body": "A scrapyard in the middle of Hamlet that the M7 gang uses as a hideout. Clearing it counts as an Illegal Operation, and the Marabunta Grande KZ-59 is waiting in one of the shipping containers.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "Marabunta Grande KZ-59"
+        }
+      ],
+      "region": "Hamlet",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-watson-bay-safehouse",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Watson Bay Safehouse",
+      "subtitle": "La Polilla Negra's mansion past Watson Bay",
+      "body": "A lone fenced mansion on the far east side of Watson Bay, run by La Polilla Negra. You can climb the west fence where cloth covers the spikes or come in from the private dock. The golden La Polilla Negra VF-G1 is upstairs.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "La Polilla Negra VF-G1"
+        }
+      ],
+      "region": "Watson Bay",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-saber-shipping-facility",
+      "section": "places",
+      "category": "Gang hideout",
+      "name": "Saber Shipping Facility",
+      "subtitle": "Guardia Brothers riverside facility in Balsero",
+      "body": "A Guardia Brothers site by the river on the east side of Balsero, across the water from Rockridge. Raiding it counts as an Illegal Operation. Not to be confused with the nearby Saber Shipping Yard.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Illegal operation"
+        },
+        {
+          "label": "What's there",
+          "value": "Guardia Brothers VF5"
+        }
+      ],
+      "region": "Balsero",
+      "tags": [
+        "Illegal operation"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-president-russos-bunker",
+      "section": "activities",
+      "category": "Mysteries",
+      "name": "President Russo's Bunker",
+      "subtitle": "Clue trail that ends in a hidden island bunker",
+      "body": "A secret puzzle trail. Start with José Bermúdez at the Friends of Freedom memorial in Downtown Vice City, search the Little Cuba apartment he mentions for the bunker plans and a recording, then take a boat to Sharktooth Island. Inside, restore power, follow the phone and radio clues and use the desk documents to work out the safe code.",
+      "facts": [
+        {
+          "label": "Start",
+          "value": "Friends of Freedom memorial, Downtown Vice City"
+        },
+        {
+          "label": "Bunker",
+          "value": "Sharktooth Island, north of Waning Sands"
+        },
+        {
+          "label": "Reward",
+          "value": "Russo's 1922 pistol"
+        },
+        {
+          "label": "Character",
+          "value": "Jason or Lucia"
+        }
+      ],
+      "region": "Leonard County",
+      "tags": [
+        "Secret",
+        "Puzzle"
       ],
       "spoiler": false
     }
