@@ -1,5 +1,5 @@
 {
-  "version": 95,
+  "version": 96,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -31322,6 +31322,388 @@
       "tags": [
         "Secret",
         "Puzzle"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-declasse-beer-nuts-yosemite",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Declasse Beer Nuts Yosemite",
+      "subtitle": "Novelty pickup parked in Port Gellhorn",
+      "body": "A customized take on the '67 Yosemite pickup with a cheeky hitch ornament. It sits outside a house in Port Gellhorn and is a strong pick for dirt roads, rating well off-road for a truck this old.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "'67 Declasse Yosemite"
+        },
+        {
+          "label": "Class",
+          "value": "Pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a house in Port Gellhorn"
+        },
+        {
+          "label": "Registration",
+          "value": "$5,750"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Standout",
+        "Off-road"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-airgator-will-o-the-wisp-airboat",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Airgator Will O' the Wisp Airboat",
+      "subtitle": "Flame-painted airboat at a swamp dock",
+      "body": "A one-off airboat covered in flame decals, part of the Swamp Style set. Look for it tied up at a dock in Buckskin Swamp.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Airgator Airboat 09"
+        },
+        {
+          "label": "Class",
+          "value": "Boat"
+        },
+        {
+          "label": "Standout set",
+          "value": "Swamp Style"
+        },
+        {
+          "label": "Where to find",
+          "value": "Dock in Buckskin Swamp"
+        }
+      ],
+      "region": "Grassrivers",
+      "tags": [
+        "Standout",
+        "Swamp Style"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-maibatsu-swampy-sals-caddy",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Swampy Sal's Caddy",
+      "subtitle": "Work cart from Swampy Sal's in the swamp",
+      "body": "A Caddy utility cart kitted out for muddy ground by the staff at Swampy Sal's. Slow on the road but better than you'd expect off it. Part of the Swamp Style set.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Caddy"
+        },
+        {
+          "label": "Class",
+          "value": "Utility"
+        },
+        {
+          "label": "Standout set",
+          "value": "Swamp Style"
+        },
+        {
+          "label": "Where to find",
+          "value": "Buckskin Swamp"
+        }
+      ],
+      "region": "Grassrivers",
+      "tags": [
+        "Standout",
+        "Swamp Style"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-willard-preachers-moocher",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Willard Preacher's Moocher",
+      "subtitle": "Slogan-covered Moocher on a mountain road",
+      "body": "A battered Moocher painted with end-of-the-world slogans. It's parked along a mountain road in the Bonanza and Moreau area of Lummox County.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Willard '83 Moocher"
+        },
+        {
+          "label": "Where to find",
+          "value": "Mountain road near Bonanza, Lummox County"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-willard-thirsty-grouse",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Willard Thirsty Grouse",
+      "subtitle": "Derby-built Grouse at a Moreau gas station",
+      "body": "A reinforced Grouse built for demolition derbies. Find it parked at a gas station in Moreau.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Willard Grouse '92"
+        },
+        {
+          "label": "Where to find",
+          "value": "Gas station in Moreau, Lummox County"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-benefactor-dwnplys-schutzen",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Benefactor DWNPLY's Schutzen",
+      "subtitle": "A rapper's custom convertible in Stockyard",
+      "body": "DWNPLY's personal Schutzen convertible. It shows up outside the Pay 'n' Spray in Stockyard once you're far enough into Dre'Quan's story missions. Take it and register it to keep it.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Benefactor Schutzen"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside the Pay 'n' Spray in Stockyard, Vice City"
+        },
+        {
+          "label": "Unlock",
+          "value": "Dre'Quan's story missions (Chapter 3 onward)"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": true
+    },
+    {
+      "id": "db-vehicles-bravado-allegiance-dorado",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado Allegiance Dorado",
+      "subtitle": "Patriot-themed Dorado SUV in Ambrosia",
+      "body": "A stars-and-stripes Dorado from the Patriot standout set. It turns up in Ambrosia.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Dorado"
+        },
+        {
+          "label": "Class",
+          "value": "SUV"
+        },
+        {
+          "label": "Standout set",
+          "value": "Patriot"
+        },
+        {
+          "label": "Where to find",
+          "value": "Ambrosia"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Standout",
+        "Patriot"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-jobuilt-1776-phantom",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "JoBuilt 1776 Phantom",
+      "subtitle": "Patriot-themed semi truck near Ambrosia",
+      "body": "A star-spangled Phantom semi truck from the Patriot standout set, found around Ambrosia.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "JoBuilt Phantom"
+        },
+        {
+          "label": "Class",
+          "value": "Truck"
+        },
+        {
+          "label": "Standout set",
+          "value": "Patriot"
+        },
+        {
+          "label": "Where to find",
+          "value": "Ambrosia"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Standout",
+        "Patriot"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-imponte-blazin-phoenix",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Imponte Blazin' Phoenix",
+      "subtitle": "Flame-themed Phoenix in Key Lento",
+      "body": "A hot-rodded Phoenix muscle car with a fiery paint job. It's found in Key Lento.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Imponte Phoenix '77"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Key Lento"
+        }
+      ],
+      "region": "Leonida Keys",
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-shitzu-typhoon-squalo",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Shitzu Typhoon Squalo",
+      "subtitle": "Tropical-painted speedboat near Vice Beach",
+      "body": "A Squalo speedboat in a bright tropical paint scheme. Look for it around the Vice Beach islands.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Shitzu Squalo"
+        },
+        {
+          "label": "Class",
+          "value": "Boat"
+        },
+        {
+          "label": "Where to find",
+          "value": "Vice Beach area, Vice-Dale County"
+        }
+      ],
+      "region": "Vice Beach",
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-maibatsu-highwayman-sanchez",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Highwayman Sanchez",
+      "subtitle": "Billy's biker-gang dirt bike",
+      "body": "The dirt bike Billy hands you for his armored-van job. Stay on it to the end of the mission to add it to your collection. More of them spawn around Port Gellhorn and Frogswater.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Sanchez"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Unlock",
+          "value": "Billy's mission Twist Wrist, Smash, Grab"
+        },
+        {
+          "label": "Where to find",
+          "value": "Port Gellhorn and Frogswater area"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Standout"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-invetero-oubliette-coquette",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Invetero Oubliette Coquette",
+      "subtitle": "Rusty Coquette locked in a La Perle container",
+      "body": "A forgotten Coquette '64 left to rust in storage. It's sealed inside a yellow SCOOP shipping container on the south side of La Perle, so bring the Cut-Off Tool.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Invetero Coquette '64"
+        },
+        {
+          "label": "Where to find",
+          "value": "SCOOP container, south La Perle, Vice City"
+        },
+        {
+          "label": "Requires",
+          "value": "Cut-Off Tool (Chapter 3)"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Standout",
+        "Cut-Off Tool"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-western-dirt-rocket-zombie-bobber",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Western Dirt Rocket Zombie Bobber",
+      "subtitle": "Off-road chopper outside a Mount Kalaga cabin",
+      "body": "A solo-seat Zombie Bobber with chunky off-road tires. It's locked outside a cabin in Mount Kalaga National Park, so you'll need the Key Cloner to take it.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Western Zombie Bobber"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Cabin in Mount Kalaga National Park"
+        },
+        {
+          "label": "Requires",
+          "value": "Key Cloner (Chapter 3)"
+        },
+        {
+          "label": "Registration",
+          "value": "$12,500"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Standout",
+        "Key Cloner"
       ],
       "spoiler": false
     }
