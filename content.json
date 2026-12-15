@@ -1,5 +1,5 @@
 {
-  "version": 96,
+  "version": 97,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -31704,6 +31704,534 @@
       "tags": [
         "Standout",
         "Key Cloner"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-american-anhinga",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "American Anhinga",
+      "subtitle": "Diving bird with a dagger-shaped bill",
+      "body": "Swims low with only its neck showing, then spears fish underwater. Look along the edges of the swamps.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (water)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Wetlands"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-american-barn-owl",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "American Barn Owl",
+      "subtitle": "Pale owl that hunts at night",
+      "body": "A night hunter that finds prey mostly by sound. You'll have the best luck after dark in the rural north.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird of prey"
+        },
+        {
+          "label": "Habitat",
+          "value": "Across Leonida, most often in the north"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-american-goldfinch",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "American Goldfinch",
+      "subtitle": "Small, bright yellow songbird",
+      "body": "A tiny, colorful bird that defends its patch of woods. Head north into the forests to spot one.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Northern forests"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-american-pekin-duck",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "American Pekin Duck",
+      "subtitle": "White farm duck",
+      "body": "A heavy, all-white domestic duck. Check farmyards in the countryside rather than open water.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (domestic)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Farms"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-american-robin",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "American Robin",
+      "subtitle": "Orange-breasted songbird",
+      "body": "A familiar migratory songbird that turns up in suburbs, parks and the countryside.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Towns, suburbs and countryside"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-american-white-ibis",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "American White Ibis",
+      "subtitle": "White wader with a curved orange bill",
+      "body": "Probes shallow fresh water for food. Easy to spot in groups around the wetlands and coast.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (wading)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Fresh water in wetlands and along the coast"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-black-capped-chickadee",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Black-Capped Chickadee",
+      "subtitle": "Tiny black-and-white bird",
+      "body": "A small, round bird with a black cap and bib. It sticks to the higher, wooded parts of the north.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Northern mountains"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-black-vulture",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Black Vulture",
+      "subtitle": "Dark scavenger that circles overhead",
+      "body": "A carrion eater with sharp eyes and a strong sense of smell. Sightings are scattered, so keep an eye on the sky.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (scavenger)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Scattered across Leonida (uncommon)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-blue-jay",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Blue Jay",
+      "subtitle": "Noisy blue bird with a crest",
+      "body": "Often travels in small groups. Mostly a forest bird, but it also shows up in town.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Forests, sometimes cities"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-blue-and-yellow-macaw",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Blue-and-Yellow Macaw",
+      "subtitle": "Big, bright parrot",
+      "body": "Most live in captivity at the zoo, but a few escaped birds roam Vice City neighborhoods. It can copy speech.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (parrot)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Zoo; a few escapees in neighborhoods"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-caspian-tern",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Caspian Tern",
+      "subtitle": "Largest tern, with a red bill",
+      "body": "A big seabird that patrols the shoreline and dives for fish.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (sea)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Leonida coastline"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-crested-caracara",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Crested Caracara",
+      "subtitle": "Long-legged raptor of the falcon family",
+      "body": "A bold bird of prey with a dark cap and orange face. Look in the wooded north.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird of prey"
+        },
+        {
+          "label": "Habitat",
+          "value": "Northern forests and mountains"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-cubalaya-chicken",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Cubalaya Chicken",
+      "subtitle": "Dark, long-tailed chicken",
+      "body": "A domestic chicken that's bigger and darker than the common white Leghorn. Mostly found in the southern parts of town.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (domestic)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Urban areas, mainly in the south"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-double-crested-cormorant",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Double-Crested Cormorant",
+      "subtitle": "Dark diving bird with a hooked bill",
+      "body": "An expert diver you'll see drying its wings on posts and rocks, mostly in the south.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (water)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Wetlands, rivers and coasts, mostly in the south"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-glossy-ibis",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Glossy Ibis",
+      "subtitle": "Dark ibis with a shiny, bronze sheen",
+      "body": "Its sickle-shaped bill is made for digging in mud and shallow water.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (wading)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Wetlands and coasts"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-golden-eagle",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Golden Eagle",
+      "subtitle": "Huge raptor of the high country",
+      "body": "One of the biggest birds of prey in Leonida. Head up into the northern mountains to find one.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird of prey"
+        },
+        {
+          "label": "Habitat",
+          "value": "Northern mountains"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-house-sparrow",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "House Sparrow",
+      "subtitle": "Small brown bird found almost anywhere",
+      "body": "Tough and adaptable, it's one of the easiest birds to study, especially in the city.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Everywhere, especially cities"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-indian-peacock",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Indian Peacock",
+      "subtitle": "Loud bird with a shimmering tail",
+      "body": "Feral peacocks wander some neighborhoods. You'll hear their loud calls before you see them.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Feral in some urban areas (uncommon)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-killdeer",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Killdeer",
+      "subtitle": "Plover with two black bands on its chest",
+      "body": "A shorebird that runs along the ground in short bursts and calls loudly when disturbed.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (shore)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Coastal areas"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-magnificent-frigatebird",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Magnificent Frigatebird",
+      "subtitle": "Seabird with long, pointed wings",
+      "body": "Glides high over the water and swoops down for fish. Males can puff up a red throat pouch.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (sea)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Coasts"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-monk-parakeet",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Monk Parakeet",
+      "subtitle": "Green parrot living wild in the south",
+      "body": "The local flocks come from escaped pets. Look in parks and waterfronts in the southern cities.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (parrot)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Southern urban areas"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-northern-cardinal",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Northern Cardinal",
+      "subtitle": "Bright red bird with a crest",
+      "body": "A songbird of the woods that's becoming more common in towns.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Forests, increasingly cities"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-peregrine-falcon",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Peregrine Falcon",
+      "subtitle": "Fastest animal in the world",
+      "body": "A city-dwelling falcon that dives at huge speed to catch other birds. Watch the skies around tall buildings.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird of prey"
+        },
+        {
+          "label": "Habitat",
+          "value": "Cities"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-trumpeter-swan",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Trumpeter Swan",
+      "subtitle": "Large white swan",
+      "body": "Lives on ornamental ponds and lakes. It can get aggressive if you get too close.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (water)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Ornamental ponds and lakes"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
       ],
       "spoiler": false
     }
