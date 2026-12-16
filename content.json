@@ -1,5 +1,5 @@
 {
-  "version": 97,
+  "version": 98,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -32232,6 +32232,403 @@
       ],
       "tags": [
         "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-leghorn-chicken",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Leghorn Chicken",
+      "subtitle": "White farmyard chicken",
+      "body": "A domestic chicken you'll mostly run into on rural farms.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (domestic)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Farms"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-new-world-oriole",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "New World Oriole",
+      "subtitle": "Bright songbird",
+      "body": "Mostly found in wooded areas, though it sometimes wanders into towns.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Forests, sometimes cities"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-northern-gannet",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Northern Gannet",
+      "subtitle": "Big diving seabird",
+      "body": "Spends its time over open water, so look out to sea rather than on land.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (sea)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Open water around Leonida"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-northern-mockingbird",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Northern Mockingbird",
+      "subtitle": "Gray songbird and copycat",
+      "body": "A forest bird that's most common in the northern half of the map.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Forests, especially in the north"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-orchard-oriole",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Orchard Oriole",
+      "subtitle": "Small dark-orange songbird",
+      "body": "Sticks to the mountainous north, so head up into the hills to find one.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Northern mountains"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-red-crowned-parrot",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Red-Crowned Parrot",
+      "subtitle": "Green parrot with a red cap",
+      "body": "Not a wild Leonida bird: it's found in captivity rather than out in nature.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (exotic)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Captivity"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-red-tailed-hawk",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Red-Tailed Hawk",
+      "subtitle": "Common bird of prey",
+      "body": "Seen across Leonida, most often over forests.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (raptor)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Across Leonida, mostly forests"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-sanderling",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Sanderling",
+      "subtitle": "Small beach-running shorebird",
+      "body": "Look along sandy beaches, where it darts in and out with the waves.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (shore)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Sandy coasts"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-scrub-jay",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Scrub Jay",
+      "subtitle": "Blue jay of the scrubland",
+      "body": "Usually seen in groups around wetlands and the coast.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Wetlands and coastal areas"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-spot-breasted-oriole",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Spot-Breasted Oriole",
+      "subtitle": "Orange oriole with a spotted chest",
+      "body": "A suburban bird found around the neighborhoods of Vice City.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Vice City suburbs"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-spotted-sandpiper",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Spotted Sandpiper",
+      "subtitle": "Small spotted shorebird",
+      "body": "Walks the sandy shoreline looking for food.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (shore)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Sandy coasts"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-turkey-vulture",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Turkey Vulture",
+      "subtitle": "Red-headed scavenger",
+      "body": "Found all over Leonida, but most common in the north.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (scavenger)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Across Leonida, mostly the north"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-western-osprey",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Western Osprey",
+      "subtitle": "Fish-hunting hawk",
+      "body": "Never far from water, where it dives for fish.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (raptor)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Near water"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-yellow-crested-cockatoo",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Yellow-Crested Cockatoo",
+      "subtitle": "White cockatoo with a yellow crest",
+      "body": "Only found in captivity, so don't expect to see one in the wild.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (exotic)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Captivity only"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-rugger-cretacean",
+      "section": "vehicles",
+      "category": "Boat",
+      "name": "Rugger Cretacean",
+      "subtitle": "Large Rugger work boat",
+      "body": "A big, slow Rugger boat built for work rather than speed. No registration price has been confirmed yet.",
+      "facts": [
+        {
+          "label": "Class",
+          "value": "Watercraft"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Rugger"
+        }
+      ],
+      "tags": [
+        "Boat"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-brute-ripley",
+      "section": "vehicles",
+      "category": "Utility",
+      "name": "Brute Ripley",
+      "subtitle": "Utility service vehicle",
+      "body": "A Brute utility vehicle you'll see doing service work rather than one you'd buy.",
+      "facts": [
+        {
+          "label": "Class",
+          "value": "Utility"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Brute"
+        }
+      ],
+      "tags": [
+        "Utility"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-walter-crusher",
+      "section": "vehicles",
+      "category": "Motorcycle",
+      "name": "Walter Crusher",
+      "subtitle": "Walter motorcycle",
+      "body": "A base-model Walter bike. No registration price has been confirmed yet.",
+      "facts": [
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Walter"
+        }
+      ],
+      "tags": [
+        "Bike"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-hulls-seacab",
+      "section": "vehicles",
+      "category": "Transport",
+      "name": "Hulls Seacab",
+      "subtitle": "Water taxi",
+      "body": "A Hulls passenger boat used for transport on the water.",
+      "facts": [
+        {
+          "label": "Class",
+          "value": "Transport"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Hulls"
+        }
+      ],
+      "tags": [
+        "Boat",
+        "Transport"
       ],
       "spoiler": false
     }
