@@ -1,5 +1,5 @@
 {
-  "version": 98,
+  "version": 99,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -32629,6 +32629,327 @@
       "tags": [
         "Boat",
         "Transport"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-mtl-dump",
+      "section": "vehicles",
+      "category": "Industrial",
+      "name": "MTL Dump",
+      "subtitle": "Giant off-road mining dump truck",
+      "body": "A huge tipper truck built for quarries and mines rather than public roads. Slow, but almost nothing gets in its way.",
+      "facts": [
+        {
+          "label": "Class",
+          "value": "Industrial"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "MTL"
+        }
+      ],
+      "tags": [
+        "Industrial"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-mtl-cr5013",
+      "section": "vehicles",
+      "category": "Industrial",
+      "name": "MTL CR5013",
+      "subtitle": "Heavy industrial work vehicle",
+      "body": "An MTL heavy-equipment vehicle you'll find around work sites. It's built for hauling, not speed.",
+      "facts": [
+        {
+          "label": "Class",
+          "value": "Industrial"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "MTL"
+        }
+      ],
+      "tags": [
+        "Industrial"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-th42-telehandler",
+      "section": "vehicles",
+      "category": "Utility",
+      "name": "TH42 Telehandler",
+      "subtitle": "Telescopic-arm lifter",
+      "body": "A chunky work machine with an extending lifting arm, used on construction sites and farms.",
+      "facts": [
+        {
+          "label": "Class",
+          "value": "Utility"
+        },
+        {
+          "label": "Type",
+          "value": "Telehandler"
+        }
+      ],
+      "tags": [
+        "Utility"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-endurex-aerobike",
+      "section": "vehicles",
+      "category": "Bicycle",
+      "name": "Endurex Aerobike",
+      "subtitle": "Lightweight road bicycle",
+      "body": "A pedal-powered road bike. You can't register it, so just grab one when you see it.",
+      "facts": [
+        {
+          "label": "Class",
+          "value": "Bicycle"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Endurex"
+        },
+        {
+          "label": "Register",
+          "value": "Not possible"
+        }
+      ],
+      "tags": [
+        "Bicycle"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-buckingham-shamal",
+      "section": "vehicles",
+      "category": "Planes",
+      "name": "Buckingham Shamal",
+      "subtitle": "Twin-engine private business jet",
+      "body": "The standard version of Buckingham's private jet. The Cellerica and Love Fist Shamals are one-off standout versions of it.",
+      "facts": [
+        {
+          "label": "Class",
+          "value": "Plane"
+        },
+        {
+          "label": "Manufacturer",
+          "value": "Buckingham"
+        }
+      ],
+      "tags": [
+        "Aircraft"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-girardi-es9",
+      "section": "weapons",
+      "category": "Pistol",
+      "name": "Girardi ES9",
+      "subtitle": "Standard military-style pistol",
+      "body": "A dependable mid-priced sidearm and the base model for Jason's personal ES9 and several unique versions.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "$700 (a little less at some shops)"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Ammu-Nation gun stores"
+        }
+      ],
+      "tags": [
+        "Sidearm"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-klose-k17",
+      "section": "weapons",
+      "category": "Pistol",
+      "name": "Klose K17",
+      "subtitle": "Standard service pistol",
+      "body": "A step up from the ES9 and the base model for Lucia's personal K17, the automatic K17 MCD and several unique versions.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "$975 (a little less at some shops)"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Ammu-Nation gun stores"
+        }
+      ],
+      "tags": [
+        "Sidearm"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-wortham-w-10",
+      "section": "weapons",
+      "category": "SMG",
+      "name": "Wortham W-10",
+      "subtitle": "Cheapest submachine gun",
+      "body": "Wortham's light, budget SMG. It's the base for the Moneymaker, Chromium and Little Friend unique versions.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "$825"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Gun stores, including Pawn & Gun in Port Gellhorn"
+        }
+      ],
+      "tags": [
+        "SMG"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-ammo-pack",
+      "section": "weapons",
+      "category": "Tool",
+      "name": "Ammo Pack",
+      "subtitle": "Refills your standard ammo in one go",
+      "body": "Bought from the equipment section of gun stores. It tops up all your regular ammo types at once, which beats buying each kind separately before a big job.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "$950 (less at some shops)"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Gun stores, equipment section"
+        }
+      ],
+      "tags": [
+        "Equipment"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-explosives-pack",
+      "section": "weapons",
+      "category": "Tool",
+      "name": "Explosives Pack",
+      "subtitle": "Restocks grenades and sticky bombs",
+      "body": "An equipment purchase that refills your thrown explosives, such as frag grenades and sticky bombs.",
+      "facts": [
+        {
+          "label": "Price",
+          "value": "$1,500 (less at some shops)"
+        },
+        {
+          "label": "Where to buy",
+          "value": "Gun stores, equipment section"
+        }
+      ],
+      "tags": [
+        "Equipment"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-wrench",
+      "section": "weapons",
+      "category": "Melee",
+      "name": "Wrench",
+      "subtitle": "Heavy pipe wrench",
+      "body": "A basic melee weapon. It isn't sold in shops.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Melee"
+        },
+        {
+          "label": "Price",
+          "value": "Not sold in shops"
+        }
+      ],
+      "tags": [
+        "Melee"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-heavy-duty-blade",
+      "section": "weapons",
+      "category": "Melee",
+      "name": "Heavy-Duty Blade",
+      "subtitle": "Large bladed melee weapon",
+      "body": "A basic melee weapon with a big blade. It isn't sold in shops.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Melee"
+        },
+        {
+          "label": "Price",
+          "value": "Not sold in shops"
+        }
+      ],
+      "tags": [
+        "Melee"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-collectibles-peewees-billboards",
+      "section": "collectibles",
+      "category": "Scans",
+      "name": "Peewees Billboards",
+      "subtitle": "Mr Enigma puzzle with a free-meal prize",
+      "body": "Four Peewees billboards hide a puzzle. Scan each one with the WAiNK app (step out of your car and get the whole board in view). The hidden letters spell out the Peewees branch in **Belville**. Talk to the manager there to claim your prize. Wear the cap and T-shirt together and some Peewees meals are free.",
+      "facts": [
+        {
+          "label": "Total",
+          "value": "4"
+        },
+        {
+          "label": "Locations",
+          "value": "Grassrivers (Mariana County), Balsero (Vice City), Waning Sands by Lake Leonida, near Mount Kalaga National Park southeast of Grayson"
+        },
+        {
+          "label": "Reward",
+          "value": "Mr Enigma x Peewees cap and T-shirt"
+        },
+        {
+          "label": "Trophy",
+          "value": "Counts toward You WAiNKer!"
+        }
+      ],
+      "tags": [
+        "WAiNK"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-ocean-view-hotel",
+      "section": "places",
+      "category": "Landmark",
+      "name": "Ocean View Hotel",
+      "subtitle": "Neon-lit hotel on the Ocean Beach waterfront",
+      "body": "A landmark hotel on the Ocean Beach seafront, easy to spot thanks to its big glowing signs. It's open to explore once the open world unlocks. The '55 Vapid Stanier from the Vintage Vice City Pack turns up parked in Ocean Beach.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Hotel / landmark"
+        },
+        {
+          "label": "Where",
+          "value": "Ocean Beach seafront"
+        }
+      ],
+      "region": "Ocean Beach, Vice City",
+      "tags": [
+        "Landmark"
       ],
       "spoiler": false
     }
