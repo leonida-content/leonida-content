@@ -1,5 +1,5 @@
 {
-  "version": 99,
+  "version": 100,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -32950,6 +32950,383 @@
       "region": "Ocean Beach, Vice City",
       "tags": [
         "Landmark"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-low-point-nipper-38",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Low Point Nipper .38",
+      "subtitle": "Free pistol on a Little Cuba rooftop",
+      "body": "Sitting on a large metal vent on the roof of the payday loan store from the Prologue in Little Cuba. Climb up from the back of the building and grab it. Use Focus mode if you can't spot it.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Scorpio Nipper .38"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Price",
+          "value": "Free pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "Roof of the payday loan store, Little Cuba"
+        }
+      ],
+      "region": "Little Cuba, Vice City",
+      "tags": [
+        "Pistol"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-duval-signature-es9",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Duval Signature ES9",
+      "subtitle": "Jason's personalized Ultimate Edition pistol",
+      "body": "A bonus pistol for owners of the Ultimate Edition. Collect it from the weapon locker while playing as Jason.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Girardi ES9"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Unlock",
+          "value": "Ultimate Edition"
+        },
+        {
+          "label": "Where to find",
+          "value": "Weapon locker, as Jason"
+        }
+      ],
+      "tags": [
+        "Pistol",
+        "Ultimate Edition"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-caminos-signature-k17",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Caminos Signature K17",
+      "subtitle": "Lucia's personalized Ultimate Edition pistol",
+      "body": "A bonus pistol for owners of the Ultimate Edition. Collect it from the weapon locker while playing as Lucia.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Klose K17"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Unlock",
+          "value": "Ultimate Edition"
+        },
+        {
+          "label": "Where to find",
+          "value": "Weapon locker, as Lucia"
+        }
+      ],
+      "tags": [
+        "Pistol",
+        "Ultimate Edition"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-brainwasher-1922",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Brainwasher 1922",
+      "subtitle": "Reward for finishing the brainwashing puzzle",
+      "body": "Earned at the end of the brainwashing questline that follows President Russo's Bunker. Once the sequence is done, the pistol is waiting beside the TV in the brainwashing room of the second bunker.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Duke 1922"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Price",
+          "value": "Free (quest reward)"
+        },
+        {
+          "label": "Unlock",
+          "value": "Project Rumba brainwashing questline"
+        }
+      ],
+      "region": "North Mariana County",
+      "tags": [
+        "Pistol",
+        "Secret"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-montys-1922",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Monty's 1922",
+      "subtitle": "Missable pistol from The Missing Link",
+      "body": "During **The Missing Link** (Chapter 3), take out the first enemy in the warehouse fight, then go back into the photo room. The pistol is on the floor there. You can't return for it once you push on, so save before the mission.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Duke 1922"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Price",
+          "value": "Free pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "Photo room, The Missing Link (Chapter 3)"
+        },
+        {
+          "label": "Missable",
+          "value": "Yes"
+        }
+      ],
+      "tags": [
+        "Pistol",
+        "Missable"
+      ],
+      "spoiler": true
+    },
+    {
+      "id": "db-weapons-furry-dw-9",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Furry DW-9",
+      "subtitle": "SMG reward from the No Paws Clause encounter",
+      "body": "Finish the **No Paws Clause** encounter and choose the gun instead of the cash at the end. It's in the black case on the workbench in the Furverts' hideout on Starfish Island. Picking the cash means you miss the SMG.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Schlamm DW-9"
+        },
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Price",
+          "value": "Free (reward choice)"
+        },
+        {
+          "label": "Unlock",
+          "value": "No Paws Clause, Chapter 3 or later"
+        }
+      ],
+      "region": "Starfish Island, Vice City",
+      "tags": [
+        "SMG",
+        "Strangers & Freaks"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-copperheads-w-14",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Copperheads W-14",
+      "subtitle": "Rifle hidden in a Millport shipping container",
+      "body": "Look in the yellow container full of sports gear at the harbor on the northeast side of Millport.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Wortham W-14"
+        },
+        {
+          "label": "Type",
+          "value": "Tactical rifle"
+        },
+        {
+          "label": "Price",
+          "value": "Free pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "Yellow container, Millport harbor"
+        }
+      ],
+      "region": "Millport",
+      "tags": [
+        "Rifle"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-mister-mangrove-laird-350",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Mister Mangrove Laird 350",
+      "subtitle": "Sniper rifle from Kirk's Skunk Ape hunt",
+      "body": "Kirk hands it over during the final job of his Skunk Ape questline at Cottonmouth Lake, which you play as Lucia.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Fortune & Son Laird 350"
+        },
+        {
+          "label": "Type",
+          "value": "Sniper rifle"
+        },
+        {
+          "label": "Price",
+          "value": "Free (quest reward)"
+        },
+        {
+          "label": "Unlock",
+          "value": "Kirk's Skunk Ape questline (Chapter 2 or later)"
+        }
+      ],
+      "region": "Cottonmouth Lake",
+      "tags": [
+        "Sniper"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-cursed-knife",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Cursed Knife",
+      "subtitle": "Easter egg knife from a sunken wreck",
+      "body": "Part of the Ghost Ship mystery. Sail out east of the lighthouse on Little Hardin Island at night until fog rolls in and your engine dies, then dive. The knife is in a small sunken boat on the seabed. It's very dark down there, so bring scuba gear and a metal detector.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Melee"
+        },
+        {
+          "label": "Price",
+          "value": "Free pickup"
+        },
+        {
+          "label": "Where to find",
+          "value": "Shipwreck east of the Little Hardin Island lighthouse"
+        },
+        {
+          "label": "You need",
+          "value": "Boat, scuba gear, metal detector"
+        }
+      ],
+      "region": "Little Hardin Island",
+      "tags": [
+        "Melee",
+        "Easter egg"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-ghost-ship",
+      "section": "activities",
+      "category": "Mysteries",
+      "name": "Ghost Ship",
+      "subtitle": "Night-time lighthouse ghost story",
+      "body": "Visit the lighthouse on Little Hardin Island late at night to see two ghosts argue at the top. Then head out by boat east of the lighthouse and dive for the **Cursed Knife** when the fog and engine trouble hit. Finally go back to the top of the lighthouse before sunrise and look northeast through binoculars to spot the ghost ship. If the sun comes up first, try again the next night.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Lighthouse, Little Hardin Island"
+        },
+        {
+          "label": "Time",
+          "value": "Late at night"
+        },
+        {
+          "label": "You need",
+          "value": "Boat, scuba gear, metal detector, binoculars"
+        },
+        {
+          "label": "Reward",
+          "value": "Cursed Knife"
+        }
+      ],
+      "region": "Little Hardin Island",
+      "tags": [
+        "Easter egg",
+        "Secret"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-project-rumba",
+      "section": "activities",
+      "category": "Mysteries",
+      "name": "Project Rumba",
+      "subtitle": "Brainwashing puzzle in the second presidential bunker",
+      "body": "Unlocks after you finish **President Russo's Bunker**. In the second bunker, at the IAA site in North Mariana County, press the button on the control panel and sit in the chair in the TV room. You then loop through an IAA facility, hunting down red phones and switching between past and present, before reaching the control room to break the cycle.",
+      "facts": [
+        {
+          "label": "Unlock",
+          "value": "Finish President Russo's Bunker"
+        },
+        {
+          "label": "Where",
+          "value": "IAA bunker, North Mariana County"
+        },
+        {
+          "label": "Reward",
+          "value": "Permanent Focus boost, Brainwasher 1922 pistol, tattoos"
+        }
+      ],
+      "region": "North Mariana County",
+      "tags": [
+        "Secret",
+        "Puzzle"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-no-paws-clause",
+      "section": "activities",
+      "category": "Activity",
+      "name": "No Paws Clause",
+      "subtitle": "Night-time encounter with a man in a fox suit",
+      "body": "From Chapter 3, drive along Miramar Drive in Crosstown between 9 PM and 4 AM and look for a police helicopter chasing a man in a fox costume. Offer him a ride, lose the cops, then help him out until you reach his friends' mansion on Starfish Island. At the end, choose cash or the **Furry DW-9**.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Miramar Drive, Crosstown"
+        },
+        {
+          "label": "Time",
+          "value": "9 PM to 4 AM"
+        },
+        {
+          "label": "Unlock",
+          "value": "Chapter 3"
+        },
+        {
+          "label": "Reward",
+          "value": "Cash or Furry DW-9"
+        }
+      ],
+      "region": "Crosstown, Vice City",
+      "tags": [
+        "Strangers & Freaks"
       ],
       "spoiler": false
     }
