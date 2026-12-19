@@ -1,5 +1,5 @@
 {
-  "version": 100,
+  "version": 101,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -33327,6 +33327,402 @@
       "region": "Crosstown, Vice City",
       "tags": [
         "Strangers & Freaks"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-properties-shore-court-garage",
+      "section": "properties",
+      "category": "Garage",
+      "name": "Shore Court Garage",
+      "subtitle": "Pre-order bonus garage in Ocean Beach",
+      "body": "A one-car garage for players who pre-ordered. It opens once you reach Vice City in Chapter 3 and already has the '55 Vapid Stanier parked inside.",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Shore Drive, Ocean Beach"
+        },
+        {
+          "label": "Parking spots",
+          "value": "1"
+        },
+        {
+          "label": "Unlock",
+          "value": "Chapter 3 (after Welcome to Vice City)"
+        },
+        {
+          "label": "Edition",
+          "value": "Pre-order bonus only"
+        }
+      ],
+      "region": "Ocean Beach, Vice City",
+      "tags": [
+        "Garage",
+        "Pre-order bonus"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-properties-gta-plus-crosstown-garage",
+      "section": "properties",
+      "category": "Garage",
+      "name": "GTA+ Crosstown Garage",
+      "subtitle": "One-car garage for GTA+ members",
+      "body": "A bonus garage that GTA+ subscribers can use from Chapter 3. Some guides list it by its street name, Caledonia Boulevard Garage.",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Crosstown, Vice City"
+        },
+        {
+          "label": "Parking spots",
+          "value": "1"
+        },
+        {
+          "label": "Unlock",
+          "value": "Chapter 3 with an active GTA+ membership"
+        }
+      ],
+      "region": "Crosstown, Vice City",
+      "tags": [
+        "Garage",
+        "GTA+"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-properties-del-rio-boulevard-garage",
+      "section": "properties",
+      "category": "Secret garage",
+      "name": "Del Rio Boulevard Garage",
+      "subtitle": "Hidden La Perle garage opened with a keypad code",
+      "body": "In Chapter 3, crack the password on Vanessa's laptop in the Bayside apartment and read her messages to get the keypad code. Then find the roll-up door in southern La Perle with a pink bow painted next to it. Inside is **Vanessa's Growler**. Do it before Chapter 4, because you lose the apartment and laptop after that.",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Southern La Perle, Vice City"
+        },
+        {
+          "label": "Code",
+          "value": "92665"
+        },
+        {
+          "label": "Parking spots",
+          "value": "1"
+        },
+        {
+          "label": "Inside",
+          "value": "Pfister Vanessa's Growler"
+        },
+        {
+          "label": "Unlock",
+          "value": "Chapter 3 (Vanessa's laptop puzzle)"
+        }
+      ],
+      "region": "La Perle, Vice City",
+      "tags": [
+        "Garage",
+        "Secret",
+        "Missable"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-properties-southside-storage",
+      "section": "properties",
+      "category": "Secret garage",
+      "name": "Southside Storage",
+      "subtitle": "Reward garage for finding the 1010 murals",
+      "body": "Photograph all five **1010 Murals**, then punch the code into the keypad by the shutter. The garage holds the one-off **Grotti 1010 Cheetah**. Despite the name it's in southern Salton, not Southside.",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Southern Salton, Vice City"
+        },
+        {
+          "label": "Code",
+          "value": "1010"
+        },
+        {
+          "label": "Parking spots",
+          "value": "1"
+        },
+        {
+          "label": "Inside",
+          "value": "Grotti 1010 Cheetah"
+        },
+        {
+          "label": "Unlock",
+          "value": "Find all five 1010 Murals"
+        }
+      ],
+      "region": "Salton, Vice City",
+      "tags": [
+        "Garage",
+        "Secret"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-properties-domestic-timbers",
+      "section": "properties",
+      "category": "Secret garage",
+      "name": "Domestic Timbers",
+      "subtitle": "Randy's thank-you garage in Balsero",
+      "body": "Finish all of Randy's car jobs and he messages you about this garage. A **Pegassi Tempesta** is waiting inside.",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Balsero, Vice-Dale County"
+        },
+        {
+          "label": "Parking spots",
+          "value": "1"
+        },
+        {
+          "label": "Inside",
+          "value": "Pegassi Tempesta"
+        },
+        {
+          "label": "Unlock",
+          "value": "Complete Randy's car questline"
+        }
+      ],
+      "region": "Balsero",
+      "tags": [
+        "Garage",
+        "Secret"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-properties-mcclane-garage",
+      "section": "properties",
+      "category": "Secret garage",
+      "name": "McClane Garage",
+      "subtitle": "East Hamlet lock-up with a Chapter 1 surprise",
+      "body": "A shutter at the end of an alley in East Hamlet. You can't get in at first; guides agree it opens reliably once the story is finished. Inside you'll find Jason's old '70 Ganado with its Chapter 1 mods, and Brian's 1922 pistol in the back room.",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "East Hamlet"
+        },
+        {
+          "label": "Inside",
+          "value": "Jason's '70 Ganado, Brian's 1922 pistol"
+        },
+        {
+          "label": "Unlock",
+          "value": "Lift the shutter (most reliable after the story)"
+        }
+      ],
+      "region": "East Hamlet",
+      "tags": [
+        "Garage",
+        "Secret"
+      ],
+      "spoiler": true
+    },
+    {
+      "id": "db-properties-pegassi-towers-residence",
+      "section": "properties",
+      "category": "Safehouse",
+      "name": "Pegassi Towers Residence",
+      "subtitle": "Late-story penthouse in Tequesta Retreat",
+      "body": "The last safehouse, given to you after Operation Savage Glory. Like the others it's a save point, wardrobe and place to rest. It isn't the same thing as the Pegassi Residences Garage nearby, which is a separate free three-car garage.",
+      "facts": [
+        {
+          "label": "Location",
+          "value": "Tequesta Retreat, Vice City"
+        },
+        {
+          "label": "Chapter",
+          "value": "5"
+        },
+        {
+          "label": "Unlock",
+          "value": "Finish Operation Savage Glory"
+        },
+        {
+          "label": "Price",
+          "value": "Free (story)"
+        }
+      ],
+      "region": "Tequesta Retreat, Vice City",
+      "tags": [
+        "Safehouse"
+      ],
+      "spoiler": true
+    },
+    {
+      "id": "db-wildlife-alpine-goat",
+      "section": "wildlife",
+      "category": "Mammals",
+      "name": "Alpine Goat",
+      "subtitle": "Farm goat with attitude",
+      "body": "Found on Leonida's farms. Keep your distance, as goats may charge if you get too close.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Farm animal"
+        },
+        {
+          "label": "Habitat",
+          "value": "Farmland"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-american-yorkshire-pig",
+      "section": "wildlife",
+      "category": "Mammals",
+      "name": "American Yorkshire Pig",
+      "subtitle": "Pink barnyard pig",
+      "body": "A common farm pig. Look in rural barnyards and pens.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Farm animal"
+        },
+        {
+          "label": "Habitat",
+          "value": "Farmland"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-big-brown-bat",
+      "section": "wildlife",
+      "category": "Mammals",
+      "name": "Big Brown Bat",
+      "subtitle": "One of Leonida's largest bats",
+      "body": "Bats live almost everywhere, from swamps and woods to the city. Your best chance to study one is around dusk.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Flying mammal"
+        },
+        {
+          "label": "Habitat",
+          "value": "Widespread, including the city"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-house-mouse",
+      "section": "wildlife",
+      "category": "Mammals",
+      "name": "House Mouse",
+      "subtitle": "Tiny city dweller",
+      "body": "Small and quick. Check alleys and other built-up spots in towns and Vice City.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Small mammal"
+        },
+        {
+          "label": "Habitat",
+          "value": "City"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-orca",
+      "section": "wildlife",
+      "category": "Marine",
+      "name": "Orca",
+      "subtitle": "Black-and-white killer whale",
+      "body": "The biggest dolphin species. Also called the killer whale.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Marine mammal"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-short-beaked-common-dolphin",
+      "section": "wildlife",
+      "category": "Marine",
+      "name": "Short-Beaked Common Dolphin",
+      "subtitle": "Smaller dolphin off the coast",
+      "body": "A slimmer cousin of the bottlenose. Look for pods along the coast and in open water.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Marine mammal"
+        },
+        {
+          "label": "Habitat",
+          "value": "Coast and open sea"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-sperm-whale",
+      "section": "wildlife",
+      "category": "Marine",
+      "name": "Sperm Whale",
+      "subtitle": "Deep-diving giant",
+      "body": "A huge whale with a block-shaped head. Take a boat well out into deep water.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Marine mammal"
+        },
+        {
+          "label": "Habitat",
+          "value": "Open sea"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-white-headed-capuchin",
+      "section": "wildlife",
+      "category": "Mammals",
+      "name": "White-Headed Capuchin",
+      "subtitle": "Small monkey kept in captivity",
+      "body": "A Central American monkey you'll only see in captivity, not in the wild.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Land mammal"
+        },
+        {
+          "label": "Habitat",
+          "value": "Captivity only"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
       ],
       "spoiler": false
     }
