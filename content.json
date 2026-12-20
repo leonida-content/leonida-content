@@ -1,5 +1,5 @@
 {
-  "version": 101,
+  "version": 102,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -33723,6 +33723,483 @@
       ],
       "tags": [
         "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-rauls-1922",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Raul's 1922",
+      "subtitle": "Raul's personal pistol, left in his planning room",
+      "body": "Later in the story, head back to Raul's planning room in Stockyard. The pistol sits on a table in the upstairs room.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Duke 1922"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to get",
+          "value": "Upstairs in Raul's planning room, Stockyard"
+        },
+        {
+          "label": "Price",
+          "value": "Free pickup"
+        }
+      ],
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": true,
+      "region": "Vice City"
+    },
+    {
+      "id": "db-weapons-brians-1922",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Brian's 1922",
+      "subtitle": "Post-story pistol in Brian's garage",
+      "body": "Once the main story is over, the garage from Chapter 1's *Unwanted Attention* opens up. Look in the back office for the pistol.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Duke 1922"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to get",
+          "value": "Back office of Brian's garage, Hamlet"
+        },
+        {
+          "label": "Unlock",
+          "value": "After the main story"
+        },
+        {
+          "label": "Price",
+          "value": "Free pickup"
+        }
+      ],
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": true,
+      "region": "Hamlet"
+    },
+    {
+      "id": "db-weapons-ejs-k17",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "EJ's K17",
+      "subtitle": "Pistol found by a crashed bike in the canyon",
+      "body": "Out in Manifest Canyon, follow the railroad along the northeast edge to find EJ's wrecked bike. His K17 lies further down the slope nearby.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Klose K17"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to get",
+          "value": "Near EJ's crashed bike by the tracks, Manifest Canyon"
+        },
+        {
+          "label": "Price",
+          "value": "Free pickup"
+        }
+      ],
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false,
+      "region": "Kelly County"
+    },
+    {
+      "id": "db-weapons-dwnplys-k17",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "DWNPLY's K17",
+      "subtitle": "Missable pistol from Headliners",
+      "body": "During the Chapter 4 mission **Headliners**, choose to stay in the club when given the option, then check the back room where DWNPLY was knocked out. The club stays locked afterwards, so you can't come back for it.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Klose K17"
+        },
+        {
+          "label": "Type",
+          "value": "Pistol"
+        },
+        {
+          "label": "Where to get",
+          "value": "Back room of the club during Headliners (Chapter 4)"
+        },
+        {
+          "label": "Missable",
+          "value": "Yes"
+        },
+        {
+          "label": "Price",
+          "value": "Free pickup"
+        }
+      ],
+      "tags": [
+        "Unique",
+        "Missable"
+      ],
+      "spoiler": true
+    },
+    {
+      "id": "db-weapons-dumpster-k17-mcd",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Dumpster K17 MCD",
+      "subtitle": "Trade with the man living in a dumpster",
+      "body": "A reward from the recurring dumpster random encounter. Keep meeting him and he eventually offers this automatic pistol in exchange for something from your stash.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Klose K17 MCD"
+        },
+        {
+          "label": "Type",
+          "value": "Automatic pistol"
+        },
+        {
+          "label": "Where to get",
+          "value": "Random encounter reward (man in a dumpster)"
+        },
+        {
+          "label": "Price",
+          "value": "Free (trade)"
+        }
+      ],
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-tyrones-w-10",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Tyrone's W-10",
+      "subtitle": "Thank-you gift from Tyrone",
+      "body": "Tyrone hands this micro SMG over as a reward after you shut down the Kitty Litter labs for him in his side jobs.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Wortham W-10"
+        },
+        {
+          "label": "Type",
+          "value": "Micro SMG"
+        },
+        {
+          "label": "Where to get",
+          "value": "Reward from Tyrone (Strangers & Freaks)"
+        },
+        {
+          "label": "Price",
+          "value": "Free reward"
+        }
+      ],
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-cpd-moreland-850",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "CPD Moreland 850",
+      "subtitle": "Shotgun grabbed during a Capri police encounter",
+      "body": "Part of the *By Invitation Only* random encounter in Capri, where crooked local cops grab you. While escaping, check the open trunk of the police car by the garage. If you leave without it, it's gone.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Fortune & Son Moreland 850"
+        },
+        {
+          "label": "Type",
+          "value": "Pump shotgun"
+        },
+        {
+          "label": "Where to get",
+          "value": "Open police car trunk during the By Invitation Only encounter, Capri"
+        },
+        {
+          "label": "Missable",
+          "value": "Yes"
+        },
+        {
+          "label": "Price",
+          "value": "Free pickup"
+        }
+      ],
+      "tags": [
+        "Unique",
+        "Missable"
+      ],
+      "spoiler": false,
+      "region": "Capri"
+    },
+    {
+      "id": "db-weapons-rauls-cqb-556",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Raul's CQB 556",
+      "subtitle": "Carbine picked up on Raul's yacht",
+      "body": "You get this compact Duke 556 automatically during the Chapter 4 mission **Sunset** on Raul's yacht.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Duke 556"
+        },
+        {
+          "label": "Type",
+          "value": "Carbine rifle"
+        },
+        {
+          "label": "Where to get",
+          "value": "Raul's yacht during Sunset (Chapter 4)"
+        },
+        {
+          "label": "Price",
+          "value": "Free (story)"
+        }
+      ],
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": true
+    },
+    {
+      "id": "db-weapons-rauls-heist-556",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Raul's Heist 556",
+      "subtitle": "Second carbine from Raul's yacht armory",
+      "body": "Another Duke 556 build from the yacht armory, also added to your arsenal during the Chapter 4 mission **Sunset**.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Duke 556"
+        },
+        {
+          "label": "Type",
+          "value": "Carbine rifle"
+        },
+        {
+          "label": "Where to get",
+          "value": "Raul's yacht armory during Sunset (Chapter 4)"
+        },
+        {
+          "label": "Price",
+          "value": "Free (story)"
+        }
+      ],
+      "tags": [
+        "Unique"
+      ],
+      "spoiler": true
+    },
+    {
+      "id": "db-places-247-store",
+      "section": "places",
+      "category": "Convenience store",
+      "name": "247 Store",
+      "subtitle": "Round-the-clock shop found all over the state",
+      "body": "One of the most common convenience chains, with branches from the Keys up to Lummox County. Stop in for Zombix to top up your health.",
+      "facts": [
+        {
+          "label": "Locations",
+          "value": "13"
+        },
+        {
+          "label": "Areas",
+          "value": "Key Lento, Hamlet, Downtown, Bayside, Washington Beach, Ocean Beach, West Vice-Dale County, Belville, Waning Sands, Emerald Springs, Port Gellhorn, West Kalaga, Millport"
+        },
+        {
+          "label": "Counties",
+          "value": "Mariana, Vice-Dale, Leonard, Kelly and Lummox"
+        },
+        {
+          "label": "Sells",
+          "value": "Zombix (health item) and snacks"
+        }
+      ],
+      "tags": [
+        "Food",
+        "Shop"
+      ],
+      "spoiler": false,
+      "region": "Statewide"
+    },
+    {
+      "id": "db-places-xero-food-mart",
+      "section": "places",
+      "category": "Convenience store",
+      "name": "Xero Food Mart",
+      "subtitle": "Shop attached to Leonida's biggest gas chain",
+      "body": "Xero's food marts are the most widespread convenience stores in Leonida, usually next to a Xero gas station. Handy for Zombix on the road.",
+      "facts": [
+        {
+          "label": "Locations",
+          "value": "17"
+        },
+        {
+          "label": "Areas",
+          "value": "Southwind, Grassrivers (2), Capri, Southside, Tequesta, Salton, Crosstown, Rockridge, La Perle, Belville, Waning Sands, Buckskin Swamp (2), South Kelly County, Ambrosia, Millport"
+        },
+        {
+          "label": "Counties",
+          "value": "Mariana, Vice-Dale, Leonard, Kelly and Lummox"
+        },
+        {
+          "label": "Sells",
+          "value": "Zombix (health item) and snacks"
+        }
+      ],
+      "tags": [
+        "Food",
+        "Shop"
+      ],
+      "spoiler": false,
+      "region": "Statewide"
+    },
+    {
+      "id": "db-places-ron-stop-n-snack",
+      "section": "places",
+      "category": "Convenience store",
+      "name": "RON Stop'N'Snack",
+      "subtitle": "Vice City corner shop chain",
+      "body": "RON's snack shops only appear in and around Vice City, mostly next to RON gas stations.",
+      "facts": [
+        {
+          "label": "Locations",
+          "value": "7"
+        },
+        {
+          "label": "Areas",
+          "value": "Southside, Little Cuba, Salton, Balsero (2), Bayside, Washington Beach"
+        },
+        {
+          "label": "Counties",
+          "value": "Vice-Dale"
+        },
+        {
+          "label": "Sells",
+          "value": "Zombix (health item) and snacks"
+        }
+      ],
+      "tags": [
+        "Food",
+        "Shop"
+      ],
+      "spoiler": false,
+      "region": "Statewide"
+    },
+    {
+      "id": "db-places-ltd-food-mart",
+      "section": "places",
+      "category": "Convenience store",
+      "name": "LTD Food Mart",
+      "subtitle": "Small chain with three stores",
+      "body": "LTD runs just three food marts, each paired with its gas stations: one in Capri, one in Hamlet and one in Ocean Beach.",
+      "facts": [
+        {
+          "label": "Locations",
+          "value": "3"
+        },
+        {
+          "label": "Areas",
+          "value": "Capri, Hamlet, Ocean Beach"
+        },
+        {
+          "label": "Counties",
+          "value": "Mariana and Vice-Dale"
+        },
+        {
+          "label": "Sells",
+          "value": "Zombix (health item) and snacks"
+        }
+      ],
+      "tags": [
+        "Food",
+        "Shop"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-globe-oil-food-center",
+      "section": "places",
+      "category": "Convenience store",
+      "name": "Globe Oil Food Center",
+      "subtitle": "Two Vice City food stops",
+      "body": "Globe Oil has only two food centers, both in the Vice City area.",
+      "facts": [
+        {
+          "label": "Locations",
+          "value": "2"
+        },
+        {
+          "label": "Areas",
+          "value": "Hamlet, Crosstown"
+        },
+        {
+          "label": "Counties",
+          "value": "Vice-Dale"
+        },
+        {
+          "label": "Sells",
+          "value": "Zombix (health item) and snacks"
+        }
+      ],
+      "tags": [
+        "Food",
+        "Shop"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-alpha-convenience-store",
+      "section": "places",
+      "category": "Convenience store",
+      "name": "Alpha Convenience Store",
+      "subtitle": "Two out-of-town stores",
+      "body": "Alpha's convenience stores sit outside the city, one in Belville and one in Gellhorn.",
+      "facts": [
+        {
+          "label": "Locations",
+          "value": "2"
+        },
+        {
+          "label": "Areas",
+          "value": "Belville, Gellhorn"
+        },
+        {
+          "label": "Counties",
+          "value": "Leonard and Kelly"
+        },
+        {
+          "label": "Sells",
+          "value": "Zombix (health item) and snacks"
+        }
+      ],
+      "tags": [
+        "Food",
+        "Shop"
       ],
       "spoiler": false
     }
