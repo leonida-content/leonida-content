@@ -1,5 +1,5 @@
 {
-  "version": 103,
+  "version": 104,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -36041,6 +36041,384 @@
       ],
       "region": "Lummox County",
       "tags": [],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-milk-king",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Milk King",
+      "subtitle": "Ice cream and milkshake chain",
+      "body": "Milk King is the go-to stop for a shake or a cone, with several counters in Ocean Beach alone and more in Downtown, Peacock Bay and Waning Sands.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Ice cream and shakes"
+        },
+        {
+          "label": "Locations",
+          "value": "Downtown, Peacock Bay, Ocean Beach (several), Waning Sands"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Statewide",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-mezzasega-espresso",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Mezzasega Espresso",
+      "subtitle": "Espresso bar chain spread across the coast",
+      "body": "This coffee chain pops up in five neighborhoods, from Capri in the Keys to Waning Sands, so there's usually one close by for a quick pick-me-up.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Coffee and baked goods"
+        },
+        {
+          "label": "Locations",
+          "value": "5: Capri, Tequesta, Decor District, Ocean Beach, Waning Sands"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Statewide",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-mamma-citas-cafe",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Mamma Cita's Cafe",
+      "subtitle": "Coffee and pastries around Vice City",
+      "body": "Mamma Cita's has two cafes in Downtown plus branches in Tequesta and Ocean Beach, all serving coffee and baked treats.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Coffee and baked goods"
+        },
+        {
+          "label": "Locations",
+          "value": "4: Downtown (2), Tequesta, Ocean Beach"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-alderney-joes",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Alderney Joe's",
+      "subtitle": "Sub sandwich shop with three branches",
+      "body": "Grab a sub at Alderney Joe's in Downtown or Bayside, or at its branch up in Waning Sands.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Subs and sandwiches"
+        },
+        {
+          "label": "Locations",
+          "value": "3: Downtown, Bayside, Waning Sands"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Statewide",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-tasty-temaki",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Tasty Temaki",
+      "subtitle": "Japanese hand rolls on the go",
+      "body": "Tasty Temaki serves Japanese food from counters in Tequesta, Ocean Beach and Waning Sands.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Japanese"
+        },
+        {
+          "label": "Locations",
+          "value": "3: Tequesta, Ocean Beach, Waning Sands"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Statewide",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-torreri-bread",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Torreri Bread",
+      "subtitle": "Bakery in Downtown and Ocean Beach",
+      "body": "A bakery chain with a shop in Downtown and another in Ocean Beach.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bakery"
+        },
+        {
+          "label": "Locations",
+          "value": "Downtown, Ocean Beach"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-los-bollos",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Los Bollos",
+      "subtitle": "Cuban food counter",
+      "body": "Los Bollos serves Cuban dishes from two spots on the south side of Vice City.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Cuban"
+        },
+        {
+          "label": "Locations",
+          "value": "2: Tequesta, Peacock Bay"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-spin-itch",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Spin-Itch!",
+      "subtitle": "Healthy eats in the city center",
+      "body": "Spin-Itch! is a health food counter with branches in Downtown and Tequesta.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Healthy food"
+        },
+        {
+          "label": "Locations",
+          "value": "2: Downtown, Tequesta"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-chido",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Chido!",
+      "subtitle": "Mexican takeout",
+      "body": "Chido! serves Mexican food at its Stockyard and Ocean Beach locations.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Mexican"
+        },
+        {
+          "label": "Locations",
+          "value": "2: Stockyard, Ocean Beach"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-brewtiful-coffee-co",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Brewtiful Coffee Co.",
+      "subtitle": "Coffee shop in Capri and Downtown",
+      "body": "One of several coffee chains in Leonida, with one shop in Capri and one in Downtown Vice City.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Coffee and baked goods"
+        },
+        {
+          "label": "Locations",
+          "value": "Capri, Downtown"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Statewide",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-volcano-coffee-co",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Volcano Coffee Co.",
+      "subtitle": "Coffee shop in Capri and Downtown",
+      "body": "Volcano Coffee runs cafes in Capri and Downtown Vice City.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Coffee and baked goods"
+        },
+        {
+          "label": "Locations",
+          "value": "Capri, Downtown"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Statewide",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-homeslice",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Homeslice",
+      "subtitle": "Ocean Beach pizza by the slice",
+      "body": "Homeslice is the pizza stop in Ocean Beach, handy for a quick bite between beach errands.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pizza"
+        },
+        {
+          "label": "Locations",
+          "value": "Ocean Beach"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Ocean Beach",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-rositas-cuban-cafe",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Rosita's Cuban Cafe",
+      "subtitle": "Cuban cafe in Little Cuba",
+      "body": "A Little Cuba favorite serving Cuban food.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Cuban"
+        },
+        {
+          "label": "Locations",
+          "value": "1: Little Cuba"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-perkins-deli",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Perkins Deli",
+      "subtitle": "Healthy deli in Crosstown",
+      "body": "Perkins Deli sits on Catalan Boulevard in Crosstown and focuses on lighter, healthy meals.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Healthy deli"
+        },
+        {
+          "label": "Locations",
+          "value": "1: Crosstown"
+        },
+        {
+          "label": "Effect",
+          "value": "Food and drinks top up health"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Food"
+      ],
       "spoiler": false
     }
   ]
