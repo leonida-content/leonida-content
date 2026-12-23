@@ -1,5 +1,5 @@
 {
-  "version": 104,
+  "version": 105,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -36418,6 +36418,623 @@
       "region": "Vice City",
       "tags": [
         "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-chickys-tiki-bar",
+      "section": "places",
+      "category": "Bar",
+      "name": "Chicky's Tiki Bar",
+      "subtitle": "Quayside tiki bar in Southwind",
+      "body": "A small tiki bar right on the quay in Southwind, handy if you're passing through the Keys by boat or car.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Tiki bar"
+        },
+        {
+          "label": "Area",
+          "value": "Southwind"
+        },
+        {
+          "label": "County",
+          "value": "Mariana County"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-wonder-whale-picnic-area",
+      "section": "places",
+      "category": "Bar",
+      "name": "The Wonder Whale Picnic Area",
+      "subtitle": "Outdoor drinks stop by the Wonder Whale",
+      "body": "A little open-air bar next to the Wonder Whale roadside attraction in Key Lento. It counts toward the bar discoveries tracker.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Outdoor bar"
+        },
+        {
+          "label": "Area",
+          "value": "Key Lento"
+        },
+        {
+          "label": "County",
+          "value": "Mariana County"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-nates-bar",
+      "section": "places",
+      "category": "Bar",
+      "name": "Nate's Bar",
+      "subtitle": "Local bar in Watson Bay",
+      "body": "A low-key local hangout in Watson Bay, out in the Keys. Easy to tick off while exploring the area.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bar"
+        },
+        {
+          "label": "Area",
+          "value": "Watson Bay"
+        },
+        {
+          "label": "County",
+          "value": "Mariana County"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-voodoo-tiki",
+      "section": "places",
+      "category": "Bar",
+      "name": "Voodoo Tiki",
+      "subtitle": "Tiki-themed bar in Peacock Bay",
+      "body": "A tropical, tiki-styled bar in Peacock Bay, one of several drink stops in that part of Vice City.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Tiki bar"
+        },
+        {
+          "label": "Area",
+          "value": "Peacock Bay, Vice City"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-future-leonida-art-museum-bar",
+      "section": "places",
+      "category": "Bar",
+      "name": "Future Leonida Art Museum Bar",
+      "subtitle": "Quick drinks outside the art museum",
+      "body": "A pier-side bar just outside the Future Leonida Art Museum in Bayside. A good stop if you're visiting the museum area.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Outdoor bar"
+        },
+        {
+          "label": "Area",
+          "value": "Bayside, Vice City"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-el-jardin",
+      "section": "places",
+      "category": "Bar",
+      "name": "El Jardin",
+      "subtitle": "Downtown poolside bar",
+      "body": "A hotel poolside bar in Downtown Vice City with views out over the water.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Poolside bar"
+        },
+        {
+          "label": "Area",
+          "value": "Downtown, Vice City"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-wildland-zoo-beach-bar",
+      "section": "places",
+      "category": "Bar",
+      "name": "Wildland Zoo Beach Bar",
+      "subtitle": "Beach bar at the Wildland Zoo",
+      "body": "A beach bar on the Wildland Zoo's stretch of sand. Pair it with a zoo visit to knock out two map icons at once.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Beach bar"
+        },
+        {
+          "label": "Area",
+          "value": "Wildland Zoo"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-ocean-view-rooftop-bar",
+      "section": "places",
+      "category": "Bar",
+      "name": "Ocean View Rooftop Bar",
+      "subtitle": "Rooftop bar on the Ocean View Hotel",
+      "body": "Sits on the roof of the Ocean View Hotel in Ocean Beach, with views along the beachfront. Take the lift up from the pool courtyard.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Rooftop bar"
+        },
+        {
+          "label": "Area",
+          "value": "Ocean Beach, Vice City"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars",
+        "Rooftop"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-ocean-view-poolside-bar",
+      "section": "places",
+      "category": "Bar",
+      "name": "Ocean View Poolside Bar",
+      "subtitle": "Pool bar at the Ocean View Hotel",
+      "body": "The ground-level bar beside the Ocean View Hotel pool in Ocean Beach. The rooftop bar is in the same building.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Poolside bar"
+        },
+        {
+          "label": "Area",
+          "value": "Ocean Beach, Vice City"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-acai-dreams",
+      "section": "places",
+      "category": "Bar",
+      "name": "Acai Dreams",
+      "subtitle": "Six bars inside one Ocean Beach hotel",
+      "body": "Acai Dreams is spread across one hotel in Ocean Beach, with six separate bars: an indoor bar, a rooftop pool bar, two rooftop bars, a VIP bar and a balcony VIP bar. Each one counts on the map, so visit them all in one trip.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Hotel bars (6)"
+        },
+        {
+          "label": "Area",
+          "value": "Ocean Beach, Vice City"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars",
+        "Rooftop"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-barra-rosa",
+      "section": "places",
+      "category": "Bar",
+      "name": "Barra Rosa",
+      "subtitle": "Beach pool bar and drinks stand",
+      "body": "Barra Rosa has two spots in the Ocean Beach area: a pool bar and a separate outdoor drinks stand. Both show up as bars on the map.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pool bar and drinks stand"
+        },
+        {
+          "label": "Area",
+          "value": "Ocean Beach, Vice City"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-y-hotel-bars",
+      "section": "places",
+      "category": "Bar",
+      "name": "Y Hotel Bars",
+      "subtitle": "Indoor and poolside bars at the Y Hotel",
+      "body": "The Y Hotel has two bars: one indoors off the lobby and one outside by the pool. Lucia's room at the Y is in the same building.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Hotel bars (2)"
+        },
+        {
+          "label": "Area",
+          "value": "Washington Beach area, Vice City"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-hotel-sapphire-bars",
+      "section": "places",
+      "category": "Bar",
+      "name": "Hotel Sapphire Bars",
+      "subtitle": "Lounge and pool bars on Oldby Island",
+      "body": "Hotel Sapphire on Oldby Island has a lounge bar and a poolside bar, both counted as separate bars.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Hotel bars (2)"
+        },
+        {
+          "label": "Area",
+          "value": "Oldby Island"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-vice-rowing-club-bar",
+      "section": "places",
+      "category": "Bar",
+      "name": "Vice Rowing Club Bar",
+      "subtitle": "Rooftop bar at the rowing club",
+      "body": "A rooftop bar at the Vice Rowing Club on Gloriana Key, serving cocktails and beer.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Rooftop bar"
+        },
+        {
+          "label": "Area",
+          "value": "Gloriana Key"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-tipsy-palms-beach-bar",
+      "section": "places",
+      "category": "Bar",
+      "name": "Tipsy Palms Beach Bar",
+      "subtitle": "Open-air beach bar on Gloriana Key",
+      "body": "An outdoor bar on the sand at Gloriana Key with ocean views.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Beach bar"
+        },
+        {
+          "label": "Area",
+          "value": "Gloriana Key"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-mojito-maes",
+      "section": "places",
+      "category": "Bar",
+      "name": "Mojito Mae's",
+      "subtitle": "Bar on Gloriana Key",
+      "body": "Another of the Gloriana Key drink stops, close to Tipsy Palms and the Vice Rowing Club.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bar"
+        },
+        {
+          "label": "Area",
+          "value": "Gloriana Key"
+        },
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-ambrosia-raceway-park-bar",
+      "section": "places",
+      "category": "Bar",
+      "name": "Ambrosia Raceway Park Bar",
+      "subtitle": "Trackside bar at the raceway",
+      "body": "A trackside bar at Ambrosia Raceway Park in Kelly County, selling drinks and soda to race fans.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Trackside bar"
+        },
+        {
+          "label": "Area",
+          "value": "Ambrosia"
+        },
+        {
+          "label": "County",
+          "value": "Kelly County"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-anakala-sams",
+      "section": "places",
+      "category": "Bar",
+      "name": "Anakala Sam's",
+      "subtitle": "Bar in Ambrosia",
+      "body": "One of the handful of bars out in Ambrosia, Kelly County.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bar"
+        },
+        {
+          "label": "Area",
+          "value": "Ambrosia"
+        },
+        {
+          "label": "County",
+          "value": "Kelly County"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-thrillbilly-mud-club-bars",
+      "section": "places",
+      "category": "Bar",
+      "name": "Thrillbilly Mud Club Bars",
+      "subtitle": "Bar and drinks tent at the mud club",
+      "body": "The Thrillbilly Mud Club in Kelly County has two drink spots: a main bar and a drinks tent. Both count toward the bars tracker.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bar and drinks tent"
+        },
+        {
+          "label": "Area",
+          "value": "Thrillbilly Mud Club"
+        },
+        {
+          "label": "County",
+          "value": "Kelly County"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-jacobs-tavern",
+      "section": "places",
+      "category": "Bar",
+      "name": "Jacob's Tavern",
+      "subtitle": "Dive bar in Millport",
+      "body": "A worn-down corner dive bar in Millport, one of only two bars in Lummox County.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Dive bar"
+        },
+        {
+          "label": "Area",
+          "value": "Millport"
+        },
+        {
+          "label": "County",
+          "value": "Lummox County"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-the-steel-drop",
+      "section": "places",
+      "category": "Bar",
+      "name": "The Steel Drop",
+      "subtitle": "Coastal bar in the Frampton Islands",
+      "body": "A rough-and-ready coastal bar in the Frampton Islands, the other bar in Lummox County alongside Jacob's Tavern.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bar"
+        },
+        {
+          "label": "Area",
+          "value": "Frampton Islands"
+        },
+        {
+          "label": "County",
+          "value": "Lummox County"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Food & Drink",
+        "Bars"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-collectibles-bar-discoveries",
+      "section": "collectibles",
+      "category": "Exploration",
+      "name": "Bar Discoveries",
+      "subtitle": "Find every bar in Leonida for the tracker",
+      "body": "Bars appear on the map as a drink icon once an area is uncovered. The game keeps a running count of bars you've discovered, and there are well over 100 of them, most packed into Vice City's hotels and Ocean Beach.\n\n- Hotels often hide several bars (pool, rooftop, lobby), and each counts separately.\n- A few venues on fan maps don't count toward the in-game tally.",
+      "facts": [
+        {
+          "label": "Total tracked",
+          "value": "122"
+        },
+        {
+          "label": "Busiest areas",
+          "value": "Ocean Beach and Vice-Dale County"
+        },
+        {
+          "label": "Fewest",
+          "value": "Leonard and Lummox counties (2 each)"
+        }
+      ],
+      "tags": [
+        "Exploration",
+        "Bars"
       ],
       "spoiler": false
     }
