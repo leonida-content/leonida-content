@@ -1,5 +1,5 @@
 {
-  "version": 105,
+  "version": 106,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -37037,6 +37037,418 @@
         "Bars"
       ],
       "spoiler": false
+    },
+    {
+      "id": "db-vehicles-bravado-bullion-gauntlet",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado Bullion Gauntlet",
+      "subtitle": "Gold-striped Gauntlet sealed in a Millport container",
+      "body": "A Gauntlet with gold striping from the Ripped & Shredded set. It's locked in a yellow shipping container at Millport, so bring the Cut-Off Tool and use a vehicle to shove the clutter out of the way first.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Gauntlet"
+        },
+        {
+          "label": "Standout type",
+          "value": "Ripped & Shredded"
+        },
+        {
+          "label": "Class",
+          "value": "Muscle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Yellow shipping container in Millport (cut the lock)"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Ripped & Shredded"
+      ],
+      "spoiler": false,
+      "region": "Millport, Lummox County"
+    },
+    {
+      "id": "db-vehicles-maibatsu-berserker-sanchez",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Berserker Sanchez",
+      "subtitle": "Dirt bike earned by clearing the stunt jumps",
+      "body": "A Leonida Man dirt bike you can't find lying around: it's handed out once you've landed Leonida's stunt jumps. Pick it up at the airstrip it's delivered to.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Sanchez"
+        },
+        {
+          "label": "Standout type",
+          "value": "Leonida Man"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Unlock",
+          "value": "Complete all 130 Stunt Jumps"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Leonida Man"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-maibatsu-audacity-sanchez",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu AudaCity Sanchez",
+      "subtitle": "Papa Audacity's branded dirt bike",
+      "body": "A Sanchez wearing Papa Audacity's branding. You get it automatically as part of his stunt-themed Strangers & Freaks questline, so there's no spot to hunt for.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Sanchez"
+        },
+        {
+          "label": "Standout type",
+          "value": "Leonida Man"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Unlock",
+          "value": "Reward from Papa Audacity's stunt quest"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Leonida Man"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-dinka-donk-verus",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Dinka Donk Verus",
+      "subtitle": "Red ATV locked in a Rockridge container",
+      "body": "A Leonida Man take on the Verus quad. It sits inside a yellow shipping container in Rockridge; cut the red lock to get it out.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Dinka Verus"
+        },
+        {
+          "label": "Standout type",
+          "value": "Leonida Man"
+        },
+        {
+          "label": "Class",
+          "value": "Off-road (ATV)"
+        },
+        {
+          "label": "Where to find",
+          "value": "Yellow shipping container in Rockridge (cut the lock)"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Leonida Man"
+      ],
+      "spoiler": false,
+      "region": "Rockridge"
+    },
+    {
+      "id": "db-vehicles-karin-monster-futo",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Karin Monster Futo",
+      "subtitle": "Futo hidden in a Port Gellhorn container",
+      "body": "A one-off Futo from the Leonida Man set. Look for it inside a yellow shipping container around Port Gellhorn and open it with the Cut-Off Tool.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Karin Futo '85"
+        },
+        {
+          "label": "Standout type",
+          "value": "Leonida Man"
+        },
+        {
+          "label": "Class",
+          "value": "Car"
+        },
+        {
+          "label": "Where to find",
+          "value": "Yellow shipping container in Port Gellhorn (cut the lock)"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Leonida Man"
+      ],
+      "spoiler": false,
+      "region": "Port Gellhorn"
+    },
+    {
+      "id": "db-vehicles-dinka-flipside-enduro",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Dinka Flipside Enduro",
+      "subtitle": "All-Terrain bike in a Mount Kalaga container",
+      "body": "An All-Terrain Enduro stored in a yellow shipping container in Mount Kalaga National Park. You'll need the Cut-Off Tool.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Dinka Enduro"
+        },
+        {
+          "label": "Standout type",
+          "value": "All-Terrain"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Yellow shipping container in Mount Kalaga National Park"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "All-Terrain"
+      ],
+      "spoiler": false,
+      "region": "Mount Kalaga National Park"
+    },
+    {
+      "id": "db-vehicles-bf-muckspreader-bandito",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "BF Muckspreader Bandito",
+      "subtitle": "Buggy in a Hamlet junkyard container",
+      "body": "An All-Terrain Bandito buggy kept in a yellow container at the junkyard east of Boone Speedway. Cut the lock to claim it.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "BF Bandito"
+        },
+        {
+          "label": "Standout type",
+          "value": "All-Terrain"
+        },
+        {
+          "label": "Class",
+          "value": "Off-road (buggy)"
+        },
+        {
+          "label": "Where to find",
+          "value": "Container in the Hamlet junkyard near Boone Speedway"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "All-Terrain"
+      ],
+      "spoiler": false,
+      "region": "Hamlet"
+    },
+    {
+      "id": "db-vehicles-maibatsu-independence-boomazoom",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Independence Boomazoom",
+      "subtitle": "Flag-striped mobility scooter at Lake Leonida",
+      "body": "A red, white and blue mobility scooter from the Patriot set. It's parked under a small roof outside a lakeside bar at Lake Leonida.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Boomazoom"
+        },
+        {
+          "label": "Standout type",
+          "value": "Patriot"
+        },
+        {
+          "label": "Class",
+          "value": "Mobility scooter"
+        },
+        {
+          "label": "Where to find",
+          "value": "Outside a bar on the shore of Lake Leonida"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Patriot"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-maibatsu-sunset-sanchez",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Sunset Sanchez",
+      "subtitle": "Blue-and-orange dirt bike in Grayson",
+      "body": "A Mudder-set Sanchez parked beside a coastal house in Grayson. It doesn't always spawn, so save and reload if the spot is empty.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Sanchez"
+        },
+        {
+          "label": "Standout type",
+          "value": "Mudder"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Beside a house in Grayson"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Mudder"
+      ],
+      "spoiler": false,
+      "region": "Grayson"
+    },
+    {
+      "id": "db-vehicles-bravado-interdimensional-youga",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Bravado Interdimensional Youga",
+      "subtitle": "Trippy van on a Lummox County cliff",
+      "body": "A Fine Art Youga van found on a cliffside out in Lummox County near Mount Kalaga. It can appear hovering and drop down as you get close.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Bravado Youga"
+        },
+        {
+          "label": "Standout type",
+          "value": "Fine Art"
+        },
+        {
+          "label": "Class",
+          "value": "Van"
+        },
+        {
+          "label": "Where to find",
+          "value": "Cliffside near Mount Kalaga, Lummox County"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Fine Art"
+      ],
+      "spoiler": false,
+      "region": "Lummox County"
+    },
+    {
+      "id": "db-vehicles-dinka-ahol-blista",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Dinka Ahol Blista",
+      "subtitle": "Reward for finding all of Ahol's street art",
+      "body": "A Blista covered in Ahol's art, from the Fine Art set. Track down every Ahol Street Art piece and the car is yours.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Dinka Blista"
+        },
+        {
+          "label": "Standout type",
+          "value": "Fine Art"
+        },
+        {
+          "label": "Class",
+          "value": "Car"
+        },
+        {
+          "label": "Unlock",
+          "value": "Find all 112 Ahol Street Art pieces"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Fine Art"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-vehicles-ubermacht-pop-art-cypher",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Übermacht Pop Art Cypher",
+      "subtitle": "Colorful Cypher in a Bayside parking garage",
+      "body": "A Cypher in a bold pop-art wrap, part of the Fine Art set. It's parked inside a multi-level parking garage in Bayside. Save and reload if it's missing.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Übermacht Cypher"
+        },
+        {
+          "label": "Standout type",
+          "value": "Fine Art"
+        },
+        {
+          "label": "Class",
+          "value": "Car"
+        },
+        {
+          "label": "Where to find",
+          "value": "Parking garage in Bayside"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Fine Art"
+      ],
+      "spoiler": false,
+      "region": "Bayside"
+    },
+    {
+      "id": "db-vehicles-invetero-rauls-coquette-classic",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Invetero Raul's Coquette Classic",
+      "subtitle": "Raul's classic roadster",
+      "body": "Raul's personal Coquette Classic from the Retro set. After the story wraps up you can find it parked in Ocean Beach; reload your save if it isn't there.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Invetero Coquette"
+        },
+        {
+          "label": "Standout type",
+          "value": "Retro"
+        },
+        {
+          "label": "Class",
+          "value": "Car"
+        },
+        {
+          "label": "Where to find",
+          "value": "Ocean Beach, after the story"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Retro"
+      ],
+      "spoiler": true,
+      "region": "Ocean Beach"
     }
   ]
 }
