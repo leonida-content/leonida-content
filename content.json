@@ -1,5 +1,5 @@
 {
-  "version": 106,
+  "version": 107,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -37449,6 +37449,394 @@
       ],
       "spoiler": true,
       "region": "Ocean Beach"
+    },
+    {
+      "id": "db-vehicles-grotti-preziosa-cheetah",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Grotti Preziosa Cheetah",
+      "subtitle": "Ultra-Luxe Cheetah in Tequesta Retreat",
+      "body": "A luxury-set take on the Cheetah, parked in an upscale corner of Tequesta Retreat. Expect an alarm when you take it.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Grotti Cheetah"
+        },
+        {
+          "label": "Standout type",
+          "value": "Ultra-Luxe"
+        },
+        {
+          "label": "Where to find",
+          "value": "Tequesta Retreat, Vice City"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Ultra-Luxe"
+      ],
+      "spoiler": false,
+      "region": "Tequesta Retreat"
+    },
+    {
+      "id": "db-vehicles-dinka-crushed-velvet-double-t",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Dinka Crushed Velvet Double-T",
+      "subtitle": "Race Bikes Double-T in Stockyard",
+      "body": "A Double-T sport bike from the Race Bikes set, left near the Sound4Sound recording studio.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Dinka Double-T"
+        },
+        {
+          "label": "Standout type",
+          "value": "Race Bikes"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Near Sound4Sound Studio, Stockyard"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Race Bikes"
+      ],
+      "spoiler": false,
+      "region": "Stockyard"
+    },
+    {
+      "id": "db-vehicles-axanthic-transgressor",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Axanthic Transgressor",
+      "subtitle": "Wyman's rebuilt '67 Transgressor",
+      "body": "Part of the Ripped & Shredded set. Wyman rebuilds this '67 Transgressor once you've tracked down the wrecks he asks for in his Classic Car Collection job.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "'67 Transgressor"
+        },
+        {
+          "label": "Standout type",
+          "value": "Ripped & Shredded"
+        },
+        {
+          "label": "Edition",
+          "value": "Ultimate Edition"
+        },
+        {
+          "label": "Unlock",
+          "value": "Wyman's Classic Car Collection"
+        },
+        {
+          "label": "Where to find",
+          "value": "Wyman's scrapyard, east of Capri"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Ripped & Shredded"
+      ],
+      "spoiler": false,
+      "region": "Capri"
+    },
+    {
+      "id": "db-vehicles-dundreary-beast-chino",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Dundreary Beast Chino",
+      "subtitle": "Retro Chino at Evergreen Cabin",
+      "body": "A classic '65 Chino from the Retro set, sitting at Evergreen Cabin by Lake Tallaloko. Solve the cabin's email puzzle before you go looking for it.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Dundreary Chino '65"
+        },
+        {
+          "label": "Standout type",
+          "value": "Retro"
+        },
+        {
+          "label": "Where to find",
+          "value": "Evergreen Cabin, Lake Tallaloko"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Retro"
+      ],
+      "spoiler": false,
+      "region": "Lake Tallaloko"
+    },
+    {
+      "id": "db-vehicles-ubermacht-dogfight-fcr",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Übermacht Dogfight FCR",
+      "subtitle": "Retro FCR at the VCIA flight school",
+      "body": "An FCR 1000 with an aviation-themed Retro look, parked by the flight school at Vice City International Airport.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Übermacht FCR 1000"
+        },
+        {
+          "label": "Standout type",
+          "value": "Retro"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Flight school next to VCIA"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Retro"
+      ],
+      "spoiler": false,
+      "region": "VCIA"
+    },
+    {
+      "id": "db-vehicles-endurance-mamba-gt",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Endurance Mamba GT",
+      "subtitle": "Wyman's rebuilt '64 Mamba GT",
+      "body": "A Retro-set Mamba GT that Wyman restores after you scan the wrecks he needs for his Classic Car Collection.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "'64 Mamba GT"
+        },
+        {
+          "label": "Standout type",
+          "value": "Retro"
+        },
+        {
+          "label": "Edition",
+          "value": "Ultimate Edition"
+        },
+        {
+          "label": "Unlock",
+          "value": "Wyman's Classic Car Collection"
+        },
+        {
+          "label": "Where to find",
+          "value": "Wyman's scrapyard, east of Capri"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Retro"
+      ],
+      "spoiler": false,
+      "region": "Capri"
+    },
+    {
+      "id": "db-vehicles-reynolds-revival-kit-car",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Reynolds Revival Kit Car",
+      "subtitle": "Wyman's rebuilt Kit Car",
+      "body": "The finished Kit Car from Wyman's restoration job, part of the Retro set. Collect it at his scrapyard once the rebuild is done.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Reynolds Kit Car"
+        },
+        {
+          "label": "Standout type",
+          "value": "Retro"
+        },
+        {
+          "label": "Edition",
+          "value": "Ultimate Edition"
+        },
+        {
+          "label": "Unlock",
+          "value": "Wyman's Classic Car Collection"
+        },
+        {
+          "label": "Where to find",
+          "value": "Wyman's scrapyard, east of Capri"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Retro"
+      ],
+      "spoiler": false,
+      "region": "Capri"
+    },
+    {
+      "id": "db-vehicles-survivor-riata",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Survivor Riata",
+      "subtitle": "Wyman's rebuilt '70 Riata",
+      "body": "An All-Terrain set off-roader. Wyman puts this '70 Riata back together after you find the wrecks for his Classic Car Collection.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "'70 Riata"
+        },
+        {
+          "label": "Standout type",
+          "value": "All-Terrain"
+        },
+        {
+          "label": "Edition",
+          "value": "Ultimate Edition"
+        },
+        {
+          "label": "Unlock",
+          "value": "Wyman's Classic Car Collection"
+        },
+        {
+          "label": "Where to find",
+          "value": "Wyman's scrapyard, east of Capri"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "All-Terrain"
+      ],
+      "spoiler": false,
+      "region": "Capri"
+    },
+    {
+      "id": "db-vehicles-schyster-born-free-deviant",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Schyster Born Free Deviant",
+      "subtitle": "Patriot-set Deviant from Wyman",
+      "body": "A stars-and-stripes Deviant from the Patriot set. Wyman hands it over at his scrapyard as a reward for working through his Classic Car Collection.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Schyster Deviant"
+        },
+        {
+          "label": "Standout type",
+          "value": "Patriot"
+        },
+        {
+          "label": "Unlock",
+          "value": "Wyman's Classic Car Collection"
+        },
+        {
+          "label": "Where to find",
+          "value": "Wyman's scrapyard, east of Capri"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Patriot"
+      ],
+      "spoiler": false,
+      "region": "Capri"
+    },
+    {
+      "id": "db-vehicles-western-sandblasted-cliffhanger",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Western Sandblasted Cliffhanger",
+      "subtitle": "All-Terrain Cliffhanger at Breakwater Quarry",
+      "body": "A weathered Cliffhanger from the All-Terrain set, stashed at Breakwater Quarry.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Western Cliffhanger"
+        },
+        {
+          "label": "Standout type",
+          "value": "All-Terrain"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Breakwater Quarry"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "All-Terrain"
+      ],
+      "spoiler": false,
+      "region": "Breakwater Quarry"
+    },
+    {
+      "id": "db-vehicles-maibatsu-memorial-sanchez",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Maibatsu Memorial Sanchez",
+      "subtitle": "Race Bikes Sanchez in Waning Sands",
+      "body": "A Sanchez dirt bike with a one-off livery from the Race Bikes set, found in Waning Sands.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Maibatsu Sanchez"
+        },
+        {
+          "label": "Standout type",
+          "value": "Race Bikes"
+        },
+        {
+          "label": "Class",
+          "value": "Motorcycle"
+        },
+        {
+          "label": "Where to find",
+          "value": "Waning Sands"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Race Bikes"
+      ],
+      "spoiler": false,
+      "region": "Waning Sands"
+    },
+    {
+      "id": "db-vehicles-nagasaki-tormentor-street-blazer",
+      "section": "vehicles",
+      "category": "Standout",
+      "name": "Nagasaki Tormentor Street Blazer",
+      "subtitle": "Mudder quad in Bonanza",
+      "body": "A Street Blazer quad with a fiery livery from the Mudder set, tucked away in Bonanza.",
+      "facts": [
+        {
+          "label": "Base model",
+          "value": "Nagasaki Street Blazer"
+        },
+        {
+          "label": "Standout type",
+          "value": "Mudder"
+        },
+        {
+          "label": "Where to find",
+          "value": "Bonanza"
+        }
+      ],
+      "tags": [
+        "Standout",
+        "Mudder"
+      ],
+      "spoiler": false,
+      "region": "Bonanza"
     }
   ]
 }
