@@ -1,5 +1,5 @@
 {
-  "version": 107,
+  "version": 108,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -37837,6 +37837,758 @@
       ],
       "spoiler": false,
       "region": "Bonanza"
+    },
+    {
+      "id": "db-places-vice-city-pawn",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Vice City Pawn",
+      "subtitle": "Crosstown pawn shop",
+      "body": "A neighborhood pawn shop in Crosstown. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Crosstown, Vice City"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Crosstown, Vice City",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-pawn-stash",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Pawn Stash",
+      "subtitle": "La Perle pawn shop",
+      "body": "A corner pawn shop in La Perle, near NW 9th Avenue. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "La Perle, Vice City"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "La Perle, Vice City",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-pawn-city",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Pawn City",
+      "subtitle": "Salton pawn shop",
+      "body": "A pawn shop serving the Salton neighborhood. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Salton, Vice City"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Salton, Vice City",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-down-town-pawn",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Down Town Pawn",
+      "subtitle": "Second pawn shop in Crosstown",
+      "body": "Despite the name, this one sits on North Vice Avenue in Crosstown, not Downtown. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Crosstown, Vice City"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Crosstown, Vice City",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-white-sand-jewelry-pawn",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "White Sand Jewelry Pawn",
+      "subtitle": "Rockridge jewelry and pawn shop",
+      "body": "A pawn shop in Rockridge with jewelry in its display cases. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Rockridge, Vice City"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Rockridge, Vice City",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-fast-cash",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Fast Cash",
+      "subtitle": "Little Cuba pawn shop",
+      "body": "A quick-cash pawn shop in Little Cuba. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Little Cuba, Vice City"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Little Cuba, Vice City",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-dorado-pawn-shop",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Dorado Pawn Shop",
+      "subtitle": "Second pawn shop in Rockridge",
+      "body": "One of two pawn shops in Rockridge. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Rockridge, Vice City"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Rockridge, Vice City",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-ernestos-pawn",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Ernesto's Pawn",
+      "subtitle": "Southside pawn shop",
+      "body": "A family-run pawn shop in Southside. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Southside, Vice City"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Southside, Vice City",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-joyeria-empe-os",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Joyeria Empeños",
+      "subtitle": "Spanish-language pawn shop in Southside",
+      "body": "A jewelry-and-pawn counter in Southside. The name is Spanish for jewelry and pawn. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Southside, Vice City"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Southside, Vice City",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-bucks-jewelry-and-pawn",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Buck's Jewelry & Pawn",
+      "subtitle": "Port Gellhorn pawn shop on US-9",
+      "body": "A roadside jewelry and pawn shop on US-9 in Port Gellhorn. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Port Gellhorn"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Port Gellhorn",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-florence-and-co",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Florence & Co.",
+      "subtitle": "Ambrosia pawn shop",
+      "body": "A pawn shop on US-35 in Ambrosia. You can rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Ambrosia"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Ambrosia",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-hamlet-pawn",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Hamlet Pawn",
+      "subtitle": "Hamlet's pawn shop",
+      "body": "The pawn shop in the small town of Hamlet. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Hamlet"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Hamlet",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-casa-de-empe-o",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Casa de Empeño",
+      "subtitle": "Ocean Beach pawn shop",
+      "body": "A pawn shop on Thompson Avenue in Ocean Beach. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Ocean Beach, Vice Beach"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Ocean Beach, Vice Beach",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-timeless-peculiars",
+      "section": "places",
+      "category": "Pawn shop",
+      "name": "Timeless Peculiars",
+      "subtitle": "Watson Bay curiosity and pawn shop",
+      "body": "A pawn shop in Watson Bay that leans toward antiques and odd curios. You can sell collectibles at the counter, or rob it as a Smash 'n' Grab. Open the back-room safe too, or the robbery won't count.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pawn shop"
+        },
+        {
+          "label": "Where to find",
+          "value": "Watson Bay"
+        },
+        {
+          "label": "Buys",
+          "value": "Collectible cards, doubloons and meteorites"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Coffee Break (Chapter 2)"
+        }
+      ],
+      "region": "Watson Bay",
+      "tags": [
+        "Pawn shop",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-peacock",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Peacock",
+      "subtitle": "Downtown jewelry store",
+      "body": "An upscale jeweler in Downtown Vice City. It's a Smash 'n' Grab target: break the display cases, then crack the back-room safe so the robbery counts. Fence the loot afterward.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Downtown, Vice City"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Downtown, Vice City",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-all-that-glitters",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "All That Glitters",
+      "subtitle": "Downtown jewelry store",
+      "body": "A glitzy Downtown jeweler, one of four in the district. It's a Smash 'n' Grab target: break the display cases, then crack the back-room safe so the robbery counts. Fence the loot afterward.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Downtown, Vice City"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Downtown, Vice City",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-richardson-jewelry-and-diamonds",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Richardson Jewelry & Diamonds",
+      "subtitle": "Downtown diamond store",
+      "body": "A Downtown diamond and jewelry store. It's a Smash 'n' Grab target: break the display cases, then crack the back-room safe so the robbery counts. Fence the loot afterward.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Downtown, Vice City"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Downtown, Vice City",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-icegem-diamonds-and-watches",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "ICEGEM Diamonds & Watches",
+      "subtitle": "Downtown diamonds and watches",
+      "body": "A Downtown store selling diamonds and luxury watches. It's a Smash 'n' Grab target: break the display cases, then crack the back-room safe so the robbery counts. Fence the loot afterward.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Downtown, Vice City"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Downtown, Vice City",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-covgari",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Covgari",
+      "subtitle": "Decor District designer jeweler",
+      "body": "A high-end designer jeweler in the Decor District. It's a Smash 'n' Grab target: break the display cases, then crack the back-room safe so the robbery counts. Fence the loot afterward.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Decor District, Vice City"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Decor District, Vice City",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-roval-jewelry",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Roval Jewelry",
+      "subtitle": "Decor District jewelry store",
+      "body": "One of three luxury jewelers clustered in the Decor District. It's a Smash 'n' Grab target: break the display cases, then crack the back-room safe so the robbery counts. Fence the loot afterward.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Decor District, Vice City"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Decor District, Vice City",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-blanc-and-giroux",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Blanc & Giroux",
+      "subtitle": "Decor District luxury jeweler",
+      "body": "A luxury jewelry boutique in the Decor District. It's a Smash 'n' Grab target: break the display cases, then crack the back-room safe so the robbery counts. Fence the loot afterward.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Decor District, Vice City"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Decor District, Vice City",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-plush",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Plush",
+      "subtitle": "Tequesta jewelry store",
+      "body": "A jewelry store in Tequesta. It's a Smash 'n' Grab target: break the display cases, then crack the back-room safe so the robbery counts. Fence the loot afterward.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Tequesta, Vice City"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Tequesta, Vice City",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-donovan-banks-and-co",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Donovan Banks & Co.",
+      "subtitle": "Peacock Bay jewelry store",
+      "body": "A jeweler in Peacock Bay. It's a Smash 'n' Grab target: break the display cases, then crack the back-room safe so the robbery counts. Fence the loot afterward.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Peacock Bay, Vice City"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Peacock Bay, Vice City",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-collectibles-meteorites",
+      "section": "collectibles",
+      "category": "Exploration",
+      "name": "Meteorites",
+      "subtitle": "Glowing space rocks you can sell for cash",
+      "body": "Meteorite fragments are scattered across Leonida, on land, on small islands and underwater. They glow, so they're much easier to spot at night.\n\n- Mount Kalaga and Key Lento have the most.\n- Underwater ones need scuba gear, and many need a boat to reach.\n- Guides don't agree on the exact total yet.",
+      "facts": [
+        {
+          "label": "Sell value",
+          "value": "About $50 each"
+        },
+        {
+          "label": "Where to sell",
+          "value": "Pawn shops or Kenton in Key Lento"
+        },
+        {
+          "label": "You need",
+          "value": "Scuba gear and a boat for some"
+        }
+      ],
+      "tags": [
+        "Exploration",
+        "Money",
+        "Diving"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-collectibles-gold-doubloons",
+      "section": "collectibles",
+      "category": "Exploration",
+      "name": "Gold Doubloons",
+      "subtitle": "Sunken treasure coins on the sea floor",
+      "body": "Old gold coins buried on the sea floor around Leonida, including at the Nuestra Señora del Ocio wreck you visit during Kenton's mission *Island Dreams* (Chapter 1).\n\n- Dive with scuba gear and sweep the bottom with the metal detector.\n- Guides count them differently, so no total is listed here yet.",
+      "facts": [
+        {
+          "label": "You need",
+          "value": "Scuba gear and a metal detector"
+        },
+        {
+          "label": "Starts with",
+          "value": "Island Dreams (Chapter 1)"
+        },
+        {
+          "label": "Where to sell",
+          "value": "Kenton in Key Lento or pawn shops"
+        }
+      ],
+      "tags": [
+        "Exploration",
+        "Money",
+        "Diving"
+      ],
+      "spoiler": false
     }
   ]
 }
