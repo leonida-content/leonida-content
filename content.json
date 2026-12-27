@@ -1,5 +1,5 @@
 {
-  "version": 108,
+  "version": 109,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -38587,6 +38587,361 @@
         "Exploration",
         "Money",
         "Diving"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-rococo-rich",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Rococo Rich",
+      "subtitle": "Ocean Beach jewelry store",
+      "body": "A flashy Ocean Beach jeweler and one of the better-paying Smash 'n' Grab targets. Smash the cases, open the back-room safe so the job counts, then get the loot to a fence.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Ocean Beach, Vice Beach"
+        },
+        {
+          "label": "Estimated take",
+          "value": "$14,000 to $25,000"
+        },
+        {
+          "label": "Security",
+          "value": "Medium"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Ocean Beach, Vice Beach",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-legendary-custom-jewelry",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Legendary Custom Jewelry",
+      "subtitle": "Ocean Beach custom jeweler",
+      "body": "A custom jewelry shop a few blocks from Rococo Rich in Ocean Beach, so you can plan both robberies on one trip. It sits in the top take bracket for jewelry stores.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Ocean Beach, Vice Beach"
+        },
+        {
+          "label": "Estimated take",
+          "value": "$14,000 to $25,000"
+        },
+        {
+          "label": "Security",
+          "value": "Medium"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Ocean Beach, Vice Beach",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-victoria-lee-jeweler",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Victoria Lee Jeweler",
+      "subtitle": "Capri jewelry store",
+      "body": "The only jeweler in Capri, well away from Vice City. The nearest fence is a long drive, so lose any wanted level before you set off to sell.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Capri, Kelly County"
+        },
+        {
+          "label": "Estimated take",
+          "value": "$9,000 to $20,000"
+        },
+        {
+          "label": "Security",
+          "value": "Medium"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Capri, Kelly County",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-brilliant-cuts",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Brilliant Cuts",
+      "subtitle": "Belville strip-mall jeweler",
+      "body": "A small jewelry store in a Belville strip mall. It's a mid-range Smash 'n' Grab target and a short drive from Tyrone's Apartment for fencing.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Belville"
+        },
+        {
+          "label": "Estimated take",
+          "value": "$9,000 to $20,000"
+        },
+        {
+          "label": "Security",
+          "value": "Medium"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Belville",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-skala",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Skala",
+      "subtitle": "Evergreen Mall jeweler",
+      "body": "One of two jewelry stores side by side in Evergreen Mall on the edge of Waning Sands. Hit it together with Kowalski next door if you can handle the extra heat.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Evergreen Mall, Waning Sands"
+        },
+        {
+          "label": "Estimated take",
+          "value": "$14,000 to $25,000"
+        },
+        {
+          "label": "Security",
+          "value": "Medium"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Waning Sands",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-kowalski",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Kowalski",
+      "subtitle": "Evergreen Mall jeweler",
+      "body": "The second jewelry store in Evergreen Mall, right next to Skala. Like its neighbor it sits in the top take bracket.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Evergreen Mall, Waning Sands"
+        },
+        {
+          "label": "Estimated take",
+          "value": "$14,000 to $25,000"
+        },
+        {
+          "label": "Security",
+          "value": "Medium"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Waning Sands",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-the-sirens-chest",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "The Siren's Chest",
+      "subtitle": "Key Lento jewelry shop",
+      "body": "A low-security jewelry shop down in Key Lento. It pays less than the city stores, but it's an easy one to tick off when you're in the Keys.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Key Lento"
+        },
+        {
+          "label": "Estimated take",
+          "value": "$1,000 to $10,000"
+        },
+        {
+          "label": "Security",
+          "value": "Low"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab, unlocks after Yasmani's Jewelry Jobs (Chapter 3)"
+        }
+      ],
+      "region": "Key Lento",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-crown-jewels",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "Crown Jewels",
+      "subtitle": "Balsero flea-market jeweler",
+      "body": "A small stall-style jeweler at the Tisha-Wocka Flea Market in Balsero. Takes are low, so it's more about completion than cash.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Tisha-Wocka Flea Market, Balsero"
+        },
+        {
+          "label": "Estimated take",
+          "value": "$1,000 to $10,000"
+        },
+        {
+          "label": "Security",
+          "value": "Low"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab target"
+        }
+      ],
+      "region": "Balsero",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-the-jewelry-place",
+      "section": "places",
+      "category": "Jewelry store",
+      "name": "The Jewelry Place",
+      "subtitle": "Balsero flea-market jeweler",
+      "body": "The second jeweler at the Tisha-Wocka Flea Market in Balsero, near Crown Jewels. Like its neighbor it's a low-value target.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Jewelry store"
+        },
+        {
+          "label": "Where to find",
+          "value": "Tisha-Wocka Flea Market, Balsero"
+        },
+        {
+          "label": "Estimated take",
+          "value": "$1,000 to $10,000"
+        },
+        {
+          "label": "Security",
+          "value": "Low"
+        },
+        {
+          "label": "Robbery",
+          "value": "Smash 'n' Grab target"
+        }
+      ],
+      "region": "Balsero",
+      "tags": [
+        "Jewelry store",
+        "Smash 'n' Grab"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-weapons-midlife-crisis-vf5",
+      "section": "weapons",
+      "category": "Unique weapon",
+      "name": "Midlife Crisis VF5",
+      "subtitle": "Unique VF5 SMG from an airstrip smuggling run",
+      "body": "A one-of-a-kind Vom Feuer VF5 with a bigger 40-round magazine. You take it from a smuggling operation at a remote airstrip in northern Kelly County.",
+      "facts": [
+        {
+          "label": "Base weapon",
+          "value": "Vom Feuer VF5"
+        },
+        {
+          "label": "Type",
+          "value": "SMG"
+        },
+        {
+          "label": "Magazine",
+          "value": "40 rounds"
+        },
+        {
+          "label": "Where to find",
+          "value": "A remote airstrip in northern Kelly County, during a smuggling encounter"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Unique"
       ],
       "spoiler": false
     }
