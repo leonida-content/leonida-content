@@ -1,5 +1,5 @@
 {
-  "version": 109,
+  "version": 110,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -38942,6 +38942,489 @@
       "region": "Kelly County",
       "tags": [
         "Unique"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-calypsos-crab-house",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Calypso's Crab House",
+      "subtitle": "Seafood spot in Vice-Dale County",
+      "body": "A crab-and-seafood counter on the Vice-Dale side of the map. Like every food stop, it's somewhere to grab a meal and keep moving.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Seafood"
+        },
+        {
+          "label": "Where to find",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-chez-lovelie-restaurant",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Chez Lovelie Restaurant",
+      "subtitle": "Haitian kitchen in Vice-Dale County",
+      "body": "One of the few places in Leonida serving Haitian dishes, tucked into Vice-Dale County.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Haitian food"
+        },
+        {
+          "label": "Where to find",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-aunt-zolas-soul-food",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Aunt Zola's Soul Food",
+      "subtitle": "Soul food kitchen in Vice-Dale County",
+      "body": "A homestyle soul food stop in Vice-Dale County, good for a hearty meal between jobs.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Soul food"
+        },
+        {
+          "label": "Where to find",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-reggies-family-soul-food",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Reggie's Family Soul Food",
+      "subtitle": "Family-run soul food in Vice-Dale County",
+      "body": "Another soul food option in Vice-Dale County, separate from Aunt Zola's.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Soul food"
+        },
+        {
+          "label": "Where to find",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-la-madre-cafeteria",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "La Madre Cafeteria",
+      "subtitle": "Cuban cafeteria in Vice-Dale County",
+      "body": "A Cuban cafeteria in Vice-Dale County, one of several spots in the city serving Cuban food.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Cuban food"
+        },
+        {
+          "label": "Where to find",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-valentins-cuban-cuisine",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Valentín's Cuban Cuisine",
+      "subtitle": "Cuban restaurant in Vice-Dale County",
+      "body": "A sit-down style Cuban eatery in Vice-Dale County.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Cuban food"
+        },
+        {
+          "label": "Where to find",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-pizza-pete",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Pizza Pete",
+      "subtitle": "Pizza counter in Vice-Dale County",
+      "body": "A standalone pizza place in Vice-Dale County, if you'd rather not hunt down a Homeslice.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pizza"
+        },
+        {
+          "label": "Where to find",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-bimyou",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Bimyou",
+      "subtitle": "Japanese eatery in Vice-Dale County",
+      "body": "A Japanese food counter in Vice-Dale County, an alternative to the Tasty Temaki chain.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Japanese food"
+        },
+        {
+          "label": "Where to find",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-ginos-nitrogen-ice-cream",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Gino's Nitrogen Ice Cream",
+      "subtitle": "Nitrogen ice cream shop in Vice-Dale County",
+      "body": "An ice cream shop in Vice-Dale County with a liquid-nitrogen twist on the usual scoop.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Ice cream and shakes"
+        },
+        {
+          "label": "Where to find",
+          "value": "Vice-Dale County"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-craw-mama",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Craw Mama!",
+      "subtitle": "Ocean Beach seafood shack",
+      "body": "A seafood counter in Ocean Beach, handy when you're already cruising the beachfront.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Seafood"
+        },
+        {
+          "label": "Where to find",
+          "value": "Ocean Beach, Vice-Dale County"
+        }
+      ],
+      "region": "Ocean Beach",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-marzoli-italian-cafe",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Marzoli Italian Cafe",
+      "subtitle": "Italian-style cafe in Ocean Beach",
+      "body": "An Italian-style cafe in Ocean Beach serving coffee and pastries.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Coffee and baked goods"
+        },
+        {
+          "label": "Where to find",
+          "value": "Ocean Beach, Vice-Dale County"
+        }
+      ],
+      "region": "Ocean Beach",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-gator-shack",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Gator Shack",
+      "subtitle": "Swamp-country gator joint",
+      "body": "A Mariana County food stop whose menu leans into the local wildlife: gator meat.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Gator meat"
+        },
+        {
+          "label": "Where to find",
+          "value": "Mariana County"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-shrimp-save",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Shrimp & Save",
+      "subtitle": "Budget seafood in Mariana County",
+      "body": "A no-frills seafood stop in Mariana County.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Seafood"
+        },
+        {
+          "label": "Where to find",
+          "value": "Mariana County"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-chang-thai-sushi",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Chang Thai & Sushi",
+      "subtitle": "Thai and sushi spot in Mariana County",
+      "body": "A pan-Asian restaurant in Mariana County mixing Thai dishes and sushi.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Pan-Asian food"
+        },
+        {
+          "label": "Where to find",
+          "value": "Mariana County"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-vivis-vegan-deli-bakery",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Vivi's Vegan Deli & Bakery",
+      "subtitle": "Vegan deli in Mariana County",
+      "body": "A vegan deli and bakery in Mariana County, the go-to plant-based stop on the map.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Vegan food"
+        },
+        {
+          "label": "Where to find",
+          "value": "Mariana County"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-grassrivers-cafe-deli",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Grassrivers Cafe & Deli",
+      "subtitle": "Visitor center cafe in the Grassrivers",
+      "body": "A small cafe inside the Grassrivers Visitor Center, useful when you're out exploring the wetlands.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Food and drinks"
+        },
+        {
+          "label": "Where to find",
+          "value": "Grassrivers, Mariana County"
+        }
+      ],
+      "region": "Grassrivers",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-lolas-cantina",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Lola's Cantina",
+      "subtitle": "Mexican cantina in Kelly County",
+      "body": "A Mexican cantina up in Kelly County, one of the few food stops north of the city.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Mexican food"
+        },
+        {
+          "label": "Where to find",
+          "value": "Kelly County"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-asian-fusion",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Asian Fusion",
+      "subtitle": "Asian restaurant in Kelly County",
+      "body": "An Asian food restaurant in Kelly County.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Asian food"
+        },
+        {
+          "label": "Where to find",
+          "value": "Kelly County"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-adventure-golf-desk-deli",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Adventure Golf Desk Deli",
+      "subtitle": "Mini-golf snack counter serving gator",
+      "body": "A snack counter at an adventure golf course in Kelly County, serving gator meat.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Gator meat"
+        },
+        {
+          "label": "Where to find",
+          "value": "Kelly County"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-kowaachobee-cafe-bar",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Kowaachobee Cafe & Bar",
+      "subtitle": "Cafe and bar in Kelly County",
+      "body": "A casual cafe-bar in Kelly County for quick meals and snacks.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Quick meals and snacks"
+        },
+        {
+          "label": "Where to find",
+          "value": "Kelly County"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-health-self-happiness",
+      "section": "places",
+      "category": "Cafe & takeout",
+      "name": "Health, Self & Happiness",
+      "subtitle": "Health food spot in Leonard County",
+      "body": "A healthy food counter in Leonard County.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Healthy food"
+        },
+        {
+          "label": "Where to find",
+          "value": "Leonard County"
+        }
+      ],
+      "region": "Leonard County",
+      "tags": [
+        "Food"
       ],
       "spoiler": false
     }
