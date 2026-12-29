@@ -1,5 +1,5 @@
 {
-  "version": 110,
+  "version": 111,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -39425,6 +39425,561 @@
       "region": "Leonard County",
       "tags": [
         "Food"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-american-white-pelican",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "American White Pelican",
+      "subtitle": "The bigger of Leonida's two pelicans",
+      "body": "A large white pelican that hangs around wetlands, rivers and the coast. Grassrivers and the Balsero area are good places to look.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Wetlands, rivers and coast"
+        },
+        {
+          "label": "Where to find",
+          "value": "Grassrivers, near Balsero"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false,
+      "region": "Grassrivers"
+    },
+    {
+      "id": "db-wildlife-eastern-brown-pelican",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Eastern Brown Pelican",
+      "subtitle": "Smaller pelican of coasts and waterfronts",
+      "body": "The smaller pelican, happy on beaches and city waterfronts alike. Try Grassrivers or Port Gellhorn. A mutated version lives near Tortoise Head Power Station.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Coast and waterfront towns"
+        },
+        {
+          "label": "Where to find",
+          "value": "Grassrivers, Port Gellhorn"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-eastern-great-horned-owl",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Eastern Great Horned Owl",
+      "subtitle": "Night hunter of woods and towns",
+      "body": "A big owl that comes out to hunt after dark. Search at night around Grassrivers or near the Thrillbilly Mud Club.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (owl)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Woodlands and towns, at night"
+        },
+        {
+          "label": "Where to find",
+          "value": "Grassrivers, near Thrillbilly Mud Club"
+        },
+        {
+          "label": "Best time",
+          "value": "Night"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-herring-gull",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Herring Gull",
+      "subtitle": "Waterfront scavenger",
+      "body": "A big gull that scavenges in built-up areas close to water. Vice City's waterfront and Key Lento are reliable spots. A mutated version lives near Tortoise Head Power Station.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Towns near water"
+        },
+        {
+          "label": "Where to find",
+          "value": "Vice City waterfront, Key Lento"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-house-finch",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "House Finch",
+      "subtitle": "Small songbird of the north",
+      "body": "A small finch found in the northern forests and towns. Look around Mount Kalaga and Port Gellhorn.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Northern forests and towns"
+        },
+        {
+          "label": "Where to find",
+          "value": "Mount Kalaga, Port Gellhorn"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false,
+      "region": "Mount Kalaga"
+    },
+    {
+      "id": "db-wildlife-laughing-gull",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Laughing Gull",
+      "subtitle": "Noisy gull of beaches and towns",
+      "body": "A gull with a cackling call, common along the coast. Key Lento and Ocean Beach are the easiest places to spot one.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird"
+        },
+        {
+          "label": "Habitat",
+          "value": "Coast and towns"
+        },
+        {
+          "label": "Where to find",
+          "value": "Key Lento, Ocean Beach"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-red-bellied-woodpecker",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Red-Bellied Woodpecker",
+      "subtitle": "Woodpecker found across Leonida",
+      "body": "A woodpecker you can find tapping on trees all over the state. The woods near the Thrillbilly Mud Club are a good bet.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (woodpecker)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Trees and forests"
+        },
+        {
+          "label": "Where to find",
+          "value": "Near Thrillbilly Mud Club"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-red-cockaded-woodpecker",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Red-Cockaded Woodpecker",
+      "subtitle": "Woodpecker of big northern trees",
+      "body": "A woodpecker that likes large trees. Check the woods around Millport and Mount Kalaga National Park.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (woodpecker)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Large trees in forests"
+        },
+        {
+          "label": "Where to find",
+          "value": "Millport, Mount Kalaga National Park"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false,
+      "region": "Mount Kalaga National Park"
+    },
+    {
+      "id": "db-wildlife-red-shouldered-hawk",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Red-Shouldered Hawk",
+      "subtitle": "Hawk of swamps and forests",
+      "body": "A bird of prey that hunts over forests and wetlands. Watson Bay, Capri and Balsero are good places to look.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (raptor)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Forests and wetlands"
+        },
+        {
+          "label": "Where to find",
+          "value": "Watson Bay, Capri, Balsero"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-scarlet-macaw",
+      "section": "wildlife",
+      "category": "Birds",
+      "name": "Scarlet Macaw",
+      "subtitle": "Bright parrot, captive only",
+      "body": "A colorful parrot you'll only find in captivity, such as at the zoo outside Vice City or on Catalan Key.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (parrot)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Captivity only"
+        },
+        {
+          "label": "Where to find",
+          "value": "Zoo outside Vice City, Catalan Key"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-american-bullfrog",
+      "section": "wildlife",
+      "category": "Amphibian",
+      "name": "American Bullfrog",
+      "subtitle": "Big invasive frog of the north",
+      "body": "A large frog living in the wetlands and rivers of northern Leonida, where it's an invasive species.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Amphibian"
+        },
+        {
+          "label": "Habitat",
+          "value": "Northern wetlands and rivers"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-gopher-tortoise",
+      "section": "wildlife",
+      "category": "Reptile",
+      "name": "Gopher Tortoise",
+      "subtitle": "Land tortoise in the Progress Menu",
+      "body": "A land tortoise and one of the six Reptiles & Amphibians entries in the Progress Menu.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Reptile"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-green-tree-frog",
+      "section": "wildlife",
+      "category": "Amphibian",
+      "name": "Green Tree Frog",
+      "subtitle": "Little wetland frog",
+      "body": "A small green frog found in Leonida's wetlands.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Amphibian"
+        },
+        {
+          "label": "Habitat",
+          "value": "Wetlands"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-green-sea-turtle",
+      "section": "wildlife",
+      "category": "Reptile",
+      "name": "Green Sea Turtle",
+      "subtitle": "Sea turtle in the Progress Menu",
+      "body": "One of the six Reptiles & Amphibians entries. Swim or boat around the coast to find one.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Reptile (marine)"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-southern-leopard-frog",
+      "section": "wildlife",
+      "category": "Amphibian",
+      "name": "Southern Leopard Frog",
+      "subtitle": "Spotted wetland frog",
+      "body": "A spotted frog that lives in Leonida's wetlands.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Amphibian"
+        },
+        {
+          "label": "Habitat",
+          "value": "Wetlands"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-southern-toad",
+      "section": "wildlife",
+      "category": "Amphibian",
+      "name": "Southern Toad",
+      "subtitle": "Toad of wetlands and farmland",
+      "body": "A toad you can find in Leonida's wetlands and farmland.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Amphibian"
+        },
+        {
+          "label": "Habitat",
+          "value": "Wetlands and farmland"
+        },
+        {
+          "label": "How to log",
+          "value": "Study with binoculars (hold R1/RB)"
+        }
+      ],
+      "tags": [
+        "Animal Studying"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-dodo",
+      "section": "wildlife",
+      "category": "Special animal",
+      "name": "Dodo",
+      "subtitle": "Cloned bird from a publicity stunt",
+      "body": "In Leonida someone cloned a dodo back to life as a publicity stunt. It's one of the unusual entries under Other in the animal log.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (cloned)"
+        },
+        {
+          "label": "Log section",
+          "value": "Other"
+        }
+      ],
+      "tags": [
+        "Animal Studying",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-burmese-python",
+      "section": "wildlife",
+      "category": "Special animal",
+      "name": "Burmese Python",
+      "subtitle": "Huge snake, mostly in captivity",
+      "body": "A giant constrictor with no natural predators in Leonida. You'll only really see it in captivity.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Reptile (snake)"
+        },
+        {
+          "label": "Habitat",
+          "value": "Mostly captivity"
+        },
+        {
+          "label": "Log section",
+          "value": "Other"
+        }
+      ],
+      "tags": [
+        "Animal Studying",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-wildlife-mutated-eastern-brown-pelican",
+      "section": "wildlife",
+      "category": "Special animal",
+      "name": "Mutated Eastern Brown Pelican",
+      "subtitle": "Pelican changed by pollution",
+      "body": "Industrial waste has given this pelican some extra features. Find it around Tortoise Head Power Station.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Bird (mutated)"
+        },
+        {
+          "label": "Where to find",
+          "value": "Near Tortoise Head Power Station"
+        },
+        {
+          "label": "Log section",
+          "value": "Other"
+        }
+      ],
+      "tags": [
+        "Animal Studying",
+        "Rare"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-marlin-motors",
+      "section": "places",
+      "category": "Car dealer",
+      "name": "Marlin Motors",
+      "subtitle": "Used-car lot in Southside",
+      "body": "A used-car dealership in northern Southside, near where El Joven Boulevard meets Calderone Avenue.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Used-car dealership"
+        },
+        {
+          "label": "Where to find",
+          "value": "Northern Southside, near El Joven Blvd and Calderone Ave"
+        }
+      ],
+      "region": "Southside, Vice City",
+      "tags": [
+        "Vehicles"
       ],
       "spoiler": false
     }
