@@ -1,5 +1,5 @@
 {
-  "version": 111,
+  "version": 112,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -39978,6 +39978,327 @@
         }
       ],
       "region": "Southside, Vice City",
+      "tags": [
+        "Vehicles"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-sunrise-premium-autos",
+      "section": "places",
+      "category": "Car dealer",
+      "name": "Sunrise Premium Autos",
+      "subtitle": "Used-car dealership in Southside",
+      "body": "A car dealership in Southside, just south of Marlin Motors on the same road. It isn't labeled on the pause map, so look for its red-and-black sign.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Car dealership"
+        },
+        {
+          "label": "Where to find",
+          "value": "Southside, just south of Marlin Motors"
+        }
+      ],
+      "region": "Southside, Vice City",
+      "tags": [
+        "Vehicles"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-la-perle",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "La Perle",
+      "subtitle": "Vice City's Haitian neighborhood",
+      "body": "A Vice City neighborhood that is home to a big Haitian and Caribbean community. It's San4San gang territory, and an elevated Metro line runs above its main road. Inspired by Miami's Little Haiti.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        },
+        {
+          "label": "Gang",
+          "value": "San4San"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Zenon's Pawn Shop, Haitian-American Cultural Center, La Perle Caribbean Market"
+        },
+        {
+          "label": "Based on",
+          "value": "Little Haiti, Miami"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-stockyard",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Stockyard",
+      "subtitle": "Vice City's street-art district",
+      "body": "A former warehouse area covered in murals painted by real street artists. Ultimate Edition owners get an exclusive clothing store and tattoo parlor here.",
+      "facts": [
+        {
+          "label": "Notable spots",
+          "value": "Stock 305 (clothing), Electric Fang Tattoo"
+        },
+        {
+          "label": "Based on",
+          "value": "Wynwood, Miami"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-peacock-bay",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Peacock Bay",
+      "subtitle": "Waterfront district in south Vice City",
+      "body": "A busy neighborhood of apartment towers and shopping plazas in the south of Vice City, east of Southside. It has two banks you can hit during bank jobs, and the Peacock Estates mansions sit just to the south.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Lombank and Fleeca banks"
+        },
+        {
+          "label": "Based on",
+          "value": "Coconut Grove, Miami"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-peacock-estates-neighborhood",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Peacock Estates",
+      "subtitle": "Gated mansion enclave south of Peacock Bay",
+      "body": "A walled community of waterfront mansions on a small piece of land below Peacock Bay. Expensive cars are parked outside the houses, and a supercar sits in the last garage on Palladia Lane.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "South of Peacock Bay, southern Vice City"
+        },
+        {
+          "label": "Notable cars",
+          "value": "Piccia Furia, Granforma Zorrusso"
+        },
+        {
+          "label": "Story",
+          "value": "Visited in a Chapter 3 mission"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood",
+        "Vehicles"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-tequesta",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Tequesta",
+      "subtitle": "High-rise neighborhood near Peacock Bay",
+      "body": "A cluster of tall condo and office towers in Vice City, sitting just north of Peacock Bay. Good for shopping and city views.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "North of Peacock Bay"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-downtown-vice-city",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Downtown Vice City",
+      "subtitle": "The city's skyscraper core",
+      "body": "Vice City's business district of glass towers, hotels and condos on the waterfront. Home to the Sahara Arena, the Megamundo tower and some of the city's biggest nightclubs.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Sahara Arena, Megamundo, The Vault, NINE1NINE, Clarissa Hotel"
+        },
+        {
+          "label": "Based on",
+          "value": "Downtown Miami"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-southside",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Southside",
+      "subtitle": "Southern Vice City, home of the car lots",
+      "body": "A sprawling neighborhood in the south of Vice City, next to Peacock Bay. It's packed with car dealerships and strip malls, and the PTT Youngin$ crew is based here.",
+      "facts": [
+        {
+          "label": "Notable spots",
+          "value": "Marlin Motors, Sunrise Premium Autos"
+        },
+        {
+          "label": "Gang",
+          "value": "PTT Youngin$"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood",
+        "Vehicles"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-belville",
+      "section": "places",
+      "category": "Town",
+      "name": "Belville",
+      "subtitle": "Small town north of Vice City",
+      "body": "A quiet suburban town a short drive north-west of Vice City and Stockyard. Its main road has a bank, the police station and a strip mall.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Leonard County"
+        },
+        {
+          "label": "Where to find",
+          "value": "North-west of Stockyard"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Druthers State Bank, Belville Police"
+        }
+      ],
+      "region": "Leonard County",
+      "tags": [
+        "Town"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-hamlet",
+      "section": "places",
+      "category": "Town",
+      "name": "Hamlet",
+      "subtitle": "Rough town at the southern tip of the mainland",
+      "body": "A run-down town south of Vice City and the gateway to Grassrivers and the Leonida Keys. The M7 gang is active here, and Boone Speedway hosts races.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Vice-Dale County"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Boone Speedway, Kurt's Barber Shop, Sara's Unisex Salon"
+        },
+        {
+          "label": "Gang",
+          "value": "M7"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Town"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-sahara-arena",
+      "section": "places",
+      "category": "Landmark",
+      "name": "Sahara Arena",
+      "subtitle": "Basketball arena on the Downtown waterfront",
+      "body": "A huge indoor basketball arena on the Downtown Vice City waterfront, covered in basketball branding.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Downtown Vice City waterfront"
+        },
+        {
+          "label": "Based on",
+          "value": "Kaseya Center, Miami"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Landmark"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-megamundo",
+      "section": "places",
+      "category": "Landmark",
+      "name": "Megamundo",
+      "subtitle": "Media company tower in Downtown",
+      "body": "The Downtown skyscraper that serves as headquarters for the Megamundo network.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Downtown Vice City"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Landmark"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-banquet-bay-marina",
+      "section": "places",
+      "category": "Marina",
+      "name": "Banquet Bay Marina",
+      "subtitle": "Boat marina by Peacock Estates",
+      "body": "A marina on the water next to Peacock Estates, with boats tied up along the piers.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "East of Peacock Estates, south Vice City"
+        },
+        {
+          "label": "What's there",
+          "value": "Boats"
+        }
+      ],
+      "region": "Vice City",
       "tags": [
         "Vehicles"
       ],
