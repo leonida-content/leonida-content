@@ -1,5 +1,5 @@
 {
-  "version": 112,
+  "version": 113,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -40301,6 +40301,303 @@
       "region": "Vice City",
       "tags": [
         "Vehicles"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-fontana-motorsports",
+      "section": "places",
+      "category": "Car dealer",
+      "name": "Fontana Motorsports",
+      "subtitle": "Sports car showroom on Tortoise Lake",
+      "body": "Capri's only car dealership: low white buildings with red roof trim on the east shore of Tortoise Lake. The cars on show sit outside under the canopy.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "East side of Tortoise Lake, Capri"
+        },
+        {
+          "label": "On the lot",
+          "value": "Pfister Comet S2"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Vehicles"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-gallivanter-dealership",
+      "section": "places",
+      "category": "Car dealer",
+      "name": "Gallivanter Dealership",
+      "subtitle": "Baller SUV showroom in Southside",
+      "body": "A white showroom with a tall green pillar beside the raised highway in Southside. Its lot is full of Gallivanter SUVs.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Across the street from Peewees, Southside"
+        },
+        {
+          "label": "On the lot",
+          "value": "Gallivanter Baller, Baller ST-D"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Vehicles"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-ubermacht-dealership",
+      "section": "places",
+      "category": "Car dealer",
+      "name": "Übermacht Dealership",
+      "subtitle": "Round glass showroom in Southside",
+      "body": "One of the cluster of car lots on Southside's main strip, a short way south of Marlin Motors and Sunrise Premium Autos. Look here for Übermacht coupes.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Southside, near Sunrise Premium Autos"
+        },
+        {
+          "label": "On the lot",
+          "value": "Übermacht Cypher"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Vehicles"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-vapid-dealership",
+      "section": "places",
+      "category": "Car dealer",
+      "name": "Vapid Dealership",
+      "subtitle": "Vapid showroom in Southside",
+      "body": "Another of Southside's many car dealerships, this one flying the Vapid badge.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Southside"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Vehicles"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-coil-dealership",
+      "section": "places",
+      "category": "Car dealer",
+      "name": "Coil Dealership",
+      "subtitle": "Electric car showroom in the Decor District",
+      "body": "Coil's electric car showroom sits in the upscale Decor District in northern Vice City.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Decor District"
+        },
+        {
+          "label": "Brand",
+          "value": "Coil"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Vehicles"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-crosstown",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Crosstown",
+      "subtitle": "Working-class district, hub of Chapter 3",
+      "body": "A busy, working-class part of Vice City in Vice-Dale County. Boobie's Jack of Hearts club is here, and a lot of the city's middle-chapter missions start nearby.",
+      "facts": [
+        {
+          "label": "Notable spots",
+          "value": "Jack of Hearts, Cross My Heart Tattoos"
+        },
+        {
+          "label": "Also here",
+          "value": "Pawn shops"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-bayside",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Bayside",
+      "subtitle": "High-rise waterfront district",
+      "body": "A waterfront district of Vice City with apartment towers along the bay. Status Auto Imports, the luxury car showroom, is here.",
+      "facts": [
+        {
+          "label": "Notable spots",
+          "value": "Status Auto Imports, Dynamix Fitness"
+        },
+        {
+          "label": "Next to",
+          "value": "Stockyard"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-decor-district",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Decor District",
+      "subtitle": "Vice City's upscale design quarter",
+      "body": "A stylish shopping district in northern Vice City, Leonida's version of Miami's Design District. Good for designer clothes and window shopping.",
+      "facts": [
+        {
+          "label": "Shops",
+          "value": "This / That, Nola, Coil Dealership"
+        },
+        {
+          "label": "Real-life inspiration",
+          "value": "Miami Design District"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood",
+        "Shopping"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-rockridge",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Rockridge",
+      "subtitle": "Urban blocks around a police station",
+      "body": "A dense Vice City neighborhood of homes and shops, with a big civic building modeled on a real Miami police station.",
+      "facts": [
+        {
+          "label": "Notable spots",
+          "value": "Zeke's Gadgets, Vice City Gun & Pawn"
+        },
+        {
+          "label": "Next to",
+          "value": "Crosstown"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-salton",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Salton",
+      "subtitle": "Neighborhood next to the airport",
+      "body": "A Vice City neighborhood on the edge of Vice City International Airport, full of airport hotels and parking lots.",
+      "facts": [
+        {
+          "label": "Next to",
+          "value": "Vice City International Airport"
+        },
+        {
+          "label": "Real-life inspiration",
+          "value": "The area around Miami International Airport"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-balsero",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Balsero",
+      "subtitle": "Home of Randy's car lot",
+      "body": "A Vice City neighborhood best known as the home of Leonida Auto World, where Randy buys the cars on his wish list.",
+      "facts": [
+        {
+          "label": "Notable spots",
+          "value": "Leonida Auto World"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood",
+        "Vehicles"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-starfish-island",
+      "section": "places",
+      "category": "Neighborhood",
+      "name": "Starfish Island",
+      "subtitle": "Island off Vice City, back from the 2002 game",
+      "body": "An island in the bay off Vice City. The name returns from GTA Vice City, and it's inspired by Miami's bay islands.",
+      "facts": [
+        {
+          "label": "Type",
+          "value": "Island"
+        },
+        {
+          "label": "Real-life inspiration",
+          "value": "Miami's bay islands"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Neighborhood"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-millport",
+      "section": "places",
+      "category": "Town",
+      "name": "Millport",
+      "subtitle": "Logging port on the northeast coast",
+      "body": "A small port town on the wooded northeast coast of Lummox County, built around the Rushwood Logging paper mill and harbor. Look out for the giant wooden Mother Rushwood sculpture.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Northeast coast, Lummox County"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Rushwood Logging mill, Mother Rushwood sculpture"
+        },
+        {
+          "label": "Also here",
+          "value": "Pollo Diablo, Xero gas station"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Town"
       ],
       "spoiler": false
     }
