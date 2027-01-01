@@ -1,5 +1,5 @@
 {
-  "version": 113,
+  "version": 114,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -40598,6 +40598,369 @@
       "region": "Lummox County",
       "tags": [
         "Town"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-capri",
+      "section": "places",
+      "category": "Town",
+      "name": "Capri",
+      "subtitle": "Wealthy west-coast city by Tortoise Lake",
+      "body": "The biggest city on Leonida's west coast, sitting on the far western edge of Mariana County. It's a well-off place with a waterfront and Tortoise Lake close by.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Mariana County"
+        },
+        {
+          "label": "Where to find",
+          "value": "West coast, near Tortoise Lake"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Capri Classic, Tortoise Lake"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Town"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-watson-bay",
+      "section": "places",
+      "category": "Town",
+      "name": "Watson Bay",
+      "subtitle": "Small waterfront town in Mariana County",
+      "body": "A laid-back little town built around docks and the water. The Ultimate Edition's Paradise Garage is at the RV park on the town's eastern side.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Mariana County"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Shorefront bank, Paradise RV Park"
+        },
+        {
+          "label": "Garage",
+          "value": "Paradise Garage (Ultimate Edition only)"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Town"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-grayson",
+      "section": "places",
+      "category": "Town",
+      "name": "Grayson",
+      "subtitle": "Tiny mountain town in Lummox County",
+      "body": "A quiet handful of buildings on the winding roads of northern Leonida, near San Malo Bay. Bikers should stop by the motorcycle workshop, and off-road racers will find an Animal Crackers race meet here.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Lummox County"
+        },
+        {
+          "label": "Near",
+          "value": "San Malo Bay"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Ledford Motorcycle Workshop, Animal Crackers race meet"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Town"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-bonanza",
+      "section": "places",
+      "category": "Town",
+      "name": "Bonanza",
+      "subtitle": "Remote, half-abandoned port on the north coast",
+      "body": "An old mining port at the very top of Lummox County. Most buildings are empty, a giant wooden figure towers over the area, and old minecart tracks lead up to the MacAlister Gold Mine.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Lummox County"
+        },
+        {
+          "label": "Where to find",
+          "value": "Northern coast of Lummox County"
+        },
+        {
+          "label": "Notable spots",
+          "value": "MacAlister Gold Mine, wooden giant, gang hideout in the old mining boathouse"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Town"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-waning-sands",
+      "section": "places",
+      "category": "Town",
+      "name": "Waning Sands",
+      "subtitle": "Northeast suburb with a big outdoor mall",
+      "body": "A suburban city in the northeast of the map. Its Evergreen Mall sign showed up in the first trailer, and there's a Wild West-themed mini golf course in town.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Leonard County"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Evergreen Mall, Frontier Adventure Golf"
+        }
+      ],
+      "region": "Leonard County",
+      "tags": [
+        "Town"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-emerald-springs",
+      "section": "places",
+      "category": "Area",
+      "name": "Emerald Springs",
+      "subtitle": "Farm country in Kelly County",
+      "body": "A rural stretch of Kelly County full of farms, back roads and quirky roadside sights, including the Howe Dairy Farm.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Kelly County"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Howe Dairy Farm"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Area"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-pelican-valley",
+      "section": "places",
+      "category": "Area",
+      "name": "Pelican Valley",
+      "subtitle": "Swamps and lakes next to Grassrivers",
+      "body": "A wild swamp region in Mariana County, made up of marshes, lakes and rivers. Bring a boat or airboat, and watch for gators.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Mariana County"
+        },
+        {
+          "label": "Notable spots",
+          "value": "Cottonmouth Lake, Gullet Marsh, Wetman Bay"
+        },
+        {
+          "label": "Neighbors",
+          "value": "Grassrivers"
+        }
+      ],
+      "region": "Mariana County",
+      "tags": [
+        "Area",
+        "Swamp"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-breakwater-quarry",
+      "section": "places",
+      "category": "Landmark",
+      "name": "Breakwater Quarry",
+      "subtitle": "Sand pits and stunt jumps by the airport",
+      "body": "A big sand and rock quarry run by Goliath Global, just west of the airport. Its dirt piles are packed with stunt jumps, and a unique Cliffhanger bike is hidden in one of the shipping containers.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "North Mariana County, south of Three Toe Lake and west of VCIA"
+        },
+        {
+          "label": "Company",
+          "value": "Goliath Global"
+        },
+        {
+          "label": "What's here",
+          "value": "Stunt jumps, Western Sandblasted Cliffhanger in a container"
+        }
+      ],
+      "region": "North Mariana County",
+      "tags": [
+        "Landmark",
+        "Stunt jumps"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-macalister-gold-mine",
+      "section": "places",
+      "category": "Landmark",
+      "name": "MacAlister Gold Mine",
+      "subtitle": "Abandoned mine in the hills above Bonanza",
+      "body": "A long-closed gold mine in the northern hills. Old minecart tracks run along the ridge toward Bonanza, and it's worth exploring with a flashlight.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Hills south of Bonanza, Lummox County"
+        },
+        {
+          "label": "What's here",
+          "value": "Old mine tunnels and minecart tracks"
+        }
+      ],
+      "region": "Lummox County",
+      "tags": [
+        "Landmark",
+        "Exploration"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-boone-speedway",
+      "section": "places",
+      "category": "Activity hub",
+      "name": "Boone Speedway",
+      "subtitle": "Elimination races in Hamlet",
+      "body": "A race track on the western side of Hamlet. Its races are eliminations: the slowest drivers drop out each lap until one is left. Win the Oval first.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Western edge of Hamlet, Vice-Dale County"
+        },
+        {
+          "label": "Races",
+          "value": "Oval and Figure 8"
+        },
+        {
+          "label": "Field",
+          "value": "12 racers"
+        },
+        {
+          "label": "Cheat",
+          "value": "Wins count toward the Repair Vehicle cheat"
+        }
+      ],
+      "region": "Hamlet",
+      "tags": [
+        "Racing"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-draper-island",
+      "section": "places",
+      "category": "Landmark",
+      "name": "Draper Island",
+      "subtitle": "Industrial port island in Kelly County",
+      "body": "An industrial island port on Kelly County's coast, with docks and heavy industry. Drone pilots will find time trials here.",
+      "facts": [
+        {
+          "label": "County",
+          "value": "Kelly County"
+        },
+        {
+          "label": "Type",
+          "value": "Industrial port"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Landmark"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-howe-dairy-farm",
+      "section": "places",
+      "category": "Landmark",
+      "name": "Howe Dairy Farm",
+      "subtitle": "Dairy farm with a cow-themed landmark",
+      "body": "A working dairy farm in the Emerald Springs farmland. You can't miss the cow-themed roadside landmark that advertises it.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Emerald Springs, Kelly County"
+        }
+      ],
+      "region": "Kelly County",
+      "tags": [
+        "Landmark"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-vice-city-sign",
+      "section": "places",
+      "category": "Landmark",
+      "name": "Vice City Sign",
+      "subtitle": "Giant letters beside the airport runways",
+      "body": "Huge \"VICE CITY\" letters at Three Toe Lake, right by the end of the airport runways, so planes fly overhead. It's one of the WAiNK landmark scans.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Three Toe Lake, just west of VCIA"
+        },
+        {
+          "label": "Collectible",
+          "value": "WAiNK landmark scan"
+        }
+      ],
+      "region": "Vice-Dale County",
+      "tags": [
+        "Landmark",
+        "WAiNK"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-activities-animal-crackers",
+      "section": "activities",
+      "category": "Racing",
+      "name": "Animal Crackers",
+      "subtitle": "Off-road race crew with four meets",
+      "body": "An off-road racing crew that meets in four spots, with two races at each. Bring your own off-roader or rent one at the start. At Redshaw's, win Strip Mine to open Mountainside.",
+      "facts": [
+        {
+          "label": "Meets",
+          "value": "Grayson, Redshaw's, Ranchers, Big Pine"
+        },
+        {
+          "label": "Races",
+          "value": "8 (2 per meet)"
+        },
+        {
+          "label": "Vehicle",
+          "value": "Off-road rating 500–999 (some races cap it at 780)"
+        },
+        {
+          "label": "Top prize",
+          "value": "Up to $8,000 for winning Strip Mine"
+        }
+      ],
+      "region": "Lummox & Mariana counties",
+      "tags": [
+        "Racing",
+        "Off-road"
       ],
       "spoiler": false
     }
