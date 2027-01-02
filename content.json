@@ -1,5 +1,5 @@
 {
-  "version": 114,
+  "version": 115,
   "releaseDay": "2026-11-19",
   "platforms": [
     "PlayStation 5",
@@ -40961,6 +40961,262 @@
       "tags": [
         "Racing",
         "Off-road"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-muscle-sands",
+      "section": "places",
+      "category": "Gym",
+      "name": "Muscle Sands",
+      "subtitle": "Free outdoor gym on the beach",
+      "body": "An open-air weights area right on the sand. It costs nothing to use, so it's the best pick early on when cash is tight, but there are no cardio machines.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Ocean Beach, Vice City"
+        },
+        {
+          "label": "Membership",
+          "value": "Free"
+        }
+      ],
+      "region": "Ocean Beach, Vice City",
+      "tags": [
+        "Gym",
+        "Fitness"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-grand-majestic-gym",
+      "section": "places",
+      "category": "Gym",
+      "name": "Grand Majestic Gym",
+      "subtitle": "Cheapest paid gym, inside a hotel",
+      "body": "A hotel gym inside the Grand Majestic in Tequesta. It's the cheapest membership you can buy and one of the closest gyms when you first reach the city.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Tequesta, Vice City"
+        },
+        {
+          "label": "Membership",
+          "value": "$250"
+        },
+        {
+          "label": "Tip",
+          "value": "Ride the hotel elevator up to the gym floor"
+        }
+      ],
+      "region": "Tequesta, Vice City",
+      "tags": [
+        "Gym",
+        "Fitness"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-vice-seven-condominiums-gym",
+      "section": "places",
+      "category": "Gym",
+      "name": "Vice Seven Condominiums Gym",
+      "subtitle": "Condo tower gym in Tequesta",
+      "body": "A mid-priced gym tucked inside the Vice Seven Condominiums tower, reached by the building's elevator.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Tequesta, Vice City"
+        },
+        {
+          "label": "Membership",
+          "value": "$450"
+        }
+      ],
+      "region": "Tequesta, Vice City",
+      "tags": [
+        "Gym",
+        "Fitness"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-dynamix-fitness",
+      "section": "places",
+      "category": "Gym",
+      "name": "Dynamix Fitness",
+      "subtitle": "Full-size gym in Bayside",
+      "body": "A proper commercial gym on a main road in Bayside. Handy if you're spending a lot of time in that part of the city.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Bayside, Vice City"
+        },
+        {
+          "label": "Membership",
+          "value": "$600"
+        }
+      ],
+      "region": "Bayside, Vice City",
+      "tags": [
+        "Gym",
+        "Fitness"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-venus-fitness",
+      "section": "places",
+      "category": "Gym",
+      "name": "Venus Fitness",
+      "subtitle": "Indoor gym in the middle of Ocean Beach",
+      "body": "An indoor gym in central Ocean Beach, right beside the police station and close to the Sixth & Harper mall.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Ocean Beach, Vice City"
+        },
+        {
+          "label": "Membership",
+          "value": "$600"
+        }
+      ],
+      "region": "Ocean Beach, Vice City",
+      "tags": [
+        "Gym",
+        "Fitness"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-zenith",
+      "section": "places",
+      "category": "Gym",
+      "name": "Zenith",
+      "subtitle": "Ground-floor gym in south Downtown",
+      "body": "A modern gym with its entrance on street level at the southern end of Downtown.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Downtown, Vice City"
+        },
+        {
+          "label": "Membership",
+          "value": "$750"
+        }
+      ],
+      "region": "Downtown, Vice City",
+      "tags": [
+        "Gym",
+        "Fitness"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-aichi-condominiums-outdoor-gym",
+      "section": "places",
+      "category": "Gym",
+      "name": "Aichi Condominiums Outdoor Gym",
+      "subtitle": "Rooftop-terrace gym with a view",
+      "body": "An outdoor gym on the terrace of the Aichi Condominiums in Washington Beach. Pricey for an open-air setup, but the views are great.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Washington Beach, Vice City"
+        },
+        {
+          "label": "Membership",
+          "value": "$950"
+        },
+        {
+          "label": "Tip",
+          "value": "Take the condo elevator to the Terrace level"
+        }
+      ],
+      "region": "Washington Beach, Vice City",
+      "tags": [
+        "Gym",
+        "Fitness"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-y-hotel-fitness-club",
+      "section": "places",
+      "category": "Gym",
+      "name": "Y Hotel Fitness Club",
+      "subtitle": "Upscale hotel gym in Washington Beach",
+      "body": "The fitness club inside the Y Hotel, one floor up from the lobby. It's the second most expensive gym in Vice City.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Washington Beach, Vice City"
+        },
+        {
+          "label": "Membership",
+          "value": "$1,200"
+        },
+        {
+          "label": "Tip",
+          "value": "It's on the hotel's second floor"
+        }
+      ],
+      "region": "Washington Beach, Vice City",
+      "tags": [
+        "Gym",
+        "Fitness"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-ajax-gym",
+      "section": "places",
+      "category": "Gym",
+      "name": "Ajax Gym",
+      "subtitle": "The most expensive gym in Vice City",
+      "body": "A top-end gym on Oldby Island along SW 4th St. It costs the most, but it has the fullest set of equipment.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "Washington Beach, Vice City"
+        },
+        {
+          "label": "Membership",
+          "value": "$1,800"
+        },
+        {
+          "label": "Tip",
+          "value": "Find it on Oldby Island"
+        }
+      ],
+      "region": "Washington Beach, Vice City",
+      "tags": [
+        "Gym",
+        "Fitness"
+      ],
+      "spoiler": false
+    },
+    {
+      "id": "db-places-flamingo-island",
+      "section": "places",
+      "category": "Landmark",
+      "name": "Flamingo Island",
+      "subtitle": "Island with a helicopter and a plane to take",
+      "body": "An island just north of Vice City with a landing area. It's one of the few spots where you can find both a helicopter and a plane waiting, so it's a good place to grab an aircraft.",
+      "facts": [
+        {
+          "label": "Where to find",
+          "value": "North of Vice City"
+        },
+        {
+          "label": "Aircraft",
+          "value": "1 helicopter and 1 plane"
+        }
+      ],
+      "region": "Vice City",
+      "tags": [
+        "Landmark",
+        "Aircraft"
       ],
       "spoiler": false
     }
